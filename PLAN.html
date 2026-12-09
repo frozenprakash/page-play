@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PagePlay – Project Plan</title>
+<!-- PagePlay: the project plan. The only copy of the plan; update it when a phase moves. Keep it free of personal details. -->
+<style>
+  :root { --bg: #fff8ec; --paper: #ffffff; --ink: #1d3557; --muted: #5a6b82; --line: #ecdcc0; --accent: #e85d04;
+    --done: #2a9d8f; --done-bg: #e3f5f2; --now: #3a86ff; --now-bg: #e6efff; --code-bg: #f6eddc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131a26; --paper: #1c2636; --ink: #e9eef6; --muted: #a3b1c6; --line: #2c3a50; --accent: #ff9a4d;
+      --done: #4fd1bd; --done-bg: #143a3a; --now: #7fb0ff; --now-bg: #1a2c4d; --code-bg: #0f1826; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 16px; line-height: 1.6; padding: 0 max(16px, env(safe-area-inset-left, 0px)); }
+  .wrap { max-width: 820px; margin: 0 auto; padding-block: 28px 56px; display: grid; gap: 28px; }
+  h1, h2 { line-height: 1.15; margin: 0; }
+  h1 { font-size: clamp(32px, 7vw, 46px); }
+  h2 { font-size: 24px; }
+  p, ul, ol { margin: 0; }
+  ul, ol { padding-left: 22px; display: grid; gap: 6px; }
+  section { display: grid; gap: 12px; }
+  .lead { font-size: 18px; color: var(--muted); }
+  .card { background: var(--paper); border: 2px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; background: var(--code-bg); padding: 1px 6px; border-radius: 6px; }
+  pre { margin: 0; background: var(--code-bg); border-radius: 12px; padding: 14px; overflow-x: auto; font-size: 14px; line-height: 1.5; }
+  a { color: var(--accent); font-weight: 700; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; background: var(--paper); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tag { display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 10px; border-radius: 999px; white-space: nowrap; }
+  .tag.now { background: var(--now-bg); color: var(--now); }
+  .tag.done { background: var(--done-bg); color: var(--done); }
+  .tag.later { background: var(--code-bg); color: var(--muted); }
+  footer { font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>PagePlay: the plan</h1>
+  <p class="lead">School books a child can play. Turn the pages, tap a page, and it opens as a small activity that teaches what the page teaches.</p>
+</header>
+
+<section>
+  <h2>What we are making</h2>
+  <div class="card">
+    <ol>
+      <li><strong>Shelf.</strong> The child picks a book.</li>
+      <li><strong>Book.</strong> Soft 3D pages that turn, and a strip to jump to any page number.</li>
+      <li><strong>Page.</strong> A tap opens it. A voice says what to do.</li>
+      <li><strong>Activity.</strong> Two to five minutes, with kind hints. A star marks the page as done.</li>
+    </ol>
+    <p>Free, open source, no login, no ads, no tracking. It starts with Grade 1 Maths and English, in English.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Ground rules</h2>
+  <ul>
+    <li><strong>Our own pages.</strong> The site never shows the real textbook pages. Each page is drawn and written from scratch to teach the same skill, under the same page number. See <a href="docs/LEGAL.md">docs/LEGAL.md</a>.</li>
+    <li><strong>It teaches the page; it is not an answer key.</strong> The child learns by playing, then does the page in the real book.</li>
+    <li><strong>Activities are engines, pages are data.</strong> About 20 to 25 reusable activities cover a whole grade. A page is a short data file.</li>
+    <li><strong>Small files.</strong> One job per file, 300 lines at most, checked by a script.</li>
+    <li><strong>Phone first, works offline.</strong> Nothing is loaded from other websites.</li>
+    <li><strong>A voice for every instruction,</strong> made ahead of time as sound files.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Folders</h2>
+<pre>index.html      the shelf
+app/            code only
+  core/         loading pages, saved progress, sound
+  book/         the 3D book and page strip
+  activities/   one folder per activity engine
+  ui/           shared buttons, hints, stars
+content/        data only
+  cbse/grade-1/maths/chapter-03/page-018.json
+assets/shared/  art, sounds, fonts
+tools/  tests/  docs/</pre>
+  <p>Details: <a href="docs/ARCHITECTURE.md">docs/ARCHITECTURE.md</a>.</p>
+</section>
+
+<section>
+  <h2>Phases</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>Phase</th><th>What gets built</th><th>Done when</th><th>Status</th></tr>
+    <tr><td>0</td><td>Repository, folder layout, rules, this plan</td><td>The starter files are in place</td><td><span class="tag now">Now</span></td></tr>
+    <tr><td>1</td><td>The 3D book, page strip, saved progress, voice, and four or five activity engines, for one Maths chapter (numbers 1 to 9)</td><td>A child opens it on a phone, turns to a page, finishes the activity, and the star is still there the next day</td><td><span class="tag later">Next</span></td></tr>
+    <tr><td>2</td><td>The whole Grade 1 Maths book: about ten more engines (ten-frame, bead string, number strip, coins, patterns, measuring)</td><td>Every page number opens something</td><td><span class="tag later">Later</span></td></tr>
+    <tr><td>3</td><td>Grade 1 English: letter tracing, first sounds, word families, common words with read-aloud</td><td>All chapters</td><td><span class="tag later">Later</span></td></tr>
+    <tr><td>4</td><td>Public launch: works offline, grown-ups pages, contributor guide, tested on a cheap phone</td><td>Announced</td><td><span class="tag later">Later</span></td></tr>
+    <tr><td>5</td><td>Hindi and other languages; Grade 2 and above</td><td>–</td><td><span class="tag later">Later</span></td></tr>
+  </table>
+  </div>
+  <p>Phase 1 is small on purpose. It proves the book, the "page is data" design and how a real child reacts, before hundreds of pages are written.</p>
+</section>
+
+<section>
+  <h2>Three kinds of page</h2>
+  <ul>
+    <li><strong>Activity.</strong> Most pages. Opens an activity engine.</li>
+    <li><strong>Listen and talk.</strong> Where the book has a poem or story: a short page in our own words, with a link to the official audio or video.</li>
+    <li><strong>Do it together.</strong> Where the book has a craft, a game or a project: a short card for a grown-up.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Risks we are watching</h2>
+  <ul>
+    <li><strong>Volume.</strong> One grade is about 360 pages. The engine-and-data design is what makes that possible.</li>
+    <li><strong>Art.</strong> Friendly, consistent drawings for every page is the biggest job. We start with one simple style and public-domain packs.</li>
+    <li><strong>Page numbers.</strong> A reprint could shift pages. The page map is one data file per book.</li>
+    <li><strong>Hosting size.</strong> GitHub Pages allows 1 GB per site. Later grades may need their own repositories.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Progress log</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>Date</th><th>What happened</th></tr>
+    <tr><td>2026-12-10</td><td>Plan agreed. Starter files, rules and folder layout written.</td></tr>
+  </table>
+  </div>
+</section>
+
+<footer>
+  PagePlay is an independent, open-source project. It is not affiliated with NCERT, CBSE or any school. <a href="index.html">Home</a>
+</footer>
+
+</div>
+</body>
+</html>
