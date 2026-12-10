@@ -1,0 +1,82 @@
+{
+  "page": 132,
+  "kind": "activity",
+  "title": "Ways to go",
+  "picture": "ant",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "The ant walks along the lines. It goes only right or up.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many ways can the ant reach the sweet?",
+            "show": [
+              { "route": { "cols": 1, "rows": 1, "path": "RU", "from": "ant", "to": "sweet" } },
+              { "route": { "cols": 1, "rows": 1, "path": "UR", "from": "ant", "to": "sweet", "tint": "blue" } }
+            ],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "Each picture shows a different way. Count the ways."
+          },
+          {
+            "show": [
+              { "route": { "cols": 2, "rows": 1, "path": "RRU", "from": "ant", "to": "sweet" } },
+              { "route": { "cols": 2, "rows": 1, "path": "RUR", "from": "ant", "to": "sweet", "tint": "blue" } },
+              { "route": { "cols": 2, "rows": 1, "path": "URR", "from": "ant", "to": "sweet", "tint": "green" } }
+            ],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Each picture shows a different way. Count the ways."
+          },
+          {
+            "say": "Here is one way. How many ways are there in all?",
+            "show": [
+              { "route": { "cols": 2, "rows": 2, "path": "RRUU", "from": "ant", "to": "sweet" } }
+            ],
+            "answer": 6,
+            "choices": [4, 5, 6],
+            "hint": "Three ways start with right. Three more start with up."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Find the number names.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each number to its name.",
+            "pairs": [
+              { "left": { "number": 11 }, "right": { "text": "eleven" } },
+              { "left": { "number": 13 }, "right": { "text": "thirteen" } },
+              { "left": { "number": 15 }, "right": { "text": "fifteen" } },
+              { "left": { "number": 18 }, "right": { "text": "eighteen" } }
+            ],
+            "hint": "Say the number out loud. Listen to how the name begins."
+          },
+          {
+            "pairs": [
+              { "left": { "number": 12 }, "right": { "text": "twelve" } },
+              { "left": { "number": 14 }, "right": { "text": "fourteen" } },
+              { "left": { "number": 17 }, "right": { "text": "seventeen" } },
+              { "left": { "number": 20 }, "right": { "text": "twenty" } }
+            ],
+            "hint": "Say the number out loud. Listen to how the name begins."
+          },
+          {
+            "pairs": [
+              { "left": { "number": 16 }, "right": { "text": "sixteen" } },
+              { "left": { "number": 60 }, "right": { "text": "sixty" } },
+              { "left": { "number": 19 }, "right": { "text": "nineteen" } },
+              { "left": { "number": 90 }, "right": { "text": "ninety" } }
+            ],
+            "hint": "Teen names end in teen. Ty names are tens."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw a small grid of squares. Ask how many ways a toy can go from one corner to the other."
+}

@@ -1,0 +1,100 @@
+{
+  "page": 137,
+  "kind": "activity",
+  "title": "Think it through",
+  "picture": "scissors",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Listen to the puzzle. Tap the answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I doubled a number and got 14. What was my number?",
+            "options": [{ "number": 7 }, { "number": 12 }, { "number": 28 }],
+            "answer": 0,
+            "hint": "Double means a number plus itself. Try each card."
+          },
+          {
+            "say": "I doubled a number and got 20. What was my number?",
+            "options": [{ "number": 18 }, { "number": 40 }, { "number": 10 }],
+            "answer": 2,
+            "hint": "Double means a number plus itself. Try each card."
+          },
+          {
+            "say": "A ribbon is 4 metres long. How many cuts make 1-metre pieces?",
+            "options": [{ "number": 3 }, { "number": 4 }, { "number": 5 }],
+            "answer": 0,
+            "hint": "Draw the ribbon and mark the cuts. The last piece needs no cut."
+          },
+          {
+            "say": "A rope is 7 metres long. How many cuts make 1-metre pieces?",
+            "options": [{ "number": 7 }, { "number": 6 }, { "number": 8 }],
+            "answer": 1,
+            "hint": "Draw the rope and mark the cuts. The last piece needs no cut."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Three arms meet at 5 in the middle. Each arm makes 15.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number finishes this arm?",
+            "show": [{ "text": "5 + 2 + ?" }],
+            "options": [{ "number": 8 }, { "number": 7 }, { "number": 6 }],
+            "answer": 0,
+            "hint": "Add the numbers you see. Count on to 15."
+          },
+          {
+            "show": [{ "text": "5 + 3 + ?" }],
+            "options": [{ "number": 6 }, { "number": 7 }, { "number": 8 }],
+            "answer": 1,
+            "hint": "Add the numbers you see. Count on to 15."
+          },
+          {
+            "show": [{ "text": "5 + 4 + ?" }],
+            "options": [{ "number": 5 }, { "number": 7 }, { "number": 6 }],
+            "answer": 2,
+            "hint": "Add the numbers you see. Count on to 15."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Pretend these are calculator keys. Use only these.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 12 with only the 4 key.",
+            "target": 12,
+            "pieces": [{ "item": { "number": 4 }, "value": 4 }],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          },
+          {
+            "say": "Make 19 with only 3 and 5.",
+            "target": 19,
+            "pieces": [
+              { "item": { "number": 3 }, "value": 3 },
+              { "item": { "number": 5 }, "value": 5 }
+            ],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          },
+          {
+            "say": "Make 25 with only 2 and 7.",
+            "target": 25,
+            "pieces": [
+              { "item": { "number": 2 }, "value": 2 },
+              { "item": { "number": 7 }, "value": 7 }
+            ],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Fold a paper strip into equal parts. Count the folds and the pieces together."
+}

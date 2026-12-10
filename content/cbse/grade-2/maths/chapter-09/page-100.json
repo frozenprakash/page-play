@@ -1,0 +1,107 @@
+{
+  "page": 100,
+  "kind": "activity",
+  "title": "Name the seasons",
+  "picture": "umbrella",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "Each season has a name.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each picture to its season.",
+            "pairs": [
+              { "left": { "picture": "sun" }, "right": { "text": "summer", "label": "summer" } },
+              { "left": { "picture": "rain-cloud" }, "right": { "text": "rainy season", "label": "rainy season" } },
+              { "left": { "picture": "snowflake" }, "right": { "text": "winter", "label": "winter" } },
+              { "left": { "picture": "blossom" }, "right": { "text": "spring", "label": "spring" } },
+              { "left": { "picture": "fallen-leaf" }, "right": { "text": "autumn", "label": "autumn" } }
+            ],
+            "hint": "Tap a word to hear it. Think of the weather in that season."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Each season has its own things.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which season does it go with?",
+            "bins": [
+              { "label": "summer", "picture": "sun" },
+              { "label": "rainy season", "picture": "rain-cloud" },
+              { "label": "winter", "picture": "snowflake" }
+            ],
+            "items": [
+              { "item": { "picture": "mango" }, "bin": 0 },
+              { "item": { "picture": "umbrella" }, "bin": 1 },
+              { "item": { "picture": "coat" }, "bin": 2 },
+              { "item": { "picture": "hand-fan" }, "bin": 0 },
+              { "item": { "picture": "frog" }, "bin": 1 },
+              { "item": { "picture": "gloves" }, "bin": 2 }
+            ],
+            "hint": "Is it for hot days, rainy days or cold days?"
+          },
+          {
+            "items": [
+              { "item": { "picture": "ice-cream" }, "bin": 0 },
+              { "item": { "picture": "lightning" }, "bin": 1 },
+              { "item": { "picture": "scarf" }, "bin": 2 },
+              { "item": { "picture": "watermelon" }, "bin": 0 },
+              { "item": { "picture": "rainbow" }, "bin": 1 },
+              { "item": { "picture": "wool", "label": "wool" }, "bin": 2 }
+            ],
+            "bins": [
+              { "label": "summer", "picture": "sun" },
+              { "label": "rainy season", "picture": "rain-cloud" },
+              { "label": "winter", "picture": "snowflake" }
+            ],
+            "hint": "Is it for hot days, rainy days or cold days?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Listen. Then tap the season.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The days are long and very hot. Which season is it?",
+            "options": [
+              { "text": "winter", "label": "winter" },
+              { "text": "rainy season", "label": "rainy season" },
+              { "text": "summer", "label": "summer" }
+            ],
+            "answer": 2,
+            "hint": "Summer is the hottest season."
+          },
+          {
+            "say": "Dark clouds come. It rains and rains. Which season is it?",
+            "options": [
+              { "text": "rainy season", "label": "rainy season" },
+              { "text": "autumn", "label": "autumn" },
+              { "text": "summer", "label": "summer" }
+            ],
+            "answer": 0,
+            "hint": "Lots of rain falls in the rainy season."
+          },
+          {
+            "say": "It is cold. We wear sweaters. Which season is it?",
+            "options": [
+              { "text": "spring", "label": "spring" },
+              { "text": "winter", "label": "winter" },
+              { "text": "summer", "label": "summer" }
+            ],
+            "answer": 1,
+            "hint": "Winter is the cold season. In some places snow falls."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a seasons chart together. Draw what you eat and wear in each season."
+}

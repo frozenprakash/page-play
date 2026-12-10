@@ -1,0 +1,82 @@
+{
+  "page": 60,
+  "kind": "activity",
+  "title": "Hop back to take away",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Count back to take away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away 8 from 17. Hop 8 steps back.",
+            "from": 17,
+            "hops": 8,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "rabbit"
+          },
+          {
+            "say": "Take away 7 from 13. Hop 7 steps back.",
+            "from": 13,
+            "hops": 7,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "rabbit"
+          },
+          {
+            "say": "Take away 17 from 31. Hop 17 steps back.",
+            "from": 31,
+            "hops": 17,
+            "direction": "back",
+            "strip": [11, 31],
+            "hopper": "rabbit"
+          },
+          {
+            "say": "Take away 15 from 24. Hop 15 steps back.",
+            "from": 24,
+            "hops": 15,
+            "direction": "back",
+            "strip": [5, 25],
+            "hopper": "rabbit"
+          },
+          {
+            "say": "Take away 18 from 26. Hop 18 steps back.",
+            "from": 26,
+            "hops": 18,
+            "direction": "back",
+            "strip": [6, 26],
+            "hopper": "rabbit"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now take away with beads.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away. Tap the answer.",
+            "a": 16,
+            "b": 9,
+            "op": "-",
+            "with": "beads",
+            "choices": [6, 7, 8],
+            "hint": "Count back one bead at a time."
+          },
+          {
+            "a": 14,
+            "b": 6,
+            "op": "-",
+            "with": "beads",
+            "choices": [7, 8, 9],
+            "hint": "Count back one bead at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk a strip from 1 to 30. Call out take-away sums for your child to hop back."
+}

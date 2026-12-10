@@ -1,0 +1,67 @@
+{
+  "page": 68,
+  "kind": "activity",
+  "title": "Take-away stories",
+  "picture": "shell",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Listen to the story. Then take away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Anu has 62 shells. She gives away 27. How many are left?",
+            "a": 62,
+            "b": 27,
+            "op": "-"
+          },
+          {
+            "say": "A bus has 53 people. 19 get off. How many are still on?",
+            "a": 53,
+            "b": 19,
+            "op": "-"
+          },
+          {
+            "say": "There are 50 balloons. 14 burst. How many are left?",
+            "a": 50,
+            "b": 14,
+            "op": "-"
+          },
+          {
+            "say": "A shop has 81 bangles. It sells 48. How many are left?",
+            "a": 81,
+            "b": 48,
+            "op": "-"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Find the missing number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "43 birds were on a tree. Now there are 68. How many came?",
+            "a": 43,
+            "b": 25,
+            "op": "+",
+            "find": "part",
+            "choices": [15, 25, 35],
+            "hint": "Count on from the smaller number to the bigger one."
+          },
+          {
+            "say": "Sam has bounced a ball 27 times. How many more to make 45?",
+            "a": 27,
+            "b": 18,
+            "op": "+",
+            "find": "part",
+            "choices": [18, 22, 28],
+            "hint": "Count on from the smaller number to the bigger one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Solve one story with sticks and one in columns. Ask which way felt easier."
+}

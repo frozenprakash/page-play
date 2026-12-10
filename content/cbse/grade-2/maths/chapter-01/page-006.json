@@ -1,0 +1,87 @@
+{
+  "page": 6,
+  "kind": "activity",
+  "title": "Ten tens make 100",
+  "picture": "abacus",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Put the bundles together. Count in tens.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "a": 70,
+            "b": 30,
+            "op": "+",
+            "with": "bundles",
+            "signs": false,
+            "choices": [73, 90, 100],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          },
+          {
+            "a": 50,
+            "b": 50,
+            "op": "+",
+            "with": "bundles",
+            "signs": false,
+            "choices": [10, 90, 100],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          },
+          {
+            "a": 40,
+            "b": 60,
+            "op": "+",
+            "with": "bundles",
+            "signs": false,
+            "choices": [46, 90, 100],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          },
+          {
+            "a": 20,
+            "b": 80,
+            "op": "+",
+            "with": "bundles",
+            "signs": false,
+            "choices": [28, 90, 100],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Add bundles to make 100.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 100.",
+            "target": 100,
+            "start": 60,
+            "pieces": [{ "item": { "bundles": 10 }, "value": 10 }],
+            "hint": "Count on in tens until you reach 100."
+          },
+          {
+            "target": 100,
+            "start": 30,
+            "pieces": [{ "item": { "bundles": 10 }, "value": 10 }],
+            "hint": "Count on in tens until you reach 100."
+          },
+          {
+            "target": 100,
+            "start": 80,
+            "pieces": [{ "item": { "bundles": 10 }, "value": 10 }],
+            "hint": "Count on in tens until you reach 100."
+          },
+          {
+            "target": 100,
+            "start": 10,
+            "pieces": [{ "item": { "bundles": 10 }, "value": 10 }],
+            "hint": "Count on in tens until you reach 100."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make ten bundles of ten sticks. Split them into two heaps and count each heap."
+}

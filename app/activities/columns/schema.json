@@ -1,0 +1,15 @@
+{
+  "title": "columns round",
+  "type": "object",
+  "required": ["a", "b", "op"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "a": { "type": "integer", "minimum": 1, "maximum": 99 },
+    "b": { "type": "integer", "minimum": 0, "maximum": 99 },
+    "op": { "enum": ["+", "-"] },
+    "model": { "enum": ["none", "bundles"] },
+    "rupees": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,103 @@
+{
+  "page": 62,
+  "kind": "activity",
+  "title": "Read the jumps back",
+  "picture": "squirrel",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Jump back the tens first. Then hop back the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away 23 from 47. Jump back 2 tens first.",
+            "from": 47,
+            "hops": 2,
+            "direction": "back",
+            "by": 10,
+            "strip": [7, 57],
+            "hopper": "squirrel",
+            "hint": "Each hop back is ten less. Count back in tens."
+          },
+          {
+            "say": "Now hop 3 ones back.",
+            "from": 27,
+            "hops": 3,
+            "direction": "back",
+            "strip": [20, 40],
+            "hopper": "squirrel"
+          },
+          {
+            "say": "Take away 25 from 42. Jump back 2 tens first.",
+            "from": 42,
+            "hops": 2,
+            "direction": "back",
+            "by": 10,
+            "strip": [2, 52],
+            "hopper": "squirrel",
+            "hint": "Each hop back is ten less. Count back in tens."
+          },
+          {
+            "say": "Now hop 5 ones back.",
+            "from": 22,
+            "hops": 5,
+            "direction": "back",
+            "strip": [10, 30],
+            "hopper": "squirrel"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Look at the jumps on the number line.",
+      "data": {
+        "rounds": [
+          {
+            "say": "It went back from 38 to 26. How much was taken away?",
+            "show": [
+              { "numberline": { "from": 0, "to": 40, "step": 10, "mark": [26, 38] } },
+              { "text": "38 − ? = 26" }
+            ],
+            "answer": 12,
+            "choices": [2, 12, 22],
+            "hint": "Count back ten first. Then count back the ones."
+          },
+          {
+            "say": "It went back from 42 to 27. How much was taken away?",
+            "show": [
+              { "numberline": { "from": 0, "to": 50, "step": 10, "mark": [27, 42] } },
+              { "text": "42 − ? = 27" }
+            ],
+            "answer": 15,
+            "choices": [5, 15, 25],
+            "hint": "Count back ten first. Then count back the ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away. Tap the answer.",
+            "a": 25,
+            "b": 25,
+            "op": "-",
+            "choices": [0, 25, 50],
+            "hint": "Taking away all of it leaves nothing."
+          },
+          {
+            "a": 17,
+            "b": 0,
+            "op": "-",
+            "choices": [0, 16, 17],
+            "hint": "Taking away nothing leaves the same number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Give 10 pretend rupees. Spend all of it, then none. Ask what is left each time."
+}

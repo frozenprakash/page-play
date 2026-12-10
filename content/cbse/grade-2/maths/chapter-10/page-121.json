@@ -1,0 +1,91 @@
+{
+  "page": 121,
+  "kind": "activity",
+  "title": "At the shop",
+  "picture": "shopping-cart",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Let us go shopping. Add the prices first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The kite costs 25 rupees and the ball costs 18. How much altogether?",
+            "a": 25,
+            "b": 18,
+            "op": "+",
+            "choices": [33, 43, 53],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "You have 50 rupees. How many rupees are left?",
+            "a": 50,
+            "b": 43,
+            "op": "-",
+            "choices": [3, 7, 17],
+            "hint": "Count up from the money spent to the money you had."
+          },
+          {
+            "say": "The cap costs 22 rupees and the juice costs 15. How much altogether?",
+            "a": 22,
+            "b": 15,
+            "op": "+",
+            "choices": [27, 37, 47],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "You have 50 rupees. How many rupees are left?",
+            "a": 50,
+            "b": 37,
+            "op": "-",
+            "choices": [13, 23, 27],
+            "hint": "Count up from the money spent to the money you had."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Sometimes you need more money.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The book costs 35 rupees and the pen costs 14. How much altogether?",
+            "a": 35,
+            "b": 14,
+            "op": "+",
+            "choices": [39, 49, 59],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "You have 40 rupees. How many more rupees do you need?",
+            "a": 40,
+            "b": 9,
+            "op": "+",
+            "find": "part",
+            "choices": [9, 11, 19],
+            "hint": "Count on from your money up to the price."
+          },
+          {
+            "say": "The doll costs 38 rupees and the balloon costs 10. How much altogether?",
+            "a": 38,
+            "b": 10,
+            "op": "+",
+            "choices": [39, 48, 58],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "You have 30 rupees. How many more rupees do you need?",
+            "a": 30,
+            "b": 18,
+            "op": "+",
+            "find": "part",
+            "choices": [8, 18, 28],
+            "hint": "Count on from your money up to the price."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Before paying at a shop, ask: will our money be enough? How much will be left?"
+}

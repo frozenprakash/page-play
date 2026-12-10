@@ -1,0 +1,74 @@
+{
+  "page": 78,
+  "kind": "activity",
+  "title": "The balance tips",
+  "picture": "weighing-scale",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Find the lightest thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which is the lightest?",
+            "options": [{ "picture": "television" }, { "picture": "flower" }, { "picture": "school-bag" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the easiest to lift?"
+          },
+          {
+            "options": [{ "picture": "pumpkin" }, { "picture": "grapes" }, { "picture": "feather" }],
+            "answer": 2,
+            "hint": "Think of lifting each one. Which is the easiest to lift?"
+          },
+          {
+            "options": [{ "picture": "boots" }, { "picture": "sock" }, { "picture": "shoe" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the easiest to lift?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "On a balance, the heavier side goes down.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which side will go down?",
+            "show": [{ "balance": { "left": { "picture": "brick" }, "right": { "picture": "feather" }, "down": "ask" } }],
+            "options": [{ "picture": "brick" }, { "picture": "feather" }],
+            "answer": 0,
+            "hint": "The heavier thing pulls its side down."
+          },
+          {
+            "show": [{ "balance": { "left": { "picture": "leaf" }, "right": { "picture": "coconut" }, "down": "ask" } }],
+            "options": [{ "picture": "leaf" }, { "picture": "coconut" }],
+            "answer": 1,
+            "hint": "The heavier thing pulls its side down."
+          },
+          {
+            "show": [{ "balance": { "left": { "picture": "pineapple" }, "right": { "picture": "peanuts" }, "down": "ask" } }],
+            "options": [{ "picture": "pineapple" }, { "picture": "peanuts" }],
+            "answer": 0,
+            "hint": "The heavier thing pulls its side down."
+          },
+          {
+            "say": "Which is heavier?",
+            "show": [{ "balance": { "left": { "picture": "pen" }, "right": { "picture": "shoe" }, "down": "right" } }],
+            "options": [{ "picture": "pen" }, { "picture": "shoe" }],
+            "answer": 1,
+            "hint": "The lower side holds the heavier thing."
+          },
+          {
+            "say": "Which is lighter?",
+            "show": [{ "balance": { "left": { "picture": "melon" }, "right": { "picture": "egg" }, "down": "left" } }],
+            "options": [{ "picture": "melon" }, { "picture": "egg" }],
+            "answer": 1,
+            "hint": "The higher side holds the lighter thing."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hold out both arms like a balance. Put a heavy thing in one hand; let that arm drop."
+}

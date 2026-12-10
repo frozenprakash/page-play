@@ -1,0 +1,102 @@
+{
+  "page": 17,
+  "kind": "activity",
+  "title": "Find the same shape",
+  "picture": "globe",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Tap every one that fits. Then tap Done.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every thing shaped like a drum.",
+            "items": [
+              { "picture": "drum" }, { "picture": "ball" }, { "picture": "tin" },
+              { "picture": "box" }, { "picture": "candle" }, { "picture": "globe" }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "A drum is round with two flat ends. Find things like it."
+          },
+          {
+            "say": "Tap every thing shaped like a ball.",
+            "items": [
+              { "picture": "box" }, { "picture": "orange" }, { "picture": "tin" },
+              { "picture": "globe" }, { "picture": "ice-cream" }, { "picture": "plain-ball" }
+            ],
+            "answer": [1, 3, 5],
+            "layout": "grid",
+            "hint": "A ball is round all over. Find things like it."
+          },
+          {
+            "say": "Tap every thing shaped like a box.",
+            "items": [
+              { "picture": "orange" }, { "picture": "juice-box" }, { "picture": "candle" },
+              { "picture": "book" }, { "picture": "chocolate" }, { "picture": "globe" }
+            ],
+            "answer": [1, 3, 4],
+            "layout": "grid",
+            "hint": "A box has flat sides and corners. Find things like it."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the shape that looks like this.",
+            "show": [{ "picture": "ice-cream" }],
+            "options": [
+              { "solid": "sphere", "tint": "blue", "label": "sphere" },
+              { "solid": "cone", "tint": "red", "label": "cone" },
+              { "solid": "cuboid", "tint": "orange", "label": "cuboid" }
+            ],
+            "answer": 1,
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Tap the shape that looks like this.",
+            "show": [{ "picture": "tin" }],
+            "options": [
+              { "solid": "cylinder", "tint": "green", "label": "cylinder" },
+              { "solid": "cube", "tint": "purple", "label": "cube" },
+              { "solid": "sphere", "tint": "blue", "label": "sphere" }
+            ],
+            "answer": 0,
+            "hint": "Look at each shape. Find the one that looks the same."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Three things have the same shape. One does not.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the odd one out.",
+            "options": [{ "picture": "orange" }, { "picture": "ball" }, { "picture": "box" }, { "picture": "globe" }],
+            "answer": 2,
+            "hint": "Three have the same shape. Find the one that is different."
+          },
+          {
+            "say": "Tap the odd one out.",
+            "options": [{ "picture": "carrot" }, { "picture": "party-hat" }, { "picture": "ice-cream" }, { "picture": "tin" }],
+            "answer": 3,
+            "hint": "Three have the same shape. Find the one that is different."
+          },
+          {
+            "say": "Tap the odd one out.",
+            "options": [{ "picture": "book" }, { "picture": "globe" }, { "picture": "juice-box" }, { "picture": "box" }],
+            "answer": 1,
+            "hint": "Three have the same shape. Find the one that is different."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put a ball, a box and a tin on the floor. Sort kitchen things next to the one they look like."
+}

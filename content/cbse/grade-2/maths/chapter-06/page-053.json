@@ -1,0 +1,79 @@
+{
+  "page": 53,
+  "kind": "activity",
+  "title": "Hop on the bead string",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Count on along the beads.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Start at 23. Hop 11 steps forward. Where do you land?",
+            "from": 23,
+            "hops": 11,
+            "strip": [20, 40]
+          },
+          {
+            "say": "Start at 41. Hop 15 steps forward. Where do you land?",
+            "from": 41,
+            "hops": 15,
+            "strip": [40, 60]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Add the tens first. Then add the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add 46 and 32. First hop 3 tens forward.",
+            "from": 46,
+            "hops": 3,
+            "by": 10,
+            "strip": [6, 96],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 2 ones forward.",
+            "from": 76,
+            "hops": 2,
+            "strip": [70, 90]
+          },
+          {
+            "say": "Add 38 and 45. First hop 4 tens forward.",
+            "from": 38,
+            "hops": 4,
+            "by": 10,
+            "strip": [8, 98],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 5 ones forward.",
+            "from": 78,
+            "hops": 5,
+            "strip": [70, 90]
+          },
+          {
+            "say": "Add 27 and 52. First hop 5 tens forward.",
+            "from": 27,
+            "hops": 5,
+            "by": 10,
+            "strip": [7, 97],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 2 ones forward.",
+            "from": 77,
+            "hops": 2,
+            "strip": [70, 90]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a string of beads that changes colour after every ten. Add by sliding a ten at a time."
+}

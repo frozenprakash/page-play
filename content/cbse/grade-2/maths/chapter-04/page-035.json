@@ -1,0 +1,13 @@
+{
+  "page": 35,
+  "kind": "listen",
+  "title": "Shapes play hide and seek",
+  "picture": "house",
+  "say": "Two shapes play hide and seek at home. One is a circle. One is a rectangle. Each hides behind a thing with its own shape. Can you guess where?",
+  "talk": [
+    "Where could a circle hide in your home?",
+    "Where could a rectangle hide?",
+    "Which hiding place would you pick?"
+  ],
+  "grownups": "Read the picture story together. Point to each thing a shape hides behind."
+}

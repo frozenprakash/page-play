@@ -33,3 +33,7 @@
 .stage.tight-2 .count-show .hands svg { max-width: 92px; }
 .stage.tight-3 .count-show .hands svg { max-width: 76px; }
 .stage.tight-3 .count-tile { width: 72px; height: 72px; font-size: 38px; }
+
+/* Big drawings (a balance, a calendar) give up height too when the round is tight. */
+.stage.tight-2 .count-show { --fit: 26dvh; }
+.stage.tight-3 .count-show { --fit: 19dvh; }

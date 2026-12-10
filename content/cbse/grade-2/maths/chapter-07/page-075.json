@@ -1,0 +1,17 @@
+{
+  "page": 75,
+  "kind": "together",
+  "title": "Measure with anything",
+  "picture": "hand",
+  "say": "Let us measure things at home with things we have.",
+  "need": ["A notebook with lines", "A pencil", "A spoon, an eraser or a toy block"],
+  "do": [
+    "Put your hand flat on a lined page. Draw around it.",
+    "Count how many lines your hand covers.",
+    "Pick a spoon. Guess how many spoons long your bed is.",
+    "Move the spoon along the bed, end to end. Count each time.",
+    "Measure a door and a wall in the same way.",
+    "Was your guess close?"
+  ],
+  "grownups": "Use the same thing for every measure, so the numbers can be compared."
+}

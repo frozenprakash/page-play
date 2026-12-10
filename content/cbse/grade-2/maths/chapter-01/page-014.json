@@ -1,0 +1,93 @@
+{
+  "page": 14,
+  "kind": "activity",
+  "title": "Who came first?",
+  "picture": "flag",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "The animals are racing to the flag.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the animal that is first.",
+            "items": [
+              { "picture": "flag" }, { "picture": "horse" }, { "picture": "dog" },
+              { "picture": "rabbit" }, { "picture": "cat" }, { "picture": "duck" }
+            ],
+            "answer": [1],
+            "layout": "row",
+            "hint": "Start at the flag. Count first, second, third."
+          },
+          {
+            "say": "Tap the animal that is third.",
+            "items": [
+              { "picture": "flag" }, { "picture": "horse" }, { "picture": "dog" },
+              { "picture": "rabbit" }, { "picture": "cat" }, { "picture": "duck" }
+            ],
+            "answer": [3],
+            "layout": "row",
+            "hint": "Start at the flag. Count first, second, third."
+          },
+          {
+            "say": "Tap the animal that is last.",
+            "items": [
+              { "picture": "flag" }, { "picture": "horse" }, { "picture": "dog" },
+              { "picture": "rabbit" }, { "picture": "cat" }, { "picture": "duck" }
+            ],
+            "answer": [5],
+            "layout": "row",
+            "hint": "Start at the flag. Count first, second, third."
+          },
+          {
+            "say": "Tap the animal that is fourth.",
+            "items": [
+              { "picture": "flag" }, { "picture": "horse" }, { "picture": "dog" },
+              { "picture": "rabbit" }, { "picture": "cat" }, { "picture": "duck" }
+            ],
+            "answer": [4],
+            "layout": "row",
+            "hint": "Start at the flag. Count first, second, third."
+          },
+          {
+            "say": "Tap the animal that is second.",
+            "items": [
+              { "picture": "flag" }, { "picture": "horse" }, { "picture": "dog" },
+              { "picture": "rabbit" }, { "picture": "cat" }, { "picture": "duck" }
+            ],
+            "answer": [2],
+            "layout": "row",
+            "hint": "Start at the flag. Count first, second, third."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chart",
+      "say": "This is a calendar for August.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Independence Day is on 15 August. Tap 15.",
+            "board": { "month": "August", "days": 31, "first": "Sat" },
+            "answer": [15],
+            "hint": "Count along the dates to 15."
+          },
+          {
+            "say": "Tap every Sunday.",
+            "board": { "month": "August", "days": 31, "first": "Sat" },
+            "answer": [2, 9, 16, 23, 30],
+            "hint": "Find Sun at the top. Tap every date under it."
+          },
+          {
+            "say": "Tap the last date of the month.",
+            "board": { "month": "August", "days": 31, "first": "Sat" },
+            "answer": [31],
+            "hint": "The last date is the biggest number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Line up toys for a pretend race. Ask which toy is first, third and last."
+}

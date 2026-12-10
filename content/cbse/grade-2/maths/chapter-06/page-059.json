@@ -1,0 +1,71 @@
+{
+  "page": 59,
+  "kind": "activity",
+  "title": "Diyas left over",
+  "picture": "lamp",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Some diyas are sold. How many are left?",
+      "data": {
+        "rounds": [
+          {
+            "say": "A potter made 65 diyas. She sold 25. How many are left?",
+            "a": 65,
+            "b": 25,
+            "op": "-",
+            "with": "bundles",
+            "choices": [30, 40, 90],
+            "hint": "Take away the ones first. Then take away the tens."
+          },
+          {
+            "say": "Next day she made 58. She sold 30. How many are left?",
+            "a": 58,
+            "b": 30,
+            "op": "-",
+            "with": "bundles",
+            "choices": [18, 28, 88],
+            "hint": "Take away the ones first. Then take away the tens."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "You can also count back on the beads.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away 11 from 34. Hop 11 steps back.",
+            "from": 34,
+            "hops": 11,
+            "direction": "back",
+            "strip": [20, 40]
+          },
+          {
+            "say": "Take away 13 from 45. Hop 13 steps back.",
+            "from": 45,
+            "hops": 13,
+            "direction": "back",
+            "strip": [30, 50]
+          },
+          {
+            "say": "Take away 15 from 28. Hop 15 steps back.",
+            "from": 28,
+            "hops": 15,
+            "direction": "back",
+            "strip": [10, 30]
+          },
+          {
+            "say": "Take away 14 from 41. Hop 14 steps back.",
+            "from": 41,
+            "hops": 14,
+            "direction": "back",
+            "strip": [25, 45]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put out 30 beans. Take some away and count back to find how many are left."
+}

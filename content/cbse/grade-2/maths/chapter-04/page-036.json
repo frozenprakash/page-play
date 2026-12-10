@@ -1,0 +1,69 @@
+{
+  "page": 36,
+  "kind": "activity",
+  "title": "Find a hiding place",
+  "picture": "door",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Each shape hides behind a thing of the same shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Where can this shape hide?",
+            "show": [{ "shape": "circle", "tint": "red" }],
+            "options": [{ "picture": "book" }, { "picture": "plate" }, { "picture": "sandwich" }],
+            "answer": 1,
+            "hint": "Find a thing with the same outline."
+          },
+          {
+            "show": [{ "shape": "rectangle", "tint": "green" }],
+            "options": [{ "picture": "door" }, { "picture": "coin" }, { "picture": "mountain" }],
+            "answer": 0,
+            "hint": "Find a thing with the same outline."
+          },
+          {
+            "show": [{ "shape": "triangle", "tint": "yellow" }],
+            "options": [{ "picture": "window" }, { "picture": "biscuit" }, { "picture": "sandwich" }],
+            "answer": 2,
+            "hint": "Find a thing with the same outline."
+          },
+          {
+            "show": [{ "shape": "square", "tint": "blue" }],
+            "options": [{ "picture": "phone" }, { "picture": "window" }, { "picture": "wheel" }],
+            "answer": 1,
+            "hint": "A square has four sides, all the same length."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Now all four shapes play.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each shape to its hiding place.",
+            "pairs": [
+              { "left": { "shape": "circle", "tint": "red" }, "right": { "picture": "wheel" } },
+              { "left": { "shape": "rectangle", "tint": "green" }, "right": { "picture": "envelope" } },
+              { "left": { "shape": "triangle", "tint": "yellow" }, "right": { "picture": "mountain" } },
+              { "left": { "shape": "square", "tint": "blue" }, "right": { "picture": "window" } }
+            ],
+            "hint": "Find a thing with the same outline."
+          },
+          {
+            "pairs": [
+              { "left": { "shape": "circle", "tint": "red" }, "right": { "clock": 3 } },
+              { "left": { "shape": "rectangle", "tint": "green" }, "right": { "picture": "notebook" } },
+              { "left": { "shape": "triangle", "tint": "yellow" }, "right": { "picture": "sandwich" } },
+              { "left": { "shape": "square", "tint": "blue" }, "right": { "picture": "calendar" } }
+            ],
+            "hint": "Find a thing with the same outline."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hide a paper circle behind something round. Your child finds it, then hides one."
+}

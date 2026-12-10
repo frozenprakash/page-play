@@ -1,0 +1,87 @@
+{
+  "page": 118,
+  "kind": "activity",
+  "title": "Hit the stars",
+  "picture": "star",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Hit a star to win rupees. Each star shows what it wins.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many rupees altogether?",
+            "show": [
+              { "shape": "star", "tint": "red", "label": "2" },
+              { "shape": "star", "tint": "green", "label": "10" }
+            ],
+            "answer": 12,
+            "choices": [10, 12, 14],
+            "hint": "Add the numbers on the stars."
+          },
+          {
+            "show": [
+              { "shape": "star", "tint": "blue", "label": "5" },
+              { "shape": "star", "tint": "blue", "label": "5" },
+              { "shape": "star", "tint": "yellow", "label": "1" }
+            ],
+            "answer": 11,
+            "choices": [10, 11, 15],
+            "hint": "Add the numbers on the stars."
+          },
+          {
+            "show": [
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "red", "label": "2" }
+            ],
+            "answer": 22,
+            "choices": [20, 22, 24],
+            "hint": "Add the numbers on the stars."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now add three or four stars.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many rupees altogether?",
+            "show": [
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "green", "label": "10" },
+              { "shape": "star", "tint": "red", "label": "2" }
+            ],
+            "answer": 32,
+            "choices": [22, 30, 32],
+            "hint": "Start with the biggest number. Then count on the rest."
+          },
+          {
+            "show": [
+              { "shape": "star", "tint": "green", "label": "10" },
+              { "shape": "star", "tint": "green", "label": "10" },
+              { "shape": "star", "tint": "red", "label": "2" },
+              { "shape": "star", "tint": "red", "label": "2" }
+            ],
+            "answer": 24,
+            "choices": [4, 22, 24],
+            "hint": "Start with the biggest number. Then count on the rest."
+          },
+          {
+            "show": [
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "blue", "label": "5" },
+              { "shape": "star", "tint": "yellow", "label": "1" }
+            ],
+            "answer": 46,
+            "choices": [26, 45, 46],
+            "hint": "Start with the biggest number. Then count on the rest."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw stars on paper and write 1, 2, 5, 10 or 20 on each. Toss a bottle cap and add up the wins."
+}

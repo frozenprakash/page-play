@@ -1,0 +1,116 @@
+{
+  "page": 123,
+  "kind": "activity",
+  "title": "Our favourite colours",
+  "picture": "rainbow",
+  "steps": [
+    {
+      "engine": "graph",
+      "say": "Each child picked a favourite colour.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "red-circle", "count": 2, "label": "red" },
+              { "picture": "blue-circle", "count": 4, "label": "blue" },
+              { "picture": "yellow-circle", "count": 3, "label": "yellow" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          },
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "green-circle", "count": 3, "label": "green" },
+              { "picture": "red-circle", "count": 1, "label": "red" },
+              { "picture": "blue-circle", "count": 5, "label": "blue" },
+              { "picture": "yellow-circle", "count": 2, "label": "yellow" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now read the chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which has the most?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "red-circle", "count": 4, "label": "red" },
+                    { "picture": "green-circle", "count": 2, "label": "green" },
+                    { "picture": "blue-circle", "count": 7, "label": "blue" },
+                    { "picture": "yellow-circle", "count": 4, "label": "yellow" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "colour": "red" }, { "colour": "blue" }, { "colour": "green" }, { "colour": "yellow" }],
+            "answer": 1,
+            "hint": "Find the tallest column."
+          },
+          {
+            "say": "Which has the least?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "red-circle", "count": 4, "label": "red" },
+                    { "picture": "green-circle", "count": 2, "label": "green" },
+                    { "picture": "blue-circle", "count": 7, "label": "blue" },
+                    { "picture": "yellow-circle", "count": 4, "label": "yellow" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "colour": "yellow" }, { "colour": "red" }, { "colour": "blue" }, { "colour": "green" }],
+            "answer": 3,
+            "hint": "Find the shortest column."
+          },
+          {
+            "say": "Which colour has fewer than red?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "red-circle", "count": 4, "label": "red" },
+                    { "picture": "green-circle", "count": 2, "label": "green" },
+                    { "picture": "blue-circle", "count": 7, "label": "blue" },
+                    { "picture": "yellow-circle", "count": 4, "label": "yellow" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "colour": "blue" }, { "colour": "green" }, { "colour": "yellow" }],
+            "answer": 1,
+            "hint": "Find the red column. Look for a shorter one."
+          },
+          {
+            "say": "Which two are equal?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "red-circle", "count": 4, "label": "red" },
+                    { "picture": "green-circle", "count": 2, "label": "green" },
+                    { "picture": "blue-circle", "count": 7, "label": "blue" },
+                    { "picture": "yellow-circle", "count": 4, "label": "yellow" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "colour": "red" }, { "colour": "green" }, { "colour": "blue" }, { "colour": "yellow" }],
+            "answer": [0, 3],
+            "hint": "Find two columns of the same height."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask everyone at home their favourite colour. Put a button in a row for each answer."
+}

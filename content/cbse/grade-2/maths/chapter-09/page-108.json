@@ -1,0 +1,84 @@
+{
+  "page": 108,
+  "kind": "activity",
+  "title": "Read and set the clock",
+  "picture": "alarm-clock",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Read the short hand. The long hand is on 12.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What time is it?",
+            "show": [{ "clock": 10 }],
+            "answer": 10,
+            "choices": [2, 10, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "show": [{ "clock": 3 }],
+            "answer": 3,
+            "choices": [3, 9, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "show": [{ "clock": 12 }],
+            "answer": 12,
+            "choices": [1, 6, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "clock",
+      "say": "Now you set the clock. Tap a number to move the short hand.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Show 2 o'clock.",
+            "hour": 2,
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          },
+          {
+            "say": "Show 5 o'clock.",
+            "hour": 5,
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          },
+          {
+            "say": "Show 7 o'clock.",
+            "hour": 7,
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          },
+          {
+            "say": "Show 11 o'clock.",
+            "hour": 11,
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Find the right clock.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the clock that shows 4 o'clock.",
+            "options": [{ "clock": 8 }, { "clock": 4 }, { "clock": 12 }],
+            "answer": 1,
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "say": "Tap the clock that shows 9 o'clock.",
+            "options": [{ "clock": 9 }, { "clock": 3 }, { "clock": 6 }],
+            "answer": 0,
+            "hint": "Look at the short hand. It points to the hour."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw clock faces on paper plates. Call out an hour; your child sets the short hand."
+}

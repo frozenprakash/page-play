@@ -1,5 +1,5 @@
 {
-  "say": "Let us add and take away.",
+  "say": "Let us add, take away and multiply.",
   "data": {
     "rounds": [
       { "say": "Three ants. Two more come. How many now?", "a": 3, "b": 2, "op": "+", "with": { "picture": "ant" }, "signs": false, "choices": [4, 5, 6], "hint": "Count all the ants together." },
@@ -9,7 +9,11 @@
       { "say": "Six beads and three more. How many beads?", "a": 6, "b": 3, "op": "+", "with": "beads", "choices": [8, 9, 10] },
       { "say": "Nine counters. Take away four. How many are left?", "a": 9, "b": 4, "op": "-", "with": "tenframe", "choices": [4, 5, 6] },
       { "say": "Fourteen mangoes. Some are eaten. Six are left. How many were eaten?", "a": 14, "b": 8, "op": "-", "with": { "picture": "mango" }, "find": "part", "choices": [6, 7, 8, 9] },
-      { "say": "What is eight and five?", "a": 8, "b": 5, "op": "+", "choices": [12, 13, 14] }
+      { "say": "What is eight and five?", "a": 8, "b": 5, "op": "+", "choices": [12, 13, 14] },
+      { "say": "Thirty-four sticks and twenty-five more. How many sticks in all?", "a": 34, "b": 25, "op": "+", "with": "bundles", "choices": [49, 59, 69], "hint": "Count the bundles of ten. Then count the loose sticks." },
+      { "say": "Fifty-two sticks. Take away eighteen. How many are left?", "a": 52, "b": 18, "op": "-", "with": "bundles", "choices": [34, 44, 46] },
+      { "say": "Four plates. Three sweets on each. How many sweets?", "a": 4, "b": 3, "op": "x", "with": { "picture": "sweet", "holder": "plate" }, "as": "add", "choices": [7, 12, 9] },
+      { "say": "Three rows of five buttons. How many buttons?", "a": 3, "b": 5, "op": "x", "with": { "picture": "button", "layout": "array" }, "choices": [8, 15, 10] }
     ]
   }
 }

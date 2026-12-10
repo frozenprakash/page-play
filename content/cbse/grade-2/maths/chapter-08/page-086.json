@@ -1,0 +1,98 @@
+{
+  "page": 86,
+  "kind": "activity",
+  "title": "Three ways, one answer",
+  "picture": "banana",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Count the groups. Count one group. Then answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Five plates. Three bananas on each. How many bananas?",
+            "a": 5, "b": 3, "op": "x",
+            "with": { "picture": "banana", "holder": "plate" },
+            "choices": [8, 15, 18],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Four baskets. Four oranges in each. How many oranges?",
+            "a": 4, "b": 4, "op": "x",
+            "with": { "picture": "orange", "holder": "basket" },
+            "choices": [8, 12, 16],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Two rows. Five pencils in each row. How many pencils?",
+            "a": 2, "b": 5, "op": "x",
+            "with": { "picture": "pencil", "layout": "array" },
+            "choices": [7, 10, 12],
+            "hint": "Add one row at a time."
+          },
+          {
+            "say": "Three rows. Five balls in each row. How many balls?",
+            "a": 3, "b": 5, "op": "x",
+            "with": { "picture": "ball", "layout": "array" },
+            "choices": [8, 15, 20],
+            "hint": "Add one row at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Adding the same number is the same as times.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each sum to its × fact.",
+            "pairs": [
+              { "left": { "text": "6 + 6 + 6" }, "right": { "text": "3 × 6" } },
+              { "left": { "text": "5 + 5 + 5 + 5" }, "right": { "text": "4 × 5" } },
+              { "left": { "text": "7 + 7" }, "right": { "text": "2 × 7" } },
+              { "left": { "text": "10 + 10 + 10" }, "right": { "text": "3 × 10" } }
+            ],
+            "hint": "Count how many times the number is added."
+          },
+          {
+            "pairs": [
+              { "left": { "text": "8 + 8 + 8" }, "right": { "text": "3 × 8" } },
+              { "left": { "text": "4 + 4 + 4 + 4 + 4" }, "right": { "text": "5 × 4" } },
+              { "left": { "text": "9 + 9" }, "right": { "text": "2 × 9" } },
+              { "left": { "text": "2 + 2 + 2 + 2 + 2 + 2" }, "right": { "text": "6 × 2" } }
+            ],
+            "hint": "Count how many times the number is added."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each × fact to its answer.",
+            "pairs": [
+              { "left": { "text": "3 × 6" }, "right": { "number": 18 } },
+              { "left": { "text": "4 × 5" }, "right": { "number": 20 } },
+              { "left": { "text": "2 × 7" }, "right": { "number": 14 } },
+              { "left": { "text": "3 × 10" }, "right": { "number": 30 } }
+            ],
+            "hint": "Add the same number again and again."
+          },
+          {
+            "pairs": [
+              { "left": { "text": "3 × 8" }, "right": { "number": 24 } },
+              { "left": { "text": "5 × 4" }, "right": { "number": 20 } },
+              { "left": { "text": "2 × 9" }, "right": { "number": 18 } },
+              { "left": { "text": "6 × 2" }, "right": { "number": 12 } }
+            ],
+            "hint": "Add the same number again and again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write 5 + 5 + 5 on paper. Ask your child to say it with times, then find the answer."
+}

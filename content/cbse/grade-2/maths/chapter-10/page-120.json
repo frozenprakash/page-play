@@ -1,0 +1,121 @@
+{
+  "page": 120,
+  "kind": "activity",
+  "title": "Pay it many ways",
+  "picture": "purse",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "You can pay the same price in different ways.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Pay 46 rupees.",
+            "target": 46,
+            "pieces": [
+              { "item": { "note": 20 }, "value": 20 },
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "say": "Pay 46 rupees again. The money is different now.",
+            "target": 46,
+            "pieces": [
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 2 }, "value": 2 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "target": 46,
+            "pieces": [
+              { "item": { "coin": 20 }, "value": 20 },
+              { "item": { "coin": 10 }, "value": 10 },
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now a bigger price.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Pay 85 rupees.",
+            "target": 85,
+            "pieces": [
+              { "item": { "note": 50 }, "value": 50 },
+              { "item": { "note": 20 }, "value": 20 },
+              { "item": { "coin": 10 }, "value": 10 },
+              { "item": { "coin": 5 }, "value": 5 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "say": "Pay 85 rupees again. The money is different now.",
+            "target": 85,
+            "pieces": [
+              { "item": { "note": 20 }, "value": 20 },
+              { "item": { "coin": 5 }, "value": 5 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "target": 85,
+            "pieces": [
+              { "item": { "note": 50 }, "value": 50 },
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 2 }, "value": 2 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "One more price to pay.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Pay 63 rupees.",
+            "target": 63,
+            "pieces": [
+              { "item": { "note": 50 }, "value": 50 },
+              { "item": { "coin": 10 }, "value": 10 },
+              { "item": { "coin": 2 }, "value": 2 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "say": "Pay 63 rupees again. The money is different now.",
+            "target": 63,
+            "pieces": [
+              { "item": { "note": 20 }, "value": 20 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "target": 63,
+            "pieces": [
+              { "item": { "coin": 10 }, "value": 10 },
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 2 }, "value": 2 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a price like 54 rupees. Take turns paying it with real coins and notes in a new way."
+}

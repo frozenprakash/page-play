@@ -1,0 +1,117 @@
+{
+  "page": 127,
+  "kind": "activity",
+  "title": "Games we play",
+  "picture": "football",
+  "steps": [
+    {
+      "engine": "graph",
+      "say": "Each child shows the game they play.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "bat", "count": 6, "label": "cricket" },
+              { "picture": "football", "count": 4, "label": "football" },
+              { "picture": "badminton", "count": 3, "label": "badminton" },
+              { "picture": "hockey", "count": 2, "label": "hockey" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          },
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "kite", "count": 3, "label": "kite" },
+              { "picture": "skates", "count": 5, "label": "skates" },
+              { "picture": "yo-yo", "count": 2, "label": "yo-yo" },
+              { "picture": "basketball", "count": 4, "label": "basketball" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Here is the chart of games. Read it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many children play cricket?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 8, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 5, "label": "badminton" },
+                    { "picture": "hockey", "count": 4, "label": "hockey" }
+                  ]
+                }
+              }
+            ],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Count the pictures in that column."
+          },
+          {
+            "say": "How many children play football?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 8, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 5, "label": "badminton" },
+                    { "picture": "hockey", "count": 4, "label": "hockey" }
+                  ]
+                }
+              }
+            ],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count the pictures in that column."
+          },
+          {
+            "say": "How many more play cricket than hockey?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 8, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 5, "label": "badminton" },
+                    { "picture": "hockey", "count": 4, "label": "hockey" }
+                  ]
+                }
+              }
+            ],
+            "answer": 4,
+            "choices": [3, 4, 12],
+            "hint": "Count both columns. Take the small one from the big one."
+          },
+          {
+            "say": "How many play badminton or hockey, in all?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 8, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 5, "label": "badminton" },
+                    { "picture": "hockey", "count": 4, "label": "hockey" }
+                  ]
+                }
+              }
+            ],
+            "answer": 9,
+            "choices": [8, 9, 10],
+            "hint": "Count one column. Then count on the other."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At the park, count how many children play each game. Which game has the most?"
+}

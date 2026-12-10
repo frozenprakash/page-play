@@ -1,0 +1,83 @@
+{
+  "page": 87,
+  "kind": "activity",
+  "title": "Tables of 2 and 3",
+  "picture": "apple",
+  "steps": [
+    {
+      "engine": "missing",
+      "say": "Count on in the same steps.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count in twos. Which numbers are missing?",
+            "sequence": [2, 4, 6, null, 10, 12, null, 16, 18, 20],
+            "tray": [8, 9, 14, 15],
+            "hint": "Add 2 each time."
+          },
+          {
+            "say": "Count in threes. Which numbers are missing?",
+            "sequence": [3, 6, 9, null, 15, null, 21, 24, null, 30],
+            "tray": [12, 13, 18, 27, 28],
+            "hint": "Add 3 each time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "The table of 2 has two groups each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "a": 2, "b": 4, "op": "x",
+            "with": { "picture": "apple", "holder": "plate" },
+            "choices": [6, 8, 10],
+            "hint": "Add one group at a time."
+          },
+          {
+            "a": 2, "b": 7, "op": "x",
+            "with": { "picture": "apple", "holder": "plate" },
+            "choices": [9, 12, 14],
+            "hint": "Add one group at a time."
+          },
+          {
+            "a": 2, "b": 9, "op": "x",
+            "with": { "picture": "apple", "holder": "plate" },
+            "choices": [11, 16, 18],
+            "hint": "Add one group at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "The table of 3 has three groups each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "a": 3, "b": 4, "op": "x",
+            "with": { "picture": "marble", "holder": "bowl" },
+            "choices": [7, 9, 12],
+            "hint": "Add one group at a time."
+          },
+          {
+            "a": 3, "b": 6, "op": "x",
+            "with": { "picture": "marble", "holder": "bowl" },
+            "choices": [9, 15, 18],
+            "hint": "Add one group at a time."
+          },
+          {
+            "a": 3, "b": 8, "op": "x",
+            "with": { "picture": "marble", "holder": "bowl" },
+            "choices": [11, 21, 24],
+            "hint": "Add one group at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Say the table of 2 while climbing stairs: one number on every step."
+}

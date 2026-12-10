@@ -1,0 +1,13 @@
+{
+  "page": 104,
+  "kind": "listen",
+  "title": "Off on a train",
+  "picture": "train",
+  "say": "A family goes by train to a wedding in another city. They leave at 8 o'clock in the morning. The ride is long. They reach in the afternoon. Each picture shows the date and the time.",
+  "talk": [
+    "What time do you think they woke up?",
+    "What would you take on a long train ride?",
+    "Have you been to a wedding? How many days did it last?"
+  ],
+  "grownups": "Read the comic together. Point to each date and time and say it aloud."
+}

@@ -1,0 +1,47 @@
+{
+  "page": 95,
+  "kind": "activity",
+  "title": "How many groups?",
+  "picture": "marble",
+  "steps": [
+    {
+      "engine": "share",
+      "say": "Take the same number each time. Then count the groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make groups of 5 marbles.",
+            "total": 20, "of": "marble", "size": 5,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 2 socks.",
+            "total": 10, "of": "sock", "size": 2,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 3 mangoes.",
+            "total": 12, "of": "mango", "size": 3,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 6 eggs.",
+            "total": 18, "of": "egg", "size": 6,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 4 wheels.",
+            "total": 24, "of": "wheel", "size": 4,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 10 marbles.",
+            "total": 30, "of": "marble", "size": 10,
+            "hint": "Take a group each time until none are left."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Thread beads with your child, 5 on each string. How many strings did 20 beads make?"
+}

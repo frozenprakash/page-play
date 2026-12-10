@@ -1,0 +1,85 @@
+{
+  "page": 43,
+  "kind": "activity",
+  "title": "Hop on the stones",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "The rabbit jumps 3 each time: 1, 4, 7.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The rabbit is on 1. It hops 2 times. Where does it land?",
+            "from": 1,
+            "hops": 2,
+            "by": 3,
+            "strip": [1, 28],
+            "hopper": "rabbit",
+            "hint": "Hop one stone at a time. Count the hops."
+          },
+          {
+            "say": "The rabbit is on 7. It hops 3 times. Where does it land?",
+            "from": 7,
+            "hops": 3,
+            "by": 3,
+            "strip": [1, 28],
+            "hopper": "rabbit",
+            "hint": "Hop one stone at a time. Count the hops."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "The big rabbit jumps 5 each time: 1, 6, 11.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The rabbit is on 1. It hops 3 times. Where does it land?",
+            "from": 1,
+            "hops": 3,
+            "by": 5,
+            "strip": [1, 36],
+            "hopper": "rabbit",
+            "hint": "Hop one stone at a time. Count the hops."
+          },
+          {
+            "say": "The rabbit is on 11. It hops 4 times. Where does it land?",
+            "from": 11,
+            "hops": 4,
+            "by": 5,
+            "strip": [1, 36],
+            "hopper": "rabbit",
+            "hint": "Hop one stone at a time. Count the hops."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Each number jumps the same amount.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [5, 10, 15, null, 25, null],
+            "tray": [16, 20, 30, 35],
+            "hint": "Find how much it grows each time. Add that again."
+          },
+          {
+            "sequence": [7, 14, 21, null, null],
+            "tray": [22, 28, 35, 42],
+            "hint": "Find how much it grows each time. Add that again."
+          },
+          {
+            "sequence": [1, 7, 13, null, 25, null],
+            "tray": [19, 20, 31, 37],
+            "hint": "Find how much it grows each time. Add that again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk number stones on the floor. Hop in threes and fives, saying each number."
+}

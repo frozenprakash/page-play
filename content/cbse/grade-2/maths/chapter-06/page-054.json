@@ -1,0 +1,97 @@
+{
+  "page": 54,
+  "kind": "activity",
+  "title": "Jump on the number line",
+  "picture": "frog",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Add the tens first. Then add the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add 25 and 13. First jump one ten forward.",
+            "from": 25,
+            "hops": 1,
+            "by": 10,
+            "strip": [5, 45],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 3 ones forward.",
+            "from": 35,
+            "hops": 3,
+            "strip": [30, 50]
+          },
+          {
+            "say": "Add 26 and 14. First jump one ten forward.",
+            "from": 26,
+            "hops": 1,
+            "by": 10,
+            "strip": [6, 46],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 4 ones forward.",
+            "from": 36,
+            "hops": 4,
+            "strip": [30, 50]
+          },
+          {
+            "say": "Add 12 and 23. First jump 2 tens forward.",
+            "from": 12,
+            "hops": 2,
+            "by": 10,
+            "strip": [2, 42],
+            "hint": "Each hop is ten more. Count on in tens."
+          },
+          {
+            "say": "Now hop 3 ones forward.",
+            "from": 32,
+            "hops": 3,
+            "strip": [30, 50]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Look at the jumps on the number line.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The frog went from 21 to 35. How far did it jump?",
+            "show": [
+              { "numberline": { "from": 0, "to": 40, "step": 10, "mark": [21, 35] } },
+              { "text": "21 + ? = 35" }
+            ],
+            "answer": 14,
+            "choices": [4, 14, 24],
+            "hint": "Count on ten first. Then count on the ones."
+          },
+          {
+            "say": "The frog went from 17 to 32. How far did it jump?",
+            "show": [
+              { "numberline": { "from": 0, "to": 40, "step": 10, "mark": [17, 32] } },
+              { "text": "17 + ? = 32" }
+            ],
+            "answer": 15,
+            "choices": [5, 15, 25],
+            "hint": "Count on ten first. Then count on the ones."
+          },
+          {
+            "say": "The frog went from 12 to 36. How far did it jump?",
+            "show": [
+              { "numberline": { "from": 0, "to": 40, "step": 10, "mark": [12, 36] } },
+              { "text": "12 + ? = 36" }
+            ],
+            "answer": 24,
+            "choices": [14, 24, 34],
+            "hint": "Count on ten first. Then count on the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk a number line from 0 to 40. Jump one big step for ten, then small steps for ones."
+}

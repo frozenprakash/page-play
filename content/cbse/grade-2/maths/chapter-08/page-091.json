@@ -1,0 +1,96 @@
+{
+  "page": 91,
+  "kind": "activity",
+  "title": "Make a new table",
+  "picture": "balloon",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Use times to find how many.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Six balloons. Each costs 5 rupees. How many rupees?",
+            "a": 6, "b": 5, "op": "x",
+            "with": "numbers",
+            "as": "add",
+            "choices": [11, 25, 30],
+            "hint": "Add 5 each time."
+          },
+          {
+            "say": "Now write it with times.",
+            "a": 6, "b": 5, "op": "x",
+            "with": "numbers",
+            "as": "times",
+            "choices": [11, 25, 30],
+            "hint": "Add 5 each time."
+          },
+          {
+            "say": "Eight autos. Three people in each. How many people?",
+            "a": 8, "b": 3, "op": "x",
+            "with": { "picture": "person", "holder": "auto" },
+            "choices": [11, 21, 24],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Add a table to itself. You get a new table.",
+      "data": {
+        "rounds": [
+          {
+            "say": "2 × 4 is 8. Add 8 and 8 to get 4 × 4.",
+            "a": 8, "b": 8, "op": "+",
+            "with": "numbers",
+            "choices": [12, 16, 18],
+            "hint": "Count on 8 more from 8."
+          },
+          {
+            "say": "2 × 7 is 14. Add 14 and 14 to get 4 × 7.",
+            "a": 14, "b": 14, "op": "+",
+            "with": "numbers",
+            "choices": [21, 24, 28],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "3 × 4 is 12. Add 12 and 12 to get 6 × 4.",
+            "a": 12, "b": 12, "op": "+",
+            "with": "numbers",
+            "choices": [16, 22, 24],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "3 × 9 is 27. Add 27 and 27 to get 6 × 9.",
+            "a": 27, "b": 27, "op": "+",
+            "with": "numbers",
+            "choices": [44, 54, 57],
+            "hint": "Add the tens. Then add the ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Fill in the new tables.",
+      "data": {
+        "rounds": [
+          {
+            "say": "This is the table of 4. Which numbers are missing?",
+            "sequence": [4, 8, 12, null, 20, 24, null, 32, null, 40],
+            "tray": [16, 18, 28, 36, 38],
+            "hint": "Add 4 each time."
+          },
+          {
+            "say": "This is the table of 6. Which numbers are missing?",
+            "sequence": [6, 12, null, 24, 30, null, 42, 48, null, 60],
+            "tray": [18, 20, 36, 54, 56],
+            "hint": "Add 6 each time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write the table of 3 twice, one under the other. Add each pair to get the table of 6."
+}

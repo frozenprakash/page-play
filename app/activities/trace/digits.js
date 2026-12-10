@@ -1,4 +1,5 @@
 // How each numeral is written: its strokes, in the order and direction a child is taught.
+// The four kinds of line (standing, sleeping, slanting, curved) are at the end, written the same way.
 //
 // A stroke is one movement of the pencil, given as [x, y] points on a grid
 // 12 wide and 20 tall. x grows to the right and y grows downwards.
@@ -60,5 +61,23 @@ export const DIGITS = {
       [11.5, 6], [9.9, 1.8], [6, 0], [2.1, 1.8], [0.5, 6], [2.1, 10.2], [6, 12], [9.9, 10.2], [11.5, 6],
       [11.5, 6], [11.5, 20],
     ],
+  ],
+
+  // The kinds of line. Each is one stroke.
+  // Straight down, like a pole.
+  standing: [
+    [[6, 0], [6, 20]],
+  ],
+  // Left to right, like the floor.
+  sleeping: [
+    [[0, 10], [12, 10]],
+  ],
+  // From the top, sliding down to the left, like a slide.
+  slanting: [
+    [[11.5, 1], [0.5, 19]],
+  ],
+  // Up and over, like a rainbow.
+  curved: [
+    [[0.5, 14], [2.6, 9], [6, 6.5], [9.4, 9], [11.5, 14]],
   ],
 };

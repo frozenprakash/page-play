@@ -1,0 +1,91 @@
+{
+  "page": 115,
+  "kind": "activity",
+  "title": "Tickets and big notes",
+  "picture": "money-bag",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Each ticket shows its price.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many rupees for these tickets?",
+            "show": [{ "picture": "ticket", "label": "20" }, { "picture": "ticket", "label": "20" }],
+            "answer": 40,
+            "choices": [2, 22, 40],
+            "hint": "Add the price on every ticket."
+          },
+          {
+            "show": [{ "picture": "ticket", "label": "10" }, { "picture": "ticket", "label": "10" }, { "picture": "ticket", "label": "10" }],
+            "answer": 30,
+            "choices": [3, 13, 30],
+            "hint": "Add the price on every ticket."
+          },
+          {
+            "show": [{ "picture": "ticket", "label": "25" }, { "picture": "ticket", "label": "25" }],
+            "answer": 50,
+            "choices": [27, 45, 50],
+            "hint": "Add the price on every ticket."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now find how many tickets you can buy.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Each ticket costs 10 rupees. How many tickets can you buy?",
+            "show": [{ "note": 10, "count": 4 }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Count in tens. One ticket for each ten."
+          },
+          {
+            "say": "Each ticket costs 5 rupees. How many tickets can you buy?",
+            "show": [{ "coin": 5, "count": 3 }],
+            "answer": 3,
+            "choices": [2, 3, 5],
+            "hint": "Count in fives. One ticket for each five."
+          },
+          {
+            "say": "Each ticket costs 10 rupees. How many tickets can you buy?",
+            "show": [{ "note": 50 }],
+            "answer": 5,
+            "choices": [1, 5, 10],
+            "hint": "Count in tens. One ticket for each ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Here are some big notes.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the hundred rupee note.",
+            "options": [{ "note": 200 }, { "note": 100 }, { "note": 500 }],
+            "answer": 1,
+            "hint": "Look at the number on each note."
+          },
+          {
+            "say": "Tap the two hundred rupee note.",
+            "options": [{ "note": 500 }, { "note": 100 }, { "note": 200 }],
+            "answer": 2,
+            "hint": "Look at the number on each note."
+          },
+          {
+            "say": "Tap the five hundred rupee note.",
+            "options": [{ "note": 500 }, { "note": 200 }, { "note": 100 }],
+            "answer": 0,
+            "hint": "Look at the number on each note."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show your child a 100, 200 or 500 rupee note. Find the number on it together."
+}

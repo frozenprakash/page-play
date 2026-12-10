@@ -1,0 +1,65 @@
+{
+  "page": 1,
+  "kind": "activity",
+  "title": "Count at the beach",
+  "picture": "beach",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Let us count things at the beach.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many boats?",
+            "show": [{ "picture": "boat", "count": 7, "layout": "row" }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each one as you count."
+          },
+          {
+            "say": "How many children?",
+            "show": [{ "picture": "child", "count": 6, "layout": "scatter" }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Touch each one as you count."
+          },
+          {
+            "say": "How many coconuts?",
+            "show": [{ "picture": "coconut", "count": 12, "layout": "scatter" }],
+            "answer": 12,
+            "choices": [11, 12, 13],
+            "hint": "Touch each one as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Counting in groups is quicker.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "show": [{ "picture": "orange", "count": 10 }, { "picture": "orange", "count": 10 }],
+            "answer": 20,
+            "choices": [10, 19, 20],
+            "hint": "Each group has ten. Count ten, twenty."
+          },
+          {
+            "show": [{ "groups": { "of": "shell", "each": 5, "times": 4 } }],
+            "answer": 20,
+            "choices": [15, 20, 25],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "show": [{ "groups": { "of": "coconut", "each": 2, "times": 8 } }],
+            "answer": 16,
+            "choices": [14, 16, 18],
+            "hint": "Count in twos: 2, 4, 6, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count real things together in twos, fives and tens. Ask which way was quicker."
+}

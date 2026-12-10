@@ -1,0 +1,70 @@
+{
+  "page": 4,
+  "kind": "activity",
+  "title": "Bundles of ten",
+  "picture": "stick",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "One bundle has ten sticks.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 10 }],
+            "answer": 10,
+            "choices": [1, 10, 11],
+            "hint": "Count the sticks in the bundle."
+          },
+          {
+            "show": [{ "bundles": 20 }],
+            "answer": 20,
+            "choices": [2, 12, 20],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          },
+          {
+            "show": [{ "bundles": 50 }],
+            "answer": 50,
+            "choices": [5, 15, 50],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          },
+          {
+            "show": [{ "bundles": 90 }],
+            "answer": 90,
+            "choices": [9, 19, 90],
+            "hint": "Count the bundles in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Each full frame holds ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each number to its frames.",
+            "pairs": [
+              { "left": { "number": 80 }, "right": { "tenframe": 80 } },
+              { "left": { "number": 72 }, "right": { "tenframe": 72 } },
+              { "left": { "number": 56 }, "right": { "tenframe": 56 } },
+              { "left": { "number": 28 }, "right": { "tenframe": 28 } }
+            ],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "say": "Match each number to its sticks.",
+            "pairs": [
+              { "left": { "number": 36 }, "right": { "bundles": 36 } },
+              { "left": { "number": 63 }, "right": { "bundles": 63 } },
+              { "left": { "number": 45 }, "right": { "bundles": 45 } },
+              { "left": { "number": 54 }, "right": { "bundles": 54 } }
+            ],
+            "hint": "Count the tens first. Then count on the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Tie ten ice-cream sticks with a rubber band. Make a few bundles together."
+}

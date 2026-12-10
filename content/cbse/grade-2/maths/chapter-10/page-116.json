@@ -1,0 +1,17 @@
+{
+  "page": 116,
+  "kind": "together",
+  "title": "Look at a note",
+  "picture": "magnifier",
+  "say": "Look closely at a real note with a grown-up.",
+  "need": ["A note, such as a 100 or 500 rupee note", "A grown-up"],
+  "do": [
+    "Find the amount written in numbers. How many times can you see it?",
+    "Find the amount written in words.",
+    "Turn the note over. What picture is on the back?",
+    "Feel the short lines at the sides of the note.",
+    "These lines help people who cannot see to know the note.",
+    "Give the note back to the grown-up."
+  ],
+  "grownups": "Let your child hold the note while you watch. Talk about why notes need care."
+}

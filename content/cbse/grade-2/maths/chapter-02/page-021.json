@@ -1,0 +1,107 @@
+{
+  "page": 21,
+  "kind": "activity",
+  "title": "Name the shape",
+  "picture": "ice-cream",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Every solid shape has a name.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the cylinder.",
+            "options": [
+              { "solid": "cube", "tint": "purple" },
+              { "solid": "cylinder", "tint": "green" },
+              { "solid": "sphere", "tint": "blue" }
+            ],
+            "answer": 1,
+            "hint": "A cylinder looks like a tin."
+          },
+          {
+            "say": "Tap the cuboid.",
+            "options": [
+              { "solid": "cuboid", "tint": "orange" },
+              { "solid": "cone", "tint": "red" },
+              { "solid": "cube", "tint": "purple" }
+            ],
+            "answer": 0,
+            "hint": "A cuboid looks like a brick or a book."
+          },
+          {
+            "say": "Tap the cone.",
+            "options": [
+              { "solid": "sphere", "tint": "blue" },
+              { "solid": "cuboid", "tint": "orange" },
+              { "solid": "cone", "tint": "red" }
+            ],
+            "answer": 2,
+            "hint": "A cone looks like an ice-cream cone."
+          },
+          {
+            "say": "Tap the cube.",
+            "options": [
+              { "solid": "cylinder", "tint": "green" },
+              { "solid": "cube", "tint": "purple" },
+              { "solid": "cuboid", "tint": "orange" }
+            ],
+            "answer": 1,
+            "hint": "A cube looks like a dice."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Count the parts of each thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many flat faces?",
+            "show": [{ "picture": "tin" }, { "solid": "cylinder", "tint": "green", "mark": "faces" }],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "Count the coloured faces. Dashed ones are at the back."
+          },
+          {
+            "say": "How many edges?",
+            "show": [{ "picture": "paper-roll" }, { "solid": "cylinder", "tint": "green", "mark": "edges" }],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "Count the bright lines. Dashed ones are at the back."
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "picture": "candle" }, { "solid": "cylinder", "tint": "green", "mark": "corners" }],
+            "answer": 0,
+            "choices": [0, 1, 2],
+            "hint": "A corner is a sharp point. Can you find one?"
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "picture": "ball" }, { "solid": "sphere", "tint": "blue", "mark": "corners" }],
+            "answer": 0,
+            "choices": [0, 1, 8],
+            "hint": "A corner is a sharp point. Can you find one?"
+          },
+          {
+            "say": "How many edges?",
+            "show": [{ "picture": "globe" }, { "solid": "sphere", "tint": "blue", "mark": "edges" }],
+            "answer": 0,
+            "choices": [0, 1, 2],
+            "hint": "Run your finger round a ball. Do you feel an edge?"
+          },
+          {
+            "say": "How many flat faces?",
+            "show": [{ "picture": "book" }, { "solid": "cuboid", "tint": "orange", "mark": "faces" }],
+            "answer": 6,
+            "choices": [3, 4, 6],
+            "hint": "Count the coloured faces. Dashed ones are at the back."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hunt at home for one thing of each shape: cube, cuboid, cylinder, cone and sphere."
+}

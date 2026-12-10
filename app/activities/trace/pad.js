@@ -22,8 +22,10 @@ function arrowHead(line) {
 export function drawPad(pad, lines, glyph) {
   const whole = lines.map(pathOf).join("");
   const box = [-MARGIN, -MARGIN, GRID.width + 2 * MARGIN, GRID.height + 2 * MARGIN].join(" ");
+  // A glyph is a numeral ("3") or the name of a kind of line ("slanting").
+  const name = /^\d$/.test(glyph) ? `the number ${glyph}` : `a ${glyph} line`;
   pad.innerHTML = `
-    <svg class="trace-svg" viewBox="${box}" role="img" aria-label="the number ${glyph}">
+    <svg class="trace-svg" viewBox="${box}" role="img" aria-label="${name}">
       <path class="trace-guide" d="${whole}"/>
       <path class="trace-dash" d="${whole}"/>
       <path class="trace-ink" d=""/>

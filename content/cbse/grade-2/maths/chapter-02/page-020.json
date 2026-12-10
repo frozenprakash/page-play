@@ -1,0 +1,89 @@
+{
+  "page": 20,
+  "kind": "activity",
+  "title": "Count the corners",
+  "picture": "box",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A corner is a point where edges meet.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many corners?",
+            "show": [{ "solid": "cube", "tint": "purple", "mark": "corners" }],
+            "answer": 8,
+            "choices": [6, 7, 8],
+            "hint": "Count the bright dots. One is at the back."
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "solid": "cuboid", "tint": "orange", "mark": "corners" }],
+            "answer": 8,
+            "choices": [4, 7, 8],
+            "hint": "Count the bright dots. One is at the back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now count the parts of a cone.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many flat faces?",
+            "show": [{ "solid": "cone", "tint": "red", "mark": "faces" }],
+            "answer": 1,
+            "choices": [0, 1, 2],
+            "hint": "Look at the bottom. Only that part is flat."
+          },
+          {
+            "say": "How many edges?",
+            "show": [{ "solid": "cone", "tint": "red", "mark": "edges" }],
+            "answer": 1,
+            "choices": [0, 1, 2],
+            "hint": "The edge goes round the bottom. Count it once."
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "solid": "cone", "tint": "red", "mark": "corners" }],
+            "answer": 1,
+            "choices": [0, 1, 2],
+            "hint": "The corner is the sharp point at the top."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Things around us have these parts too.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many edges?",
+            "show": [{ "picture": "dice" }, { "solid": "cube", "tint": "purple", "mark": "edges" }],
+            "answer": 12,
+            "choices": [8, 10, 12],
+            "hint": "Count the bright lines. Dashed ones are at the back."
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "picture": "juice-box" }, { "solid": "cuboid", "tint": "orange", "mark": "corners" }],
+            "answer": 8,
+            "choices": [4, 6, 8],
+            "hint": "Count the bright dots. One is at the back."
+          },
+          {
+            "say": "How many corners?",
+            "show": [{ "picture": "ice-cream" }, { "solid": "cone", "tint": "red", "mark": "corners" }],
+            "answer": 1,
+            "choices": [0, 1, 2],
+            "hint": "The corner is the sharp point at the top."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Stick a small paper dot on each corner of a box. Count the dots together."
+}

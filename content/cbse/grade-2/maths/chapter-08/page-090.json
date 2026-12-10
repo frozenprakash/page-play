@@ -1,0 +1,71 @@
+{
+  "page": 90,
+  "kind": "activity",
+  "title": "Rows of buttons",
+  "picture": "button",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Count the rows. Then turn them around.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many buttons?",
+            "a": 6, "b": 4, "op": "x",
+            "with": { "picture": "button", "layout": "array" },
+            "choices": [10, 20, 24],
+            "hint": "Add one row at a time."
+          },
+          {
+            "a": 4, "b": 6, "op": "x",
+            "with": { "picture": "button", "layout": "array" },
+            "choices": [10, 24, 28],
+            "hint": "Add one row at a time."
+          },
+          {
+            "a": 2, "b": 7, "op": "x",
+            "with": { "picture": "button", "layout": "array" },
+            "choices": [9, 12, 14],
+            "hint": "Add one row at a time."
+          },
+          {
+            "a": 7, "b": 2, "op": "x",
+            "with": { "picture": "button", "layout": "array" },
+            "choices": [9, 14, 16],
+            "hint": "Add one row at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Find the groups. Then answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Eight bags. Five marbles in each. How many marbles?",
+            "a": 8, "b": 5, "op": "x",
+            "with": { "picture": "marble", "holder": "bag" },
+            "choices": [13, 35, 40],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "say": "Six shirts. Three buttons on each. How many buttons?",
+            "a": 6, "b": 3, "op": "x",
+            "with": { "picture": "button", "holder": "shirt" },
+            "choices": [9, 15, 18],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          },
+          {
+            "say": "Seven autos. Three wheels on each. How many wheels?",
+            "a": 7, "b": 3, "op": "x",
+            "with": { "picture": "wheel", "holder": "auto" },
+            "choices": [10, 18, 21],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count buttons on family shirts. How many shirts? How many on each? How many in all?"
+}

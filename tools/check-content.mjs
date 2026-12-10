@@ -1,21 +1,23 @@
 // Checks every book and page file under content/ against the rules in
 // docs/CONTENT-GUIDE.md and each engine's schema.json.
 // Run from the repository root:  node tools/check-content.mjs
-// To check one chapter only:      node tools/check-content.mjs --only chapter-04
+// To check one chapter only:      node tools/check-content.mjs --book cbse/grade-2/maths --only chapter-04
 
 import { readFileSync, existsSync } from "node:fs";
 import { check } from "./lib/schema.js";
 import { makeItemChecker } from "./lib/items.js";
-import { ROUND_RULES } from "./lib/round-rules.js";
+import { makeRoundRules } from "./lib/round-rules.js";
 
 const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 const pictures = new Set(readJson("assets/shared/pictures/pictures.json").names);
 const checkItem = makeItemChecker(pictures);
+const ROUND_RULES = makeRoundRules(pictures);
 const schemas = new Map();
 const problems = [];
 let pageCount = 0;
-const onlyAt = process.argv.indexOf("--only");
-const only = onlyAt > 0 ? process.argv[onlyAt + 1] : null; // a chapter folder name
+const option = (name) => (process.argv.includes(name) ? process.argv[process.argv.indexOf(name) + 1] : null);
+const only = option("--only"); // a chapter folder name
+const onlyBook = option("--book"); // a book id, such as cbse/grade-2/maths
 
 function engineSchema(engine) {
   if (!schemas.has(engine)) {
@@ -90,7 +92,9 @@ function checkBook(bookId) {
   if (expected - 1 < book.lastPage) problems.push(`${folder}: lastPage is beyond the last chapter`);
 }
 
-for (const bookId of readJson("content/library.json").books) checkBook(bookId);
+for (const bookId of readJson("content/library.json").books) {
+  if (!onlyBook || bookId === onlyBook) checkBook(bookId);
+}
 
 for (const line of problems) console.log(line);
 console.log(`${pageCount} pages checked, ${problems.length} problems.`);

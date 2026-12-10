@@ -1,0 +1,74 @@
+{
+  "page": 29,
+  "kind": "activity",
+  "title": "Number windows",
+  "picture": "window",
+  "steps": [
+    {
+      "engine": "chart",
+      "say": "Look at the 100 chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every number that comes just before a ten.",
+            "board": { "from": 1, "to": 100 },
+            "answer": [9, 19, 29, 39, 49, 59, 69, 79, 89, 99],
+            "hint": "9 comes just before 10. 19 comes just before 20."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [9, 19, 29, null, 49, null, 69],
+            "tray": [30, 39, 50, 59],
+            "hint": "Find the jump between two numbers. Then jump on."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [99, 89, 79, null, 59, null],
+            "tray": [49, 50, 69, 70],
+            "hint": "The numbers go down. Find the jump. Then jump back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chart",
+      "say": "A window shows a number and the numbers around it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 31, "to": 60, "only": [37, 46, 47, 48, 57] },
+            "gaps": [46, 48],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 51, "to": 80, "only": [52, 61, 62, 63, 72] },
+            "gaps": [52, 72],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 21, "to": 50, "only": [25, 34, 35, 36, 45] },
+            "gaps": [25, 34, 36, 45],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 71, "to": 100, "only": [74, 83, 84, 85, 94] },
+            "gaps": [74, 83, 85, 94],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Point at a number on a 100 chart. Ask for the numbers above, below and beside it."
+}

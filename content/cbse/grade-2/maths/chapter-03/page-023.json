@@ -1,0 +1,81 @@
+{
+  "page": 23,
+  "kind": "activity",
+  "title": "Beads and hops",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "This string has beads. The colour changes after every ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 100 }],
+            "answer": 100,
+            "choices": [10, 90, 100],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "beads": 40, "mark": 28 }],
+            "answer": 28,
+            "choices": [18, 28, 38],
+            "hint": "Count the full tens first. Then count on to the arrow."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "beads": 50, "mark": 44 }],
+            "answer": 44,
+            "choices": [34, 44, 54],
+            "hint": "Count the full tens first. Then count on to the arrow."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "beads": 100, "mark": 65 }],
+            "answer": 65,
+            "choices": [56, 65, 75],
+            "hint": "Count the full tens first. Then count on to the arrow."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "beads": 100, "mark": 98 }],
+            "answer": 98,
+            "choices": [88, 98, 99],
+            "hint": "Count the full tens first. Then count on to the arrow."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Help the animals hop along the numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The frog is on 53. It hops 6 steps forward. Where does it land?",
+            "from": 53,
+            "hops": 6,
+            "strip": [50, 70]
+          },
+          {
+            "say": "The rabbit is on 76. It hops 5 steps forward. Where does it land?",
+            "from": 76,
+            "hops": 5,
+            "strip": [70, 90],
+            "hopper": "rabbit"
+          },
+          {
+            "say": "The squirrel is on 97. It hops 4 steps back. Where does it land?",
+            "from": 97,
+            "hops": 4,
+            "direction": "back",
+            "strip": [80, 100],
+            "hopper": "squirrel"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Thread beads or buttons, changing colour every ten. Ask your child to find bead 45."
+}

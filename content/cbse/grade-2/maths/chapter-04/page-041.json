@@ -1,0 +1,17 @@
+{
+  "page": 41,
+  "kind": "together",
+  "title": "Leaf prints",
+  "picture": "leaf",
+  "say": "Let us print a pattern with leaves.",
+  "need": ["Fallen leaves of two or three kinds", "Poster paint and a brush", "Old newspaper and a sheet of paper"],
+  "do": [
+    "Collect a few fallen leaves with different shapes.",
+    "Paint the bumpy back of one leaf.",
+    "Press it on the paper. Lift it slowly.",
+    "Print the next leaf beside it.",
+    "Repeat the same leaves in the same order.",
+    "Ask someone to guess which leaf comes next."
+  ],
+  "grownups": "Later, cut paper shapes and string them into a wall hanging together."
+}

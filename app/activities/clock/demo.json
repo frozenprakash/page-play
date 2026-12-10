@@ -1,0 +1,26 @@
+{
+  "say": "Tap a number to turn the short hand.",
+  "data": {
+    "rounds": [
+      {
+        "say": "School starts at eight o'clock. Show eight o'clock.",
+        "hour": 8
+      },
+      {
+        "say": "We eat lunch at twelve o'clock. Show twelve o'clock.",
+        "hour": 12
+      },
+      {
+        "say": "Make the big clock show the same time as the small clock.",
+        "hour": 5,
+        "show": [ { "clock": 5 } ],
+        "hint": "Look at the short hand on the small clock. Tap that number."
+      },
+      {
+        "say": "Bedtime is at nine o'clock. Show nine o'clock.",
+        "hour": 9,
+        "show": [ { "picture": "bed" } ]
+      }
+    ]
+  }
+}

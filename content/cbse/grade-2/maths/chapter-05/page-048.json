@@ -1,0 +1,17 @@
+{
+  "page": 48,
+  "kind": "together",
+  "title": "Draw with two lines",
+  "picture": "crayon",
+  "say": "Let us draw pictures with only some kinds of line.",
+  "need": ["Paper", "A pencil, a ruler and crayons"],
+  "do": [
+    "Pick two kinds of line, like standing and sleeping.",
+    "Draw a picture using only those two kinds.",
+    "A window or a ladder works well.",
+    "Now pick three kinds of line, like standing, slanting and curved.",
+    "Draw a new picture, like a house with a sun.",
+    "Point to each line and say its name."
+  ],
+  "grownups": "Name a kind of line. Your child points to one in their drawing."
+}

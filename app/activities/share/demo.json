@@ -1,0 +1,23 @@
+{
+  "say": "Tap to share them out.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Share twelve sweets on three plates. Give every plate the same.",
+        "total": 12, "of": "sweet", "into": 3, "holder": "plate"
+      },
+      {
+        "say": "Share twenty marbles into four lots. Make every lot the same.",
+        "total": 20, "of": "marble", "into": 4
+      },
+      {
+        "say": "Tap the buttons to make groups of five.",
+        "total": 15, "of": "button", "size": 5
+      },
+      {
+        "say": "Put four apples in each basket.",
+        "total": 24, "of": "apple", "size": 4, "holder": "basket"
+      }
+    ]
+  }
+}

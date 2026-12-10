@@ -22,6 +22,18 @@
       {
         "say": "The frog is on 1. It hops 5 steps forward. Where does it land?",
         "from": 1, "hops": 5, "upTo": 10
+      },
+      {
+        "say": "Count in fives. The frog is on 5. It makes 3 hops. Where does it land?",
+        "from": 5, "hops": 3, "by": 5, "strip": [5, 50]
+      },
+      {
+        "say": "The rabbit is on 37. Each hop adds ten. It makes 3 hops. Where does it land?",
+        "from": 37, "hops": 3, "by": 10, "strip": [7, 97], "hopper": "rabbit"
+      },
+      {
+        "say": "The frog is on 100. It hops back 4 tens. Where does it land?",
+        "from": 100, "hops": 4, "by": 10, "direction": "back", "strip": [10, 100]
       }
     ]
   }

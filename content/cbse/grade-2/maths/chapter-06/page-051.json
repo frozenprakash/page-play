@@ -1,0 +1,65 @@
+{
+  "page": 51,
+  "kind": "activity",
+  "title": "Add tens and ones",
+  "picture": "stick",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Put the two heaps together.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks altogether?",
+            "a": 14,
+            "b": 32,
+            "op": "+",
+            "with": "bundles",
+            "choices": [46, 56, 64],
+            "hint": "Add the ones first. Then add the tens."
+          },
+          {
+            "a": 21,
+            "b": 45,
+            "op": "+",
+            "with": "bundles",
+            "choices": [56, 66, 76],
+            "hint": "Add the ones first. Then add the tens."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "columns",
+      "say": "Now write the sum in tens and ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the ones first. Then add the tens.",
+            "a": 13,
+            "b": 24,
+            "op": "+",
+            "model": "bundles"
+          },
+          {
+            "a": 31,
+            "b": 52,
+            "op": "+",
+            "model": "bundles"
+          },
+          {
+            "a": 25,
+            "b": 42,
+            "op": "+"
+          },
+          {
+            "a": 40,
+            "b": 36,
+            "op": "+"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make two heaps of sticks in bundles of ten. Add the loose ones first, then the bundles."
+}

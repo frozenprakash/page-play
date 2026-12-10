@@ -1,0 +1,73 @@
+{
+  "page": 26,
+  "kind": "activity",
+  "title": "Twos, threes and fives",
+  "picture": "kangaroo",
+  "steps": [
+    {
+      "engine": "chart",
+      "say": "Skip counting makes patterns on the chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every number you say when you count in fives.",
+            "board": { "from": 1, "to": 50 },
+            "answer": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "say": "Tap every number you say when you count in twos.",
+            "board": { "from": 1, "to": 30 },
+            "answer": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30],
+            "hint": "Count in twos: 2, 4, 6, and on."
+          },
+          {
+            "say": "Tap every number you say when you count in threes.",
+            "board": { "from": 1, "to": 30 },
+            "answer": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          },
+          {
+            "say": "Tap the numbers you say in twos and in fives.",
+            "board": { "from": 1, "to": 50 },
+            "answer": [10, 20, 30, 40, 50],
+            "hint": "Find the numbers in both counts. They end in 0."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Will you say the number? Tap yes or no.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count in tens from 10. Will you say 100?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 0,
+            "hint": "Count it out loud. Stop when you reach or pass it."
+          },
+          {
+            "say": "Count in fives from 5. Will you say 42?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 1,
+            "hint": "Count it out loud. Stop when you reach or pass it."
+          },
+          {
+            "say": "Count in twos from 2. Will you say 15?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 1,
+            "hint": "Count it out loud. Stop when you reach or pass it."
+          },
+          {
+            "say": "Count in threes from 3. Will you say 18?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 0,
+            "hint": "Count it out loud. Stop when you reach or pass it."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On a 100 chart, colour the twos in one colour and the fives in another. Which have both?"
+}

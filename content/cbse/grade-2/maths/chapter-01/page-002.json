@@ -1,0 +1,87 @@
+{
+  "page": 2,
+  "kind": "activity",
+  "title": "Groups and loose ones",
+  "picture": "balloon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Some are in groups. Some are loose.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many groups?",
+            "show": [
+              { "groups": { "of": "balloon", "each": 4, "times": 6 } },
+              { "picture": "balloon", "count": 2, "layout": "row" }
+            ],
+            "answer": 6,
+            "choices": [2, 4, 6],
+            "hint": "Count each group once."
+          },
+          {
+            "say": "How many in each group?",
+            "show": [
+              { "groups": { "of": "balloon", "each": 4, "times": 6 } },
+              { "picture": "balloon", "count": 2, "layout": "row" }
+            ],
+            "answer": 4,
+            "choices": [2, 4, 6],
+            "hint": "Count the things in one group."
+          },
+          {
+            "say": "How many loose ones?",
+            "show": [
+              { "groups": { "of": "balloon", "each": 4, "times": 6 } },
+              { "picture": "balloon", "count": 2, "layout": "row" }
+            ],
+            "answer": 2,
+            "choices": [2, 4, 6],
+            "hint": "Loose ones are not in a group."
+          },
+          {
+            "say": "How many altogether?",
+            "show": [
+              { "groups": { "of": "balloon", "each": 4, "times": 6 } },
+              { "picture": "balloon", "count": 2, "layout": "row" }
+            ],
+            "answer": 26,
+            "choices": [24, 26, 28],
+            "hint": "Count in fours. Then count on the loose ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now count bananas and shells.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "show": [
+              { "groups": { "of": "banana", "each": 5, "times": 3 } },
+              { "picture": "banana", "count": 4, "layout": "row" }
+            ],
+            "answer": 19,
+            "choices": [15, 18, 19],
+            "hint": "Count in fives. Then count on the loose ones."
+          },
+          {
+            "show": [{ "groups": { "of": "shell", "each": 5, "times": 10 } }],
+            "answer": 50,
+            "choices": [15, 50, 55],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "show": [{ "groups": { "of": "shell", "each": 10, "times": 5 } }],
+            "answer": 50,
+            "choices": [15, 50, 60],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make 10 groups of 5 buttons, then 5 groups of 10. Count both and compare."
+}

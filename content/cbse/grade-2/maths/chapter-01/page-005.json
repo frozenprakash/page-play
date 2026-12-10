@@ -1,0 +1,83 @@
+{
+  "page": 5,
+  "kind": "activity",
+  "title": "Count tens and ones",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A bundle is ten. Each bead colour is ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "show": [{ "bundles": 34 }],
+            "answer": 34,
+            "choices": [7, 34, 43],
+            "hint": "Count the tens first. Then count on the ones."
+          },
+          {
+            "show": [{ "bundles": 53 }],
+            "answer": 53,
+            "choices": [8, 35, 53],
+            "hint": "Count the tens first. Then count on the ones."
+          },
+          {
+            "show": [{ "bundles": 44 }],
+            "answer": 44,
+            "choices": [8, 40, 44],
+            "hint": "Count the tens first. Then count on the ones."
+          },
+          {
+            "show": [{ "beads": 46 }],
+            "answer": 46,
+            "choices": [10, 46, 64],
+            "hint": "Count the tens first. Then count on the ones."
+          },
+          {
+            "show": [{ "beads": 68 }],
+            "answer": 68,
+            "choices": [14, 68, 86],
+            "hint": "Count the tens first. Then count on the ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now make the number with bundles and sticks.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 36 sticks.",
+            "target": 36,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Take a bundle for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 72 sticks.",
+            "target": 72,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Take a bundle for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 69 sticks.",
+            "target": 69,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Take a bundle for each ten. Then add the loose ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Say a number like 46. Ask your child to show it with bundles and loose sticks."
+}

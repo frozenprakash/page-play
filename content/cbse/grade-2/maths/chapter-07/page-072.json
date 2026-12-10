@@ -1,0 +1,85 @@
+{
+  "page": 72,
+  "kind": "activity",
+  "title": "Measure with a book",
+  "picture": "book",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Guess first. Then count the books.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many books long is it?",
+            "show": [{ "measure": { "thing": "bench", "unit": "book", "units": 5 } }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Touch each book as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "window", "unit": "book", "units": 4 } }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Touch each book as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "bed", "unit": "book", "units": 7 } }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each book as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now measure with pencils.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many pencils long is it?",
+            "show": [{ "measure": { "thing": "bench", "unit": "pencil", "units": 8 } }],
+            "answer": 8,
+            "choices": [5, 7, 8],
+            "hint": "Touch each pencil as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "bed", "unit": "pencil", "units": 11 } }],
+            "answer": 11,
+            "choices": [7, 10, 11],
+            "hint": "Touch each pencil as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "The same thing gave two different numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which is longer, a book or a pencil?",
+            "show": [
+              { "measure": { "thing": "bench", "unit": "book", "units": 5 } },
+              { "measure": { "thing": "bench", "unit": "pencil", "units": 8 } }
+            ],
+            "options": [{ "picture": "book" }, { "picture": "pencil" }],
+            "answer": 0,
+            "hint": "A long one fills more. So you need fewer of it."
+          },
+          {
+            "say": "Which is longer, a handspan or a foot?",
+            "show": [
+              { "measure": { "thing": "bed", "unit": "hand", "units": 10 } },
+              { "measure": { "thing": "bed", "unit": "foot", "units": 8 } }
+            ],
+            "options": [{ "picture": "hand" }, { "picture": "foot" }],
+            "answer": 1,
+            "hint": "A long one fills more. So you need fewer of it."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Guess how many book-lengths long a table is. Then measure it with the same book and check."
+}

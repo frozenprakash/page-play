@@ -1,0 +1,17 @@
+{
+  "page": 129,
+  "kind": "together",
+  "title": "Ask and make a chart",
+  "picture": "family",
+  "say": "Ask your family and friends a question. Then make a chart.",
+  "need": ["Paper and a pencil", "Five or more people to ask"],
+  "do": [
+    "Draw four vegetables in a row at the bottom of the paper.",
+    "Ask each person: which of these do you like best?",
+    "Draw one face above that vegetable for each answer.",
+    "Which vegetable has the most faces? Which has the least?",
+    "Now ask: how many people live in your home?",
+    "Make a chart of those answers too. Which number comes most often?"
+  ],
+  "grownups": "Call grandparents or cousins to get more answers. A bigger chart is more fun to read."
+}

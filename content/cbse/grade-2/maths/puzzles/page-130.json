@@ -1,0 +1,100 @@
+{
+  "page": 130,
+  "kind": "activity",
+  "title": "Join, add and find",
+  "picture": "puzzle",
+  "steps": [
+    {
+      "engine": "order",
+      "say": "Draw a path from number to number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Join the numbers from smallest to biggest.",
+            "cards": [2, 4, 6, 8, 10, 12, 14, 16],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Count in twos. Find the next number."
+          },
+          {
+            "cards": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Count in fives. Find the next number."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Each answer starts the next sum.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What is the answer?",
+            "a": 3,
+            "b": 4,
+            "op": "+",
+            "choices": [6, 7, 8],
+            "hint": "Count on for plus. Count back for minus."
+          },
+          {
+            "a": 7,
+            "b": 5,
+            "op": "+",
+            "choices": [11, 12, 13],
+            "hint": "Count on for plus. Count back for minus."
+          },
+          {
+            "a": 12,
+            "b": 6,
+            "op": "-",
+            "choices": [5, 6, 7],
+            "hint": "Count on for plus. Count back for minus."
+          },
+          {
+            "a": 6,
+            "b": 9,
+            "op": "+",
+            "choices": [14, 15, 16],
+            "hint": "Count on for plus. Count back for minus."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Each missing number is used in the next sum.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "a": 5,
+            "b": 4,
+            "op": "+",
+            "find": "part",
+            "choices": [3, 4, 5],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "a": 4,
+            "b": 8,
+            "op": "+",
+            "find": "part",
+            "choices": [7, 8, 9],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "a": 15,
+            "b": 8,
+            "op": "-",
+            "find": "part",
+            "choices": [7, 8, 9],
+            "hint": "Count the steps between the two numbers you see."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a chain of sums on paper. Each answer starts the next sum."
+}

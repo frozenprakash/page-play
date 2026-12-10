@@ -1,0 +1,80 @@
+{
+  "page": 70,
+  "kind": "activity",
+  "title": "Puzzles and mistakes",
+  "picture": "gift",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Each side is its two corners added.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The corners are 7 and 8. What is the side?",
+            "a": 7,
+            "b": 8,
+            "op": "+",
+            "choices": [13, 15, 16],
+            "hint": "Add the two corners."
+          },
+          {
+            "say": "The side is 13. One corner is 6. What is the other corner?",
+            "a": 6,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "choices": [6, 7, 8],
+            "hint": "Count on from the smaller number to the bigger one."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "columns",
+      "say": "Didi has 90 rupees for a gift.",
+      "data": {
+        "rounds": [
+          {
+            "say": "A book costs 26 rupees. A pen costs 38. How much did she spend?",
+            "a": 26,
+            "b": 38,
+            "op": "+",
+            "rupees": true
+          },
+          {
+            "say": "She had 90 rupees. How much is left now?",
+            "a": 90,
+            "b": 64,
+            "op": "-",
+            "rupees": true
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Find the mistake.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the sum that is right.",
+            "options": [{ "text": "26 + 35 = 61" }, { "text": "26 + 35 = 51" }],
+            "answer": 0,
+            "hint": "Work it out yourself. Then find it."
+          },
+          {
+            "options": [{ "text": "42 − 17 = 35" }, { "text": "42 − 17 = 25" }],
+            "answer": 1,
+            "hint": "Work it out yourself. Then find it."
+          },
+          {
+            "options": [{ "text": "38 + 47 = 75" }, { "text": "38 + 47 = 715" }, { "text": "38 + 47 = 85" }],
+            "answer": 2,
+            "hint": "Work it out yourself. Then find it."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a sum with a mistake on purpose. Let your child find it and fix it."
+}

@@ -1,6 +1,7 @@
 // sort: put each thing from the tray into the bin where it belongs.
 
 import { runRounds } from "../shared/rounds.js";
+import { shrinkToFit } from "../shared/fit.js";
 import { renderItem, itemSpeech } from "../shared/items.js";
 import { shuffled } from "../shared/shuffle.js";
 import { useStyle } from "../shared/style.js";
@@ -107,6 +108,7 @@ function drawRound(round, api) {
   }
 
   api.stage.append(tray, binRow);
+  shrinkToFit(api.stage);
 }
 
 export default {

@@ -1,0 +1,86 @@
+{
+  "page": 133,
+  "kind": "activity",
+  "title": "Shadows and shortcuts",
+  "picture": "cat",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Each shape makes a dark shadow.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which shadow matches?",
+            "show": [{ "shape": "star", "tint": "yellow" }],
+            "options": [
+              { "shape": "heart", "tint": "black" },
+              { "shape": "star", "tint": "black" },
+              { "shape": "hexagon", "tint": "black" }
+            ],
+            "answer": 1,
+            "hint": "Look at the outline. Count the points."
+          },
+          {
+            "show": [{ "shape": "triangle", "tint": "green", "turn": 90 }],
+            "options": [
+              { "shape": "triangle", "tint": "black" },
+              { "shape": "triangle", "tint": "black", "turn": 90 },
+              { "shape": "triangle", "tint": "black", "turn": 270 },
+              { "shape": "arrow", "tint": "black", "turn": 90 }
+            ],
+            "answer": 1,
+            "hint": "Look at the outline. See which way it points."
+          },
+          {
+            "show": [{ "shape": "arrow", "tint": "red", "turn": 180 }],
+            "options": [
+              { "shape": "arrow", "tint": "black" },
+              { "shape": "arrow", "tint": "black", "turn": 90 },
+              { "shape": "triangle", "tint": "black", "turn": 270 },
+              { "shape": "arrow", "tint": "black", "turn": 180 }
+            ],
+            "answer": 3,
+            "hint": "Look at the outline. See which way it points."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "The cat wants to get home fast.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which way is the shortest?",
+            "options": [
+              { "route": { "cols": 3, "rows": 2, "path": "RURDRUU", "from": "cat", "to": "house" } },
+              { "route": { "cols": 3, "rows": 2, "path": "UURRR", "from": "cat", "to": "house" } },
+              { "route": { "cols": 3, "rows": 2, "path": "UURDRUR", "from": "cat", "to": "house" } }
+            ],
+            "answer": 1,
+            "hint": "Count the dots on each way. Fewer steps is shorter."
+          },
+          {
+            "options": [
+              { "route": { "cols": 4, "rows": 2, "path": "RRUURDRU", "from": "cat", "to": "house" } },
+              { "route": { "cols": 4, "rows": 2, "path": "UURRDDRRUU", "from": "cat", "to": "house" } },
+              { "route": { "cols": 4, "rows": 2, "path": "RURURR", "from": "cat", "to": "house" } }
+            ],
+            "answer": 2,
+            "hint": "Count the dots on each way. Fewer steps is shorter."
+          },
+          {
+            "options": [
+              { "route": { "cols": 2, "rows": 3, "path": "RUULURR", "from": "cat", "to": "house" } },
+              { "route": { "cols": 2, "rows": 3, "path": "RRUULUR", "from": "cat", "to": "house" } },
+              { "route": { "cols": 2, "rows": 3, "path": "UUURR", "from": "cat", "to": "house" } }
+            ],
+            "answer": 2,
+            "hint": "Count the dots on each way. Fewer steps is shorter."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On a walk, ask your child to find two ways to the shop. Which one is shorter?"
+}

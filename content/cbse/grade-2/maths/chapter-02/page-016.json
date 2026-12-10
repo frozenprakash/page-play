@@ -1,0 +1,13 @@
+{
+  "page": 16,
+  "kind": "listen",
+  "title": "Drums, boxes and balls",
+  "picture": "drum",
+  "say": "Look at the big picture. There is music and dancing. Some things are round like a ball. Some look like a box or a drum.",
+  "talk": [
+    "Find something in the picture shaped like a ball.",
+    "Which things look like a drum?",
+    "What at home looks like a box?"
+  ],
+  "grownups": "Look at the big picture together. Point at things and say what shape each one looks like."
+}

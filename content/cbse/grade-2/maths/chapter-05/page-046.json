@@ -1,0 +1,78 @@
+{
+  "page": 46,
+  "kind": "activity",
+  "title": "Shapes from straight lines",
+  "picture": "ruler",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Some shapes are made only of straight lines.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every shape made only of straight lines.",
+            "items": [
+              { "shape": "square", "tint": "red" },
+              { "shape": "circle", "tint": "blue" },
+              { "shape": "triangle", "tint": "green" },
+              { "shape": "oval", "tint": "yellow" },
+              { "shape": "hexagon", "tint": "purple" },
+              { "shape": "rectangle", "tint": "orange" }
+            ],
+            "answer": [0, 2, 4, 5],
+            "layout": "grid",
+            "hint": "A straight line does not bend at all."
+          },
+          {
+            "say": "Tap every shape with a curved line.",
+            "items": [
+              { "shape": "heart", "tint": "pink" },
+              { "shape": "diamond", "tint": "blue" },
+              { "shape": "circle", "tint": "green" },
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "oval", "tint": "red" },
+              { "shape": "square", "tint": "purple" }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "Run your finger round the edge. Does it bend?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Join dots with straight lines to make a shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many straight lines make this shape?",
+            "show": [{ "shape": "triangle", "tint": "green" }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Touch each line as you count."
+          },
+          {
+            "show": [{ "shape": "diamond", "tint": "blue" }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Touch each line as you count."
+          },
+          {
+            "show": [{ "shape": "hexagon", "tint": "purple" }],
+            "answer": 6,
+            "choices": [5, 6, 8],
+            "hint": "Touch each line as you count."
+          },
+          {
+            "show": [{ "shape": "star", "tint": "yellow" }],
+            "answer": 10,
+            "choices": [5, 8, 10],
+            "hint": "Touch each line as you count. Each point has two lines."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw rows of dots on paper. Join them with a ruler to make houses and boxes."
+}

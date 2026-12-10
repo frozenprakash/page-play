@@ -1,0 +1,82 @@
+{
+  "page": 101,
+  "kind": "activity",
+  "title": "Days in each month",
+  "picture": "calendar",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A calendar shows every day of a month.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many days in this month?",
+            "show": [{ "calendar": { "month": "January", "days": 31, "first": "Thu" } }],
+            "answer": 31,
+            "choices": [28, 30, 31],
+            "hint": "The last date tells how many days."
+          },
+          {
+            "show": [{ "calendar": { "month": "April", "days": 30, "first": "Wed" } }],
+            "answer": 30,
+            "choices": [28, 30, 31],
+            "hint": "The last date tells how many days."
+          },
+          {
+            "show": [{ "calendar": { "month": "February", "days": 28, "first": "Sun" } }],
+            "answer": 28,
+            "choices": [28, 30, 31],
+            "hint": "The last date tells how many days."
+          },
+          {
+            "show": [{ "calendar": { "month": "September", "days": 30, "first": "Tue" } }],
+            "answer": 30,
+            "choices": [28, 30, 31],
+            "hint": "The last date tells how many days."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Some months have 30 days. Some have 31.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many days does it have?",
+            "bins": [
+              { "label": "30 days", "picture": "calendar" },
+              { "label": "31 days", "picture": "calendar" }
+            ],
+            "items": [
+              { "item": { "text": "January", "label": "January" }, "bin": 1 },
+              { "item": { "text": "April", "label": "April" }, "bin": 0 },
+              { "item": { "text": "March", "label": "March" }, "bin": 1 },
+              { "item": { "text": "June", "label": "June" }, "bin": 0 },
+              { "item": { "text": "May", "label": "May" }, "bin": 1 },
+              { "item": { "text": "September", "label": "September" }, "bin": 0 }
+            ],
+            "hint": "Count the months on your knuckles. A knuckle month has 31 days."
+          },
+          {
+            "bins": [
+              { "label": "28 days", "picture": "calendar" },
+              { "label": "30 days", "picture": "calendar" },
+              { "label": "31 days", "picture": "calendar" }
+            ],
+            "items": [
+              { "item": { "text": "February", "label": "February" }, "bin": 0 },
+              { "item": { "text": "July", "label": "July" }, "bin": 2 },
+              { "item": { "text": "November", "label": "November" }, "bin": 1 },
+              { "item": { "text": "August", "label": "August" }, "bin": 2 },
+              { "item": { "text": "October", "label": "October" }, "bin": 2 },
+              { "item": { "text": "December", "label": "December" }, "bin": 2 }
+            ],
+            "hint": "February has 28 days. For the rest, count on your knuckles."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show the knuckle trick: count months on your fists. Knuckles have 31 days."
+}

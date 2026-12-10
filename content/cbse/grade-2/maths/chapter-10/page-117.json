@@ -1,0 +1,90 @@
+{
+  "page": 117,
+  "kind": "activity",
+  "title": "Paise make a rupee",
+  "picture": "coin",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "These small old coins are called paise.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the fifty paise coin.",
+            "options": [{ "paise": 25 }, { "paise": 50 }, { "paise": 10 }, { "paise": 20 }],
+            "answer": 1,
+            "hint": "Look at the number on each coin."
+          },
+          {
+            "say": "Tap the twenty-five paise coin.",
+            "options": [{ "paise": 10 }, { "paise": 20 }, { "paise": 50 }, { "paise": 25 }],
+            "answer": 3,
+            "hint": "Look at the number on each coin."
+          },
+          {
+            "say": "Tap the ten paise coin.",
+            "options": [{ "paise": 10 }, { "paise": 50 }, { "paise": 25 }, { "paise": 20 }],
+            "answer": 0,
+            "hint": "Look at the number on each coin."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "One hundred paise make one rupee.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make one rupee with fifty paise coins.",
+            "target": 100,
+            "pieces": [{ "item": { "paise": 50 }, "value": 50 }],
+            "hint": "Count on in paise until you reach 100."
+          },
+          {
+            "say": "Make one rupee with twenty-five paise coins.",
+            "target": 100,
+            "pieces": [{ "item": { "paise": 25 }, "value": 25 }],
+            "hint": "Count on in paise until you reach 100."
+          },
+          {
+            "say": "Make one rupee with twenty paise coins.",
+            "target": 100,
+            "pieces": [{ "item": { "paise": 20 }, "value": 20 }],
+            "hint": "Count on in paise until you reach 100."
+          },
+          {
+            "say": "Make one rupee with these coins.",
+            "target": 100,
+            "pieces": [
+              { "item": { "paise": 50 }, "value": 50 },
+              { "item": { "paise": 25 }, "value": 25 },
+              { "item": { "paise": 10 }, "value": 10 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Find one rupee in small coins.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group worth one rupee.",
+            "options": [{ "paise": 25, "count": 4 }, { "paise": 25, "count": 3 }, { "paise": 10, "count": 5 }],
+            "answer": 0,
+            "hint": "Count on in paise. One rupee is 100 paise."
+          },
+          {
+            "options": [{ "paise": 20, "count": 4 }, { "paise": 50, "count": 1 }, { "paise": 20, "count": 5 }],
+            "answer": 2,
+            "hint": "Count on in paise. One rupee is 100 paise."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask grandparents about paise coins. What could they buy with 25 paise long ago?"
+}

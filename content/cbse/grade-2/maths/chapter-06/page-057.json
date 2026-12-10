@@ -1,0 +1,56 @@
+{
+  "page": 57,
+  "kind": "activity",
+  "title": "Carry the ten",
+  "picture": "kite",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "When the ones make ten or more, carry one ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the ones first. Then add the tens.",
+            "a": 28,
+            "b": 35,
+            "op": "+",
+            "model": "bundles"
+          },
+          {
+            "a": 47,
+            "b": 26,
+            "op": "+",
+            "model": "bundles"
+          },
+          {
+            "a": 58,
+            "b": 17,
+            "op": "+"
+          },
+          {
+            "a": 29,
+            "b": 6,
+            "op": "+"
+          },
+          {
+            "a": 40,
+            "b": 37,
+            "op": "+"
+          },
+          {
+            "a": 55,
+            "b": 25,
+            "op": "+"
+          },
+          {
+            "say": "The shop sold 38 kites, then 45 more. How many kites in all?",
+            "a": 38,
+            "b": 45,
+            "op": "+"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a sum that needs a carry. Ask your child what the small 1 on top means."
+}

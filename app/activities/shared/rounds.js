@@ -76,6 +76,10 @@ export function runRounds(ctx, renderRound) {
         stage.classList.add("is-shaking");
         tools.say(line);
       },
+      // Takes the last hint off the screen, when the round moves on to a new question.
+      clearHint() {
+        hintLine.textContent = "";
+      },
       onCleanup(fn) {
         cleanups.push(fn);
       },

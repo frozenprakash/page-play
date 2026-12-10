@@ -1,0 +1,62 @@
+/* clock: a big clock face with a button on each number, and things to look at above it. */
+
+/* The room the clock may use. The engine sets --dial, the clock's width, to fit it. */
+.clock-room {
+  flex: 1 1 0;
+  min-height: 232px; /* smaller than this and the number buttons would overlap */
+  width: 100%;
+  display: grid;
+  place-items: center;
+  --dial: 280px;
+}
+.clock-dial { position: relative; width: var(--dial); height: var(--dial); }
+.clock-dial .drawn svg { width: 100%; max-width: none; max-height: none; }
+
+/* The short hand turns about the middle of the face, and fades in at the first tap. */
+.clock-dial .clock-short {
+  transform-origin: 50px 50px;
+  transition: transform 0.45s ease-in-out, opacity 0.2s;
+}
+
+/* One number. The button is at least 44 px across even when the clock is small.
+   The face is always white, so the colours here do not change in the dark. */
+.clock-key {
+  position: absolute;
+  width: max(44px, calc(var(--dial) * 0.15));
+  height: max(44px, calc(var(--dial) * 0.15));
+  padding: 0;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: #eef2f8;
+  color: #1d3557;
+  font-size: max(20px, calc(var(--dial) * 0.085));
+  font-weight: 800;
+  line-height: 1;
+  touch-action: manipulation;
+  transition: background 0.15s, border-color 0.15s;
+}
+.clock-key:active { background: #dbe3ef; }
+.clock-key.is-right { border-color: #2a9d8f; background: #dff4f0; }
+.clock-key.is-wrong { border-color: #d1495b; background: #fde4e7; }
+
+/* Things shown with the question: a small clock to copy, or a picture. */
+.clock-show {
+  flex: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  --item-size: 72px;
+  --pic-size: 30px;
+  --fit: 84px;
+}
+.clock-show .item { width: auto; max-width: 45%; }
+.clock-show .clock svg { width: var(--fit); }
+/* On a short screen they give way, so the clock keeps its size. */
+@media (max-height: 600px) {
+  .clock-show { --item-size: 48px; --pic-size: 20px; --fit: 52px; }
+}

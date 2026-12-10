@@ -1,0 +1,15 @@
+{
+  "title": "share round",
+  "type": "object",
+  "required": ["total", "of"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "total": { "type": "integer", "minimum": 2, "maximum": 40 },
+    "of": { "type": "string" },
+    "into": { "type": "integer", "minimum": 2, "maximum": 6 },
+    "size": { "type": "integer", "minimum": 2, "maximum": 10 },
+    "holder": { "type": "string" }
+  },
+  "additionalProperties": false
+}

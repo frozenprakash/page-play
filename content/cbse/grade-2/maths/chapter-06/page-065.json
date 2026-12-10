@@ -1,0 +1,52 @@
+{
+  "page": 65,
+  "kind": "activity",
+  "title": "Open a ten",
+  "picture": "blossom",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Not enough ones? Open a ten first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Priya has 35 flowers. She gives 17 to Grandma. How many are left?",
+            "a": 35,
+            "b": 17,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "say": "Take away the ones first. Then take away the tens.",
+            "a": 52,
+            "b": 26,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "a": 43,
+            "b": 18,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "a": 61,
+            "b": 34,
+            "op": "-"
+          },
+          {
+            "a": 70,
+            "b": 26,
+            "op": "-"
+          },
+          {
+            "a": 29,
+            "b": 4,
+            "op": "-"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show 35 with bundles. Take away 17: open a bundle when the loose sticks run out."
+}

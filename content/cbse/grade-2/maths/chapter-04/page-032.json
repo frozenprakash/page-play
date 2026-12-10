@@ -1,0 +1,17 @@
+{
+  "page": 32,
+  "kind": "together",
+  "title": "Shadow animals",
+  "picture": "torch",
+  "say": "Let us make animal shadows on the wall.",
+  "need": ["A torch or a lamp", "A plain wall", "A room you can make dark"],
+  "do": [
+    "Switch off the lights. Shine the torch on the wall.",
+    "Hold your hands between the torch and the wall.",
+    "Join your fingers to make a bird, a dog or a rabbit.",
+    "Make the animal's sound as its shadow moves.",
+    "Move your hands near the torch. Does the shadow grow?",
+    "Now move them near the wall. What happens?"
+  ],
+  "grownups": "Tell your child about shadow puppet shows, like Togalu Gombeyaata from Karnataka."
+}

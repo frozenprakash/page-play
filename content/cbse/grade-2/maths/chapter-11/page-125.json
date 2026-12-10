@@ -1,0 +1,105 @@
+{
+  "page": 125,
+  "kind": "activity",
+  "title": "On the way to school",
+  "picture": "school",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Children are coming to school. Each picture is one child.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many children walk?",
+            "show": [
+              { "picture": "walking", "count": 6, "layout": "scatter" },
+              { "picture": "cycle", "count": 4, "layout": "scatter" },
+              { "picture": "auto", "count": 3, "layout": "scatter" },
+              { "picture": "bus", "count": 5, "layout": "scatter" }
+            ],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count only that kind. Touch each one once."
+          },
+          {
+            "say": "How many come by cycle?",
+            "show": [
+              { "picture": "walking", "count": 6, "layout": "scatter" },
+              { "picture": "cycle", "count": 4, "layout": "scatter" },
+              { "picture": "auto", "count": 3, "layout": "scatter" },
+              { "picture": "bus", "count": 5, "layout": "scatter" }
+            ],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Count only that kind. Touch each one once."
+          },
+          {
+            "say": "How many come by bus?",
+            "show": [
+              { "picture": "walking", "count": 6, "layout": "scatter" },
+              { "picture": "cycle", "count": 4, "layout": "scatter" },
+              { "picture": "auto", "count": 3, "layout": "scatter" },
+              { "picture": "bus", "count": 5, "layout": "scatter" }
+            ],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Count only that kind. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "graph",
+      "say": "Now put the counts in a chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "walking", "count": 6, "label": "walk" },
+              { "picture": "cycle", "count": 4, "label": "cycle" },
+              { "picture": "auto", "count": 3, "label": "auto" },
+              { "picture": "bus", "count": 5, "label": "bus" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          },
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "scooter", "count": 2, "label": "scooter" },
+              { "picture": "bus", "count": 7, "label": "bus" },
+              { "picture": "walking", "count": 4, "label": "walk" },
+              { "picture": "car", "count": 3, "label": "car" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Put two kinds together.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Six walk and four come by cycle. How many is that?",
+            "a": 6,
+            "b": 4,
+            "op": "+",
+            "choices": [9, 10, 11],
+            "hint": "Start at six. Count on four more."
+          },
+          {
+            "say": "Five come by bus and three by auto. How many is that?",
+            "a": 5,
+            "b": 3,
+            "op": "+",
+            "choices": [7, 8, 9],
+            "hint": "Start at five. Count on three more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On the way to school, count the cycles, autos and buses you pass."
+}

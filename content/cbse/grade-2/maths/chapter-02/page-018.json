@@ -1,0 +1,86 @@
+{
+  "page": 18,
+  "kind": "activity",
+  "title": "Match the shapes",
+  "picture": "dice",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "These are solid shapes. Tap a shape to hear its name.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each shape to a thing like it.",
+            "pairs": [
+              { "left": { "solid": "cylinder", "tint": "green", "label": "cylinder" }, "right": { "picture": "drum" } },
+              { "left": { "solid": "cuboid", "tint": "orange", "label": "cuboid" }, "right": { "picture": "box" } },
+              { "left": { "solid": "cube", "tint": "purple", "label": "cube" }, "right": { "picture": "dice" } },
+              { "left": { "solid": "sphere", "tint": "blue", "label": "sphere" }, "right": { "picture": "ball" } },
+              { "left": { "solid": "cone", "tint": "red", "label": "cone" }, "right": { "picture": "ice-cream" } }
+            ],
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Match each shape to a thing like it.",
+            "pairs": [
+              { "left": { "solid": "cylinder", "tint": "green", "label": "cylinder" }, "right": { "picture": "candle" } },
+              { "left": { "solid": "cuboid", "tint": "orange", "label": "cuboid" }, "right": { "picture": "book" } },
+              { "left": { "solid": "cube", "tint": "purple", "label": "cube" }, "right": { "picture": "ice-cube" } },
+              { "left": { "solid": "sphere", "tint": "blue", "label": "sphere" }, "right": { "picture": "globe" } },
+              { "left": { "solid": "cone", "tint": "red", "label": "cone" }, "right": { "picture": "carrot" } }
+            ],
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Match each shape to a thing like it.",
+            "pairs": [
+              { "left": { "solid": "sphere", "tint": "blue", "label": "sphere" }, "right": { "picture": "orange" } },
+              { "left": { "solid": "cylinder", "tint": "green", "label": "cylinder" }, "right": { "picture": "tin" } },
+              { "left": { "solid": "cone", "tint": "red", "label": "cone" }, "right": { "picture": "party-hat" } },
+              { "left": { "solid": "cuboid", "tint": "orange", "label": "cuboid" }, "right": { "picture": "juice-box" } },
+              { "left": { "solid": "cube", "tint": "purple", "label": "cube" }, "right": { "picture": "dice" } }
+            ],
+            "hint": "Look at each shape. Find the one that looks the same."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at one shape at a time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the thing with the same shape.",
+            "show": [{ "solid": "cone", "tint": "red", "label": "cone" }],
+            "options": [{ "picture": "ball" }, { "picture": "ice-cream" }, { "picture": "box" }],
+            "answer": 1,
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Tap the thing with the same shape.",
+            "show": [{ "solid": "cuboid", "tint": "orange", "label": "cuboid" }],
+            "options": [{ "picture": "tin" }, { "picture": "globe" }, { "picture": "juice-box" }],
+            "answer": 2,
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Tap the thing with the same shape.",
+            "show": [{ "solid": "sphere", "tint": "blue", "label": "sphere" }],
+            "options": [{ "picture": "basketball" }, { "picture": "dice" }, { "picture": "candle" }],
+            "answer": 0,
+            "hint": "Look at each shape. Find the one that looks the same."
+          },
+          {
+            "say": "Tap the thing with the same shape.",
+            "show": [{ "solid": "cylinder", "tint": "green", "label": "cylinder" }],
+            "options": [{ "picture": "carrot" }, { "picture": "log" }, { "picture": "chocolate" }],
+            "answer": 1,
+            "hint": "Look at each shape. Find the one that looks the same."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Name shapes at mealtime: a round laddoo, a tin of ghee, a matchbox."
+}

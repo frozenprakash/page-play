@@ -1,0 +1,75 @@
+{
+  "page": 45,
+  "kind": "activity",
+  "title": "Straight or curved?",
+  "picture": "thread",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "Standing, sleeping and slanting lines are all straight.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Is it straight or curved?",
+            "bins": [
+              { "label": "Straight", "picture": "ruler" },
+              { "label": "Curved", "picture": "rainbow" }
+            ],
+            "items": [
+              { "item": { "line": "standing", "tint": "red" }, "bin": 0 },
+              { "item": { "line": "curved", "tint": "blue" }, "bin": 1 },
+              { "item": { "line": "sleeping", "tint": "green" }, "bin": 0 },
+              { "item": { "line": "slanting", "tint": "orange" }, "bin": 0 },
+              { "item": { "line": "curved", "tint": "purple" }, "bin": 1 }
+            ],
+            "hint": "A straight line does not bend at all."
+          },
+          {
+            "bins": [
+              { "label": "Straight", "picture": "ruler" },
+              { "label": "Curved", "picture": "rainbow" }
+            ],
+            "items": [
+              { "item": { "picture": "ladder" }, "bin": 0 },
+              { "item": { "picture": "snake" }, "bin": 1 },
+              { "item": { "picture": "stick" }, "bin": 0 },
+              { "item": { "picture": "wave" }, "bin": 1 },
+              { "item": { "picture": "pencil" }, "bin": 0 },
+              { "item": { "picture": "moon" }, "bin": 1 }
+            ],
+            "hint": "A straight line does not bend at all."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Draw each line with your finger.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Draw a standing line.",
+            "glyph": "standing",
+            "show": [{ "picture": "ladder" }]
+          },
+          {
+            "say": "Draw a sleeping line.",
+            "glyph": "sleeping",
+            "show": [{ "picture": "bed" }]
+          },
+          {
+            "say": "Draw a slanting line.",
+            "glyph": "slanting",
+            "show": [{ "picture": "slide" }]
+          },
+          {
+            "say": "Draw a curved line.",
+            "glyph": "curved",
+            "show": [{ "picture": "rainbow" }]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hold a thread with your child. Pulled tight it is straight; let it sag and it curves."
+}

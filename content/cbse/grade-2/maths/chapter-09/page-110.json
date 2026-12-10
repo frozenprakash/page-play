@@ -1,0 +1,70 @@
+{
+  "page": 110,
+  "kind": "activity",
+  "title": "Paths on a map",
+  "picture": "map",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A path goes along the roads, one step at a time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many steps is the path?",
+            "show": [{ "route": { "cols": 4, "rows": 3, "path": "RRUUR", "from": "house", "to": "school" } }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Touch each step along the path as you count."
+          },
+          {
+            "show": [{ "route": { "cols": 4, "rows": 3, "path": "UURRRU", "from": "house", "to": "park" } }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Touch each step along the path as you count."
+          },
+          {
+            "show": [{ "route": { "cols": 4, "rows": 4, "path": "RURURUR", "from": "house", "to": "hospital" } }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each step along the path as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Two paths go to the same place.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which path is shorter?",
+            "options": [
+              { "route": { "cols": 3, "rows": 3, "path": "UUURRRD", "from": "house", "to": "school", "tint": "blue" } },
+              { "route": { "cols": 3, "rows": 3, "path": "RRRUU", "from": "house", "to": "school", "tint": "red" } }
+            ],
+            "answer": 1,
+            "hint": "Count the steps on each path. Fewer steps is shorter."
+          },
+          {
+            "options": [
+              { "route": { "cols": 4, "rows": 4, "path": "URURUR", "from": "house", "to": "shop", "tint": "red" } },
+              { "route": { "cols": 4, "rows": 4, "path": "UUUURRRD", "from": "house", "to": "shop", "tint": "blue" } }
+            ],
+            "answer": 0,
+            "hint": "Count the steps on each path. Fewer steps is shorter."
+          },
+          {
+            "say": "Which path is longer?",
+            "options": [
+              { "route": { "cols": 3, "rows": 3, "path": "RRRUUU", "from": "house", "to": "park", "tint": "red" } },
+              { "route": { "cols": 3, "rows": 3, "path": "RRRULLUURR", "from": "house", "to": "park", "tint": "blue" } }
+            ],
+            "answer": 1,
+            "hint": "Count the steps on each path. More steps is longer."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "In a clear room, guide your blindfolded child using only left, right and straight."
+}

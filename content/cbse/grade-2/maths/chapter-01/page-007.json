@@ -1,0 +1,16 @@
+{
+  "page": 7,
+  "kind": "together",
+  "title": "Race to 100",
+  "picture": "dice",
+  "say": "Play this race to 100 with your family or friends.",
+  "need": ["Two dice", "A big bowl of beans, chana or pebbles", "Two to six players"],
+  "do": [
+    "One player is the bank. The bank keeps the beans.",
+    "Roll both dice. Take that many beans from the bank.",
+    "Ten loose beans make one ten. Push them into a heap.",
+    "Say your total, like 3 tens and 4 is 34.",
+    "The first to make ten heaps of ten wins. That is 100!"
+  ],
+  "grownups": "Keep each ten in a small cup or paper twist so it stays together."
+}

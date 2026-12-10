@@ -1,0 +1,16 @@
+{
+  "page": 79,
+  "kind": "together",
+  "title": "Sand or leaves?",
+  "picture": "bag",
+  "say": "Big things are not always heavy. Let us find out.",
+  "need": ["Two paper bags of the same size", "Sand or soil", "Dry leaves"],
+  "do": [
+    "Fill one bag with sand.",
+    "Fill the other bag with dry leaves.",
+    "The bags look the same. Guess which one is heavier.",
+    "Lift one bag in each hand. Was your guess right?",
+    "At a shop, look for the scale. Watch how it weighs things."
+  ],
+  "grownups": "Point out scales at the vegetable shop, the doctor's and the sweet shop. Talk about what each one weighs."
+}

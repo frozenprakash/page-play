@@ -1,0 +1,94 @@
+{
+  "page": 92,
+  "kind": "activity",
+  "title": "Tables of 7 and 8",
+  "picture": "shell",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Add two tables. You get a new table.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add 3 × 2 and 4 × 2. That makes 7 × 2.",
+            "a": 6, "b": 8, "op": "+",
+            "with": "numbers",
+            "choices": [12, 14, 16],
+            "hint": "Count on from the bigger number."
+          },
+          {
+            "say": "Add 3 × 5 and 4 × 5. That makes 7 × 5.",
+            "a": 15, "b": 20, "op": "+",
+            "with": "numbers",
+            "choices": [25, 35, 45],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "Add 2 × 3 and 6 × 3. That makes 8 × 3.",
+            "a": 6, "b": 18, "op": "+",
+            "with": "numbers",
+            "choices": [21, 24, 28],
+            "hint": "Count on from the bigger number."
+          },
+          {
+            "say": "Add 2 × 6 and 6 × 6. That makes 8 × 6.",
+            "a": 12, "b": 36, "op": "+",
+            "with": "numbers",
+            "choices": [42, 46, 48],
+            "hint": "Add the tens. Then add the ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Fill in the new tables.",
+      "data": {
+        "rounds": [
+          {
+            "say": "This is the table of 7. Which numbers are missing?",
+            "sequence": [7, 14, null, 28, 35, null, 49, 56, null, 70],
+            "tray": [21, 22, 42, 43, 63],
+            "hint": "Add 7 each time."
+          },
+          {
+            "say": "This is the table of 8. Which numbers are missing?",
+            "sequence": [8, 16, 24, null, 40, 48, null, 64, null, 80],
+            "tray": [32, 34, 56, 72, 74],
+            "hint": "Add 8 each time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "24 shells can go in rows in many ways.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every picture with 24 shells.",
+            "options": [
+              { "array": { "of": "shell", "rows": 4, "columns": 6 } },
+              { "array": { "of": "shell", "rows": 3, "columns": 7 } },
+              { "array": { "of": "shell", "rows": 3, "columns": 8 } },
+              { "array": { "of": "shell", "rows": 5, "columns": 5 } }
+            ],
+            "answer": [0, 2],
+            "hint": "Count one row. Then add one row at a time."
+          },
+          {
+            "options": [
+              { "array": { "of": "shell", "rows": 6, "columns": 4 } },
+              { "array": { "of": "shell", "rows": 4, "columns": 5 } },
+              { "array": { "of": "shell", "rows": 8, "columns": 3 } },
+              { "array": { "of": "shell", "rows": 2, "columns": 10 } }
+            ],
+            "answer": [0, 2],
+            "hint": "Count one row. Then add one row at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Give your child 24 buttons. Ask how many ways they can be put in equal rows."
+}

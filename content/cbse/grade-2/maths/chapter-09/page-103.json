@@ -1,0 +1,108 @@
+{
+  "page": 103,
+  "kind": "activity",
+  "title": "How long does it take?",
+  "picture": "hourglass",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "Some things take hours. Some take days. Some take months.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Does it take hours, days or months?",
+            "bins": [
+              { "label": "hours", "picture": "clock" },
+              { "label": "days", "picture": "sunrise" },
+              { "label": "months", "picture": "calendar" }
+            ],
+            "items": [
+              { "item": { "picture": "sleeping", "label": "a night's sleep" }, "bin": 0 },
+              { "item": { "picture": "sprout", "label": "a seed sprouting" }, "bin": 1 },
+              { "item": { "picture": "sun", "label": "summer holidays" }, "bin": 2 },
+              { "item": { "picture": "pot", "label": "cooking dinner" }, "bin": 0 },
+              { "item": { "picture": "paintbrush", "label": "painting a house" }, "bin": 1 },
+              { "item": { "picture": "baby", "label": "a baby learning to walk" }, "bin": 2 }
+            ],
+            "hint": "Tap it to hear what it is. Is it over today, in some days, or much later?"
+          },
+          {
+            "bins": [
+              { "label": "hours", "picture": "clock" },
+              { "label": "days", "picture": "sunrise" },
+              { "label": "months", "picture": "calendar" }
+            ],
+            "items": [
+              { "item": { "picture": "school", "label": "a school day" }, "bin": 0 },
+              { "item": { "picture": "banana", "label": "a banana getting ripe" }, "bin": 1 },
+              { "item": { "picture": "snowflake", "label": "winter" }, "bin": 2 },
+              { "item": { "picture": "television", "label": "watching a film" }, "bin": 0 },
+              { "item": { "picture": "school-bag", "label": "a week of school" }, "bin": 1 },
+              { "item": { "picture": "dog", "label": "a puppy growing up" }, "bin": 2 }
+            ],
+            "hint": "Tap it to hear what it is. Is it over today, in some days, or much later?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Pick the time that makes sense.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How long is a school day?",
+            "options": [
+              { "text": "6 hours", "label": "6 hours" },
+              { "text": "6 days", "label": "6 days" },
+              { "text": "6 months", "label": "6 months" }
+            ],
+            "answer": 0,
+            "hint": "School starts in the morning. It ends the same day."
+          },
+          {
+            "say": "How long is one week?",
+            "options": [
+              { "text": "7 hours", "label": "7 hours" },
+              { "text": "7 days", "label": "7 days" },
+              { "text": "7 months", "label": "7 months" }
+            ],
+            "answer": 1,
+            "hint": "Sunday to Saturday is one week. Count the days."
+          },
+          {
+            "say": "How long are the summer holidays?",
+            "options": [
+              { "text": "2 hours", "label": "2 hours" },
+              { "text": "2 days", "label": "2 days" },
+              { "text": "2 months", "label": "2 months" }
+            ],
+            "answer": 2,
+            "hint": "The summer holidays last for many weeks."
+          },
+          {
+            "say": "How long do you sleep at night?",
+            "options": [
+              { "text": "10 months", "label": "10 months" },
+              { "text": "10 hours", "label": "10 hours" },
+              { "text": "10 days", "label": "10 days" }
+            ],
+            "answer": 1,
+            "hint": "You go to bed at night. You wake up the next morning."
+          },
+          {
+            "say": "How long does a baby take to start walking?",
+            "options": [
+              { "text": "12 days", "label": "12 days" },
+              { "text": "12 hours", "label": "12 hours" },
+              { "text": "12 months", "label": "12 months" }
+            ],
+            "answer": 2,
+            "hint": "A baby walks around its first birthday. That is one year."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "When you start a job, ask: will this take hours, days or months?"
+}

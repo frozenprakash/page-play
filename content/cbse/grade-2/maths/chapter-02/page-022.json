@@ -1,0 +1,100 @@
+{
+  "page": 22,
+  "kind": "activity",
+  "title": "Sort by corners",
+  "picture": "tin",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "Count the corners. Then sort.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Put each one with the same number of corners.",
+            "bins": [
+              { "label": "No corners", "picture": "ball" },
+              { "label": "One corner", "picture": "ice-cream" },
+              { "label": "Eight corners", "picture": "dice" }
+            ],
+            "items": [
+              { "item": { "solid": "sphere", "tint": "blue" }, "bin": 0 },
+              { "item": { "solid": "cone", "tint": "red" }, "bin": 1 },
+              { "item": { "solid": "cube", "tint": "purple" }, "bin": 2 },
+              { "item": { "solid": "cylinder", "tint": "green" }, "bin": 0 },
+              { "item": { "solid": "cuboid", "tint": "orange" }, "bin": 2 }
+            ],
+            "hint": "Count the sharp points. A round thing has none."
+          },
+          {
+            "say": "Put each one with the same number of corners.",
+            "bins": [
+              { "label": "No corners", "picture": "ball" },
+              { "label": "One corner", "picture": "ice-cream" },
+              { "label": "Eight corners", "picture": "dice" }
+            ],
+            "items": [
+              { "item": { "picture": "orange" }, "bin": 0 },
+              { "item": { "picture": "carrot" }, "bin": 1 },
+              { "item": { "picture": "box" }, "bin": 2 },
+              { "item": { "picture": "tin" }, "bin": 0 },
+              { "item": { "picture": "party-hat" }, "bin": 1 },
+              { "item": { "picture": "book" }, "bin": 2 },
+              { "item": { "picture": "globe" }, "bin": 0 },
+              { "item": { "picture": "candle" }, "bin": 0 }
+            ],
+            "hint": "Count the sharp points. A round thing has none."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Listen to the riddle. Tap the shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I have no corners and no edges. Who am I?",
+            "options": [
+              { "solid": "cone", "tint": "red" },
+              { "solid": "sphere", "tint": "blue" },
+              { "solid": "cube", "tint": "purple" }
+            ],
+            "answer": 1,
+            "hint": "Count the corners on each shape."
+          },
+          {
+            "say": "I have just one corner. Who am I?",
+            "options": [
+              { "solid": "cylinder", "tint": "green" },
+              { "solid": "cuboid", "tint": "orange" },
+              { "solid": "cone", "tint": "red" }
+            ],
+            "answer": 2,
+            "hint": "Count the corners on each shape."
+          },
+          {
+            "say": "I have two flat faces and no corners. Who am I?",
+            "options": [
+              { "solid": "cone", "tint": "red" },
+              { "solid": "cylinder", "tint": "green" },
+              { "solid": "cube", "tint": "purple" }
+            ],
+            "answer": 1,
+            "hint": "Count the flat faces on each shape."
+          },
+          {
+            "say": "All my six faces are the same square. Who am I?",
+            "options": [
+              { "solid": "cube", "tint": "purple" },
+              { "solid": "cuboid", "tint": "orange" },
+              { "solid": "cylinder", "tint": "green" }
+            ],
+            "answer": 0,
+            "hint": "A cube looks like a dice."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put kitchen things in a bag. Your child feels one and guesses it from its corners."
+}

@@ -1,0 +1,129 @@
+{
+  "page": 40,
+  "kind": "activity",
+  "title": "Stamp a pattern",
+  "picture": "paintbrush",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "These stamps make a pattern.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              null
+            ],
+            "fill": [{ "shape": "rectangle", "tint": "blue" }],
+            "tray": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "blue" },
+              { "shape": "triangle", "tint": "green" }
+            ],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "triangle", "tint": "red" },
+              null
+            ],
+            "fill": [{ "shape": "triangle", "tint": "red" }],
+            "tray": [
+              { "shape": "square", "tint": "blue" },
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "green" }
+            ],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "shape": "circle", "tint": "yellow" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "circle", "tint": "yellow" },
+              null,
+              { "shape": "circle", "tint": "yellow" },
+              null
+            ],
+            "fill": [
+              { "shape": "star", "tint": "red" },
+              { "shape": "star", "tint": "red" }
+            ],
+            "tray": [
+              { "shape": "heart", "tint": "pink" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "circle", "tint": "yellow" }
+            ],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          },
+          {
+            "row": [
+              { "shape": "square", "tint": "red" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "square", "tint": "green" },
+              { "shape": "square", "tint": "red" },
+              { "shape": "square", "tint": "yellow" },
+              null,
+              { "shape": "square", "tint": "red" },
+              null
+            ],
+            "fill": [
+              { "shape": "square", "tint": "green" },
+              { "shape": "square", "tint": "yellow" }
+            ],
+            "tray": [
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "square", "tint": "green" }
+            ],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Look at each row of stamps.",
+      "data": {
+        "rounds": [
+          {
+            "say": "One thing breaks the pattern. Tap it.",
+            "items": [
+              { "shape": "circle", "tint": "blue" },
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "blue" },
+              { "shape": "square", "tint": "green" },
+              { "shape": "circle", "tint": "blue" }
+            ],
+            "answer": [3],
+            "layout": "row",
+            "hint": "Say the names aloud in order. Listen for the one that does not fit."
+          },
+          {
+            "items": [
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "star", "tint": "red" }
+            ],
+            "answer": [4],
+            "layout": "row",
+            "hint": "Say the colours aloud in order. Listen for the one that does not fit."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Dip a bottle cap and an eraser in paint. Stamp a pattern on old newspaper."
+}

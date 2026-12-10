@@ -1,0 +1,69 @@
+{
+  "page": 13,
+  "kind": "activity",
+  "title": "Biggest to smallest",
+  "picture": "map",
+  "steps": [
+    {
+      "engine": "order",
+      "say": "Start at the biggest number. Go down to the smallest.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers from biggest to smallest.",
+            "cards": [45, 82, 17, 63, 30],
+            "direction": "down",
+            "layout": "row",
+            "hint": "Find the biggest number first. Then the next one."
+          },
+          {
+            "cards": [56, 65, 50, 60, 59],
+            "direction": "down",
+            "layout": "row",
+            "hint": "Find the biggest number first. Then the next one."
+          },
+          {
+            "say": "Join the numbers from biggest to smallest.",
+            "cards": [94, 27, 68, 15, 81, 39, 52, 70],
+            "direction": "down",
+            "layout": "scatter",
+            "hint": "Find the biggest number first. Then the next one."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Listen to the riddle. Tap the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I have 7 tens and 4 ones. Who am I?",
+            "options": [{ "number": 47 }, { "number": 74 }, { "number": 11 }],
+            "answer": 1,
+            "hint": "Say the tens first. Then the ones."
+          },
+          {
+            "say": "I have 3 tens and no ones. Who am I?",
+            "options": [{ "number": 3 }, { "number": 13 }, { "number": 30 }],
+            "answer": 2,
+            "hint": "Say the tens first. Then the ones."
+          },
+          {
+            "say": "I am the biggest two-digit number ending in 2.",
+            "options": [{ "number": 29 }, { "number": 92 }, { "number": 82 }],
+            "answer": 1,
+            "hint": "Ending in 2 means 2 ones. Find the most tens."
+          },
+          {
+            "say": "Both my digits are the same. I am the smallest.",
+            "options": [{ "number": 22 }, { "number": 10 }, { "number": 11 }],
+            "answer": 2,
+            "hint": "Same digits look like 11, 22, 33. Find the smallest."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Take turns making up 'Who am I?' number riddles for each other."
+}

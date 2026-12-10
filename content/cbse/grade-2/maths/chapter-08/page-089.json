@@ -1,0 +1,76 @@
+{
+  "page": 89,
+  "kind": "activity",
+  "title": "Turn it around",
+  "picture": "mango",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Swap the two numbers. Look at the answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Four baskets. Three mangoes in each. How many mangoes?",
+            "a": 4, "b": 3, "op": "x",
+            "with": { "picture": "mango", "holder": "basket" },
+            "choices": [7, 12, 16],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Three baskets. Four mangoes in each. How many mangoes?",
+            "a": 3, "b": 4, "op": "x",
+            "with": { "picture": "mango", "holder": "basket" },
+            "choices": [7, 9, 12],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Four rows. Five sweets in each row. How many sweets?",
+            "a": 4, "b": 5, "op": "x",
+            "with": { "picture": "sweet", "layout": "array" },
+            "choices": [9, 16, 20],
+            "hint": "Add one row at a time."
+          },
+          {
+            "say": "Five rows. Four sweets in each row. How many sweets?",
+            "a": 5, "b": 4, "op": "x",
+            "with": { "picture": "sweet", "layout": "array" },
+            "choices": [9, 20, 25],
+            "hint": "Add one row at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Turn the groups around. The total stays the same.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the one that makes the same number.",
+            "show": [{ "array": { "of": "sweet", "rows": 3, "columns": 5 } }],
+            "options": [
+              { "array": { "of": "sweet", "rows": 5, "columns": 3 } },
+              { "array": { "of": "sweet", "rows": 4, "columns": 4 } },
+              { "array": { "of": "sweet", "rows": 3, "columns": 4 } }
+            ],
+            "answer": 0,
+            "hint": "Turn the picture around. The number stays the same."
+          },
+          {
+            "show": [{ "text": "2 × 6" }],
+            "options": [{ "text": "2 × 2" }, { "text": "6 × 2" }, { "text": "6 × 6" }],
+            "answer": 1,
+            "hint": "Swap the two numbers. The answer stays the same."
+          },
+          {
+            "show": [{ "text": "4 × 3" }],
+            "options": [{ "text": "4 × 4" }, { "text": "3 × 3" }, { "text": "3 × 4" }],
+            "answer": 2,
+            "hint": "Swap the two numbers. The answer stays the same."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Lay out 3 rows of 4 spoons. Walk around the table and count from the side."
+}

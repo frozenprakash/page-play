@@ -18,6 +18,9 @@ const steps = (count) => Array.from({ length: count }, (_, i) => (360 / count) *
 const SHAPES = {
   circle: `<circle cx="50" cy="50" r="42"/>`,
   square: `<rect x="10" y="10" width="80" height="80" rx="3"/>`,
+  // Twice as long as tall, so it never passes for a square.
+  rectangle: `<rect x="6" y="28" width="88" height="44" rx="3"/>`,
+  oval: `<ellipse cx="50" cy="50" rx="44" ry="29"/>`,
   triangle: `<polygon points="50,10 93,86 7,86"/>`,
   star: `<polygon points="${ring(steps(10), [45, 19])}" transform="translate(0 3)"/>`,
   hexagon: `<polygon points="${ring(steps(6).map((a) => a + 30), 45)}"/>`,
@@ -29,9 +32,11 @@ const SHAPES = {
 // Outlines that still show on both the light and the dark page.
 const OUTLINES = { white: "#9aa5b1", black: "#8a8fa3" };
 
-export function shapeEl(name, tint = "blue") {
+// `turn` (90, 180 or 270) turns the shape clockwise about the middle; anything else leaves it as drawn.
+export function shapeEl(name, tint = "blue", turn) {
   const fill = COLOURS[tint] || COLOURS.blue;
   const outline = OUTLINES[tint] || "rgb(0 0 0 / 0.25)";
-  const body = `<g fill="${fill}" stroke="${outline}" stroke-width="3" stroke-linejoin="round">${SHAPES[name] || SHAPES.circle}</g>`;
+  const turned = [90, 180, 270].includes(Number(turn)) ? ` transform="rotate(${Number(turn)} 50 50)"` : "";
+  const body = `<g fill="${fill}" stroke="${outline}" stroke-width="3" stroke-linejoin="round"${turned}>${SHAPES[name] || SHAPES.circle}</g>`;
   return drawingEl("shape", { width: 100, height: 100, maxWidth: 92, label: `${tint} ${name}` }, body);
 }

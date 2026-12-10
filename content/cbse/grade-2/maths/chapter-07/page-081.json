@@ -1,0 +1,67 @@
+{
+  "page": 81,
+  "kind": "activity",
+  "title": "Shakes for friends",
+  "picture": "banana",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Let us make banana shake for three friends.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Each glass needs one banana. How many bananas for three glasses?",
+            "show": [{ "groups": { "of": "banana", "each": 1, "times": 3, "holder": "glass" } }],
+            "answer": 3,
+            "choices": [1, 3, 6],
+            "hint": "Count them all, glass by glass."
+          },
+          {
+            "say": "Each glass needs two spoons of sugar. How many spoons for three glasses?",
+            "show": [{ "groups": { "of": "spoon", "each": 2, "times": 3, "holder": "glass" } }],
+            "answer": 6,
+            "choices": [5, 6, 8],
+            "hint": "Count them all, glass by glass."
+          },
+          {
+            "say": "Each glass needs four ice cubes. How many ice cubes for three glasses?",
+            "show": [{ "groups": { "of": "ice-cube", "each": 4, "times": 3, "holder": "glass" } }],
+            "answer": 12,
+            "choices": [7, 12, 16],
+            "hint": "Count them all, glass by glass."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now make strawberry shake for more friends.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Each glass needs five strawberries. How many for two glasses?",
+            "show": [{ "groups": { "of": "strawberry", "each": 5, "times": 2, "holder": "glass" } }],
+            "answer": 10,
+            "choices": [7, 10, 12],
+            "hint": "Count them all, glass by glass."
+          },
+          {
+            "say": "Each glass needs two spoons of sugar. How many spoons for four glasses?",
+            "show": [{ "groups": { "of": "spoon", "each": 2, "times": 4, "holder": "glass" } }],
+            "answer": 8,
+            "choices": [6, 8, 10],
+            "hint": "Count in twos: 2, 4, 6, and on."
+          },
+          {
+            "say": "Each glass needs three ice cubes. How many ice cubes for five glasses?",
+            "show": [{ "groups": { "of": "ice-cube", "each": 3, "times": 5, "holder": "glass" } }],
+            "answer": 15,
+            "choices": [8, 15, 18],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a simple drink together. Ask how much of each thing the whole family will need."
+}

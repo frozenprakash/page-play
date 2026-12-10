@@ -1,0 +1,77 @@
+{
+  "page": 28,
+  "kind": "activity",
+  "title": "Think and count",
+  "picture": "squirrel",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Will you say the number? Tap yes or no.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count on from 30. Will you say 29?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 1,
+            "hint": "Counting on goes up. 29 comes before 30."
+          },
+          {
+            "say": "Count in twos from 20. Will you say 35?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 1,
+            "hint": "Twos from 20 end in 0, 2, 4, 6 or 8."
+          },
+          {
+            "say": "Count back from 50. Will you say 41?",
+            "options": [{ "picture": "thumbs-up", "label": "Yes" }, { "picture": "thumbs-down", "label": "No" }],
+            "answer": 0,
+            "hint": "Counting back goes down. 41 is less than 50."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Count the hops, not the numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count back from 10 to 0. How many hops?",
+            "show": [{ "numberline": { "from": 0, "to": 10, "step": 1 } }],
+            "answer": 10,
+            "choices": [9, 10, 11],
+            "hint": "Each hop goes to the next number. Count each hop once."
+          },
+          {
+            "say": "Count back in twos from 20 to 0. How many hops?",
+            "show": [{ "numberline": { "from": 0, "to": 20, "step": 2 } }],
+            "answer": 10,
+            "choices": [5, 10, 20],
+            "hint": "Each hop goes to the next big tick. Count each hop once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Each number is 11 more than the one before.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [1, 12, 23, null, 45, null],
+            "tray": [33, 34, 56, 57],
+            "hint": "Add one ten and one more each time."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [56, 67, null, 89, null],
+            "tray": [77, 78, 99, 100],
+            "hint": "Add one ten and one more each time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask: if we count on from 30, will we say 29? Let your child explain why."
+}

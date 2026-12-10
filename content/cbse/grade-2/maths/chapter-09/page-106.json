@@ -1,0 +1,89 @@
+{
+  "page": 106,
+  "kind": "activity",
+  "title": "How many hours?",
+  "picture": "watch",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A trip can last some days.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many days are ringed?",
+            "show": [{ "calendar": { "month": "November", "days": 30, "first": "Sun", "mark": [24, 25, 26, 27, 28] } }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Touch each ringed date as you count."
+          },
+          {
+            "show": [{ "calendar": { "month": "December", "days": 31, "first": "Tue", "mark": [20, 21, 22] } }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Touch each ringed date as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Each hop is one hour.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The picnic starts at 2 o'clock. It lasts 3 hours. When does it end?",
+            "from": 2,
+            "hops": 3,
+            "strip": [1, 12],
+            "hopper": "clock",
+            "hint": "Hop one hour at a time. Count the hops."
+          },
+          {
+            "say": "The bus leaves at 9 o'clock. The ride is 3 hours. When does it reach?",
+            "from": 9,
+            "hops": 3,
+            "strip": [1, 12],
+            "hopper": "clock",
+            "hint": "Hop one hour at a time. Count the hops."
+          },
+          {
+            "say": "The fair opens at 1 o'clock. It stays open 6 hours. When does it close?",
+            "from": 1,
+            "hops": 6,
+            "strip": [1, 12],
+            "hopper": "clock",
+            "hint": "Hop one hour at a time. Count the hops."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "The first clock is the start. The second clock is the end.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many hours from the first clock to the second?",
+            "show": [{ "clock": 2 }, { "clock": 5 }],
+            "answer": 3,
+            "choices": [3, 4, 7],
+            "hint": "Count on, one hour at a time, to the second clock."
+          },
+          {
+            "show": [{ "clock": 8 }, { "clock": 12 }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Count on, one hour at a time, to the second clock."
+          },
+          {
+            "show": [{ "clock": 10 }, { "clock": 3 }],
+            "answer": 5,
+            "choices": [5, 7, 13],
+            "hint": "Count on, one hour at a time, to the second clock."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On an outing, note when you leave and when you get back. Count the hours together."
+}

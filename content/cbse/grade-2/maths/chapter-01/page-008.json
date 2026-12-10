@@ -1,0 +1,79 @@
+{
+  "page": 8,
+  "kind": "activity",
+  "title": "Tens and ones",
+  "picture": "notebook",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Bundles are tens. Loose sticks are ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one shows the same number?",
+            "show": [{ "bundles": 32 }],
+            "options": [{ "text": "30 + 2" }, { "text": "20 + 3" }, { "text": "3 + 2" }],
+            "answer": 0,
+            "hint": "Count the bundles in tens. Then add the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 53 }],
+            "options": [{ "text": "5 + 3" }, { "text": "30 + 5" }, { "text": "50 + 3" }],
+            "answer": 2,
+            "hint": "Count the bundles in tens. Then add the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 28 }],
+            "options": [{ "text": "80 + 2" }, { "text": "20 + 8" }, { "text": "2 + 8" }],
+            "answer": 1,
+            "hint": "Count the bundles in tens. Then add the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each number to its tens and ones.",
+            "pairs": [
+              { "left": { "number": 75 }, "right": { "text": "70 + 5" } },
+              { "left": { "number": 29 }, "right": { "text": "20 + 9" } },
+              { "left": { "number": 57 }, "right": { "text": "50 + 7" } },
+              { "left": { "number": 64 }, "right": { "text": "60 + 4" } }
+            ],
+            "hint": "The first digit tells the tens."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "data": {
+        "rounds": [
+          {
+            "say": "What number is this?",
+            "show": [{ "text": "40 + 6" }],
+            "answer": 46,
+            "choices": [10, 46, 64],
+            "hint": "Say the tens first. Then the ones."
+          },
+          {
+            "show": [{ "text": "90 + 3" }],
+            "answer": 93,
+            "choices": [12, 39, 93],
+            "hint": "Say the tens first. Then the ones."
+          },
+          {
+            "show": [{ "text": "80 + 1" }],
+            "answer": 81,
+            "choices": [9, 18, 81],
+            "hint": "Say the tens first. Then the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Say a number like 64. Ask how many tens and how many ones it has."
+}

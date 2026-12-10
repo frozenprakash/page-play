@@ -1,0 +1,13 @@
+{
+  "page": 105,
+  "kind": "listen",
+  "title": "Home again",
+  "picture": "mountain",
+  "say": "After the wedding, the family goes out for two day trips. They see green hills and an old fort. Then a fast train takes them home. They reach home late at night.",
+  "talk": [
+    "Did they reach home in the morning or at night?",
+    "How many days was the family away?",
+    "Where would you like to go for a day trip?"
+  ],
+  "grownups": "Plan a pretend day trip. Say when you leave and when you come back."
+}

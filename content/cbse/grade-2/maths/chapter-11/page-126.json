@@ -1,0 +1,170 @@
+{
+  "page": 126,
+  "kind": "activity",
+  "title": "One face, one child",
+  "picture": "face",
+  "steps": [
+    {
+      "engine": "graph",
+      "say": "Make a picture chart. One face is one child.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Show one face for each child.",
+            "from": "numbers",
+            "mark": "face",
+            "things": [
+              { "picture": "walking", "count": 7, "label": "walk" },
+              { "picture": "auto", "count": 5, "label": "auto" },
+              { "picture": "bus", "count": 9, "label": "bus" },
+              { "picture": "cycle", "count": 3, "label": "cycle" }
+            ],
+            "hint": "Look at each number in the table. Put that many faces."
+          },
+          {
+            "say": "Show one face for each child.",
+            "from": "numbers",
+            "mark": "face",
+            "things": [
+              { "picture": "car", "count": 2, "label": "car" },
+              { "picture": "motorbike", "count": 4, "label": "motorbike" },
+              { "picture": "bus", "count": 6, "label": "bus" },
+              { "picture": "walking", "count": 8, "label": "walk" }
+            ],
+            "hint": "Look at each number in the table. Put that many faces."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now read the chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which has the most?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "walking" }, { "picture": "auto" }, { "picture": "bus" }, { "picture": "cycle" }],
+            "answer": 2,
+            "hint": "Find the tallest column."
+          },
+          {
+            "say": "Which has the least?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "cycle" }, { "picture": "motorbike" }, { "picture": "auto" }, { "picture": "walking" }],
+            "answer": 1,
+            "hint": "Find the shortest column."
+          },
+          {
+            "say": "Which has fewer, cycle or auto?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "auto" }, { "picture": "cycle" }],
+            "answer": 1,
+            "hint": "Look at both columns. The shorter one has fewer."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many children came by bus?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "answer": 9,
+            "choices": [8, 9, 10],
+            "hint": "Count the pictures in that column."
+          },
+          {
+            "say": "How many more came by bus than by cycle?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "answer": 5,
+            "choices": [4, 5, 13],
+            "hint": "Count both columns. Take the small one from the big one."
+          },
+          {
+            "say": "How many walk or come by auto, in all?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "walking", "count": 7, "label": "walk" },
+                    { "picture": "auto", "count": 5, "label": "auto" },
+                    { "picture": "bus", "count": 9, "label": "bus" },
+                    { "picture": "motorbike", "count": 2, "label": "motorbike" },
+                    { "picture": "cycle", "count": 4, "label": "cycle" }
+                  ]
+                }
+              }
+            ],
+            "answer": 12,
+            "choices": [11, 12, 13],
+            "hint": "Count one column. Then count on the other."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a face chart of how your family travels to work or school."
+}

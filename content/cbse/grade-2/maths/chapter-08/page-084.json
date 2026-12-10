@@ -1,0 +1,91 @@
+{
+  "page": 84,
+  "kind": "activity",
+  "title": "The times sign",
+  "picture": "roti",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Add the same number again and again.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Three plates. Two rotis on each. How many rotis?",
+            "a": 3, "b": 2, "op": "x",
+            "with": { "picture": "roti", "holder": "plate" },
+            "as": "add",
+            "choices": [5, 6, 8],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Two baskets. Five mangoes in each. How many mangoes?",
+            "a": 2, "b": 5, "op": "x",
+            "with": { "picture": "mango", "holder": "basket" },
+            "as": "add",
+            "choices": [7, 10, 12],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Four nests. Three eggs in each. How many eggs?",
+            "a": 4, "b": 3, "op": "x",
+            "with": { "picture": "egg", "holder": "empty-nest" },
+            "as": "add",
+            "choices": [7, 12, 15],
+            "hint": "Add one group at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Three groups of two is 3 times 2. We write 3 × 2.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Three plates. Two rotis on each. How many rotis?",
+            "a": 3, "b": 2, "op": "x",
+            "with": { "picture": "roti", "holder": "plate" },
+            "as": "times",
+            "choices": [5, 6, 8],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Four nests. Three eggs in each. How many eggs?",
+            "a": 4, "b": 3, "op": "x",
+            "with": { "picture": "egg", "holder": "empty-nest" },
+            "as": "times",
+            "choices": [7, 12, 15],
+            "hint": "Add one group at a time."
+          },
+          {
+            "say": "Five cars. Four wheels on each. How many wheels?",
+            "a": 5, "b": 4, "op": "x",
+            "with": { "picture": "wheel", "holder": "car" },
+            "as": "times",
+            "choices": [9, 16, 20],
+            "hint": "Add one group at a time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "The first number tells how many groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each picture to its × fact.",
+            "pairs": [
+              { "left": { "groups": { "of": "roti", "each": 2, "times": 3, "holder": "plate" } }, "right": { "text": "3 × 2" } },
+              { "left": { "groups": { "of": "roti", "each": 3, "times": 2, "holder": "plate" } }, "right": { "text": "2 × 3" } },
+              { "left": { "groups": { "of": "roti", "each": 4, "times": 2, "holder": "plate" } }, "right": { "text": "2 × 4" } },
+              { "left": { "groups": { "of": "roti", "each": 2, "times": 4, "holder": "plate" } }, "right": { "text": "4 × 2" } }
+            ],
+            "hint": "Count the plates first. Then count one plate."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put rotis on plates. Say it three ways: 3 plates of 2, 2 + 2 + 2, 3 × 2."
+}

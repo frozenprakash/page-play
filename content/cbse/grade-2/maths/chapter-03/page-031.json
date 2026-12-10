@@ -1,0 +1,87 @@
+{
+  "page": 31,
+  "kind": "activity",
+  "title": "Growing patterns",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "These patterns grow. The jumps get bigger each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [{ "number": 1 }, { "number": 3 }, { "number": 6 }, null, null],
+            "fill": [{ "number": 10 }, { "number": 15 }],
+            "tray": [{ "number": 9 }, { "number": 10 }, { "number": 12 }, { "number": 15 }],
+            "hint": "The jumps grow: add 2, then 3, then 4, then 5."
+          },
+          {
+            "say": "What comes next?",
+            "row": [{ "number": 2 }, { "number": 3 }, { "number": 5 }, { "number": 8 }, null],
+            "fill": [{ "number": 12 }],
+            "tray": [{ "number": 10 }, { "number": 11 }, { "number": 12 }, { "number": 13 }],
+            "hint": "The jumps grow: add 1, then 2, then 3, then 4."
+          },
+          {
+            "say": "What comes next?",
+            "row": [{ "number": 1 }, { "number": 4 }, { "number": 9 }, null, null],
+            "fill": [{ "number": 16 }, { "number": 25 }],
+            "tray": [{ "number": 12 }, { "number": 16 }, { "number": 20 }, { "number": 25 }],
+            "hint": "The jumps grow: add 3, then 5, then 7, then 9."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "This pattern has the same jump each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [5, 8, 11, null, null],
+            "tray": [13, 14, 16, 17],
+            "hint": "Find the jump between two numbers. Then jump on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Roll two dice. Add the dots.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "a": 3,
+            "b": 5,
+            "op": "+",
+            "with": "dots",
+            "choices": [7, 8, 9],
+            "hint": "Start at the bigger number. Count on the other dots."
+          },
+          {
+            "say": "How many altogether?",
+            "a": 6,
+            "b": 4,
+            "op": "+",
+            "with": "dots",
+            "choices": [9, 10, 11],
+            "hint": "Start at the bigger number. Count on the other dots."
+          },
+          {
+            "say": "How many altogether?",
+            "a": 5,
+            "b": 6,
+            "op": "+",
+            "with": "dots",
+            "choices": [10, 11, 12],
+            "hint": "Start at the bigger number. Count on the other dots."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Play bingo: write numbers 2 to 12 on a card, roll two dice, cross out each total."
+}

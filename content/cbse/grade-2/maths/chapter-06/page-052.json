@@ -1,0 +1,64 @@
+{
+  "page": 52,
+  "kind": "activity",
+  "title": "Add in columns",
+  "picture": "hibiscus",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Put the two heaps together.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks altogether?",
+            "a": 34,
+            "b": 20,
+            "op": "+",
+            "with": "bundles",
+            "choices": [36, 54, 64],
+            "hint": "Add the ones first. Then add the tens."
+          },
+          {
+            "a": 30,
+            "b": 25,
+            "op": "+",
+            "with": "bundles",
+            "choices": [28, 55, 65],
+            "hint": "Add the ones first. Then add the tens."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "columns",
+      "say": "Now write the sum in tens and ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the ones first. Then add the tens.",
+            "a": 52,
+            "b": 30,
+            "op": "+",
+            "model": "bundles"
+          },
+          {
+            "a": 20,
+            "b": 47,
+            "op": "+"
+          },
+          {
+            "a": 63,
+            "b": 15,
+            "op": "+"
+          },
+          {
+            "a": 41,
+            "b": 50,
+            "op": "+"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask your child to say out loud what goes in the ones and the tens column."
+}

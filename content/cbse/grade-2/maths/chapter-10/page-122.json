@@ -1,0 +1,81 @@
+{
+  "page": 122,
+  "kind": "activity",
+  "title": "Add the rupees",
+  "picture": "receipt",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Write the rupees one under the other. Start with the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add 41 rupees and 36 rupees.",
+            "a": 41,
+            "b": 36,
+            "op": "+",
+            "rupees": true,
+            "hint": "Add the ones first. Then add the tens."
+          },
+          {
+            "say": "Add 26 rupees and 34 rupees.",
+            "a": 26,
+            "b": 34,
+            "op": "+",
+            "rupees": true,
+            "hint": "Ten ones make one ten. Carry it to the tens."
+          },
+          {
+            "say": "Add 19 rupees and 45 rupees.",
+            "a": 19,
+            "b": 45,
+            "op": "+",
+            "rupees": true,
+            "hint": "Ten ones make one ten. Carry it to the tens."
+          },
+          {
+            "say": "Add 37 rupees and 28 rupees.",
+            "a": 37,
+            "b": 28,
+            "op": "+",
+            "rupees": true,
+            "hint": "Ten ones make one ten. Carry it to the tens."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Listen to the story. Add or take away?",
+      "data": {
+        "rounds": [
+          {
+            "say": "You have 32 rupees. Grandma gives you 45 more. How many rupees now?",
+            "a": 32,
+            "b": 45,
+            "op": "+",
+            "choices": [67, 77, 87],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "The pen costs 24 rupees and the notebook costs 35. How much altogether?",
+            "a": 24,
+            "b": 35,
+            "op": "+",
+            "choices": [49, 59, 69],
+            "hint": "Add the tens. Then add the ones."
+          },
+          {
+            "say": "You have 68 rupees. You spend 45. How many rupees are left?",
+            "a": 68,
+            "b": 45,
+            "op": "-",
+            "choices": [13, 23, 33],
+            "hint": "Take away the tens. Then take away the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write down what you buy at the market. Add up the prices together at home."
+}

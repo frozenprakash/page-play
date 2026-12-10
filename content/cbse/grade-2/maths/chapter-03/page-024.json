@@ -1,0 +1,78 @@
+{
+  "page": 24,
+  "kind": "activity",
+  "title": "Guess the number",
+  "picture": "question",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A number line has a small tick for every number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "numberline": { "from": 20, "to": 80, "step": 10, "mark": [30] } }],
+            "answer": 30,
+            "choices": [20, 30, 40],
+            "hint": "Read the number under the big tick."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "numberline": { "from": 20, "to": 80, "step": 10, "mark": [70] } }],
+            "answer": 70,
+            "choices": [60, 70, 80],
+            "hint": "Read the number under the big tick."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "numberline": { "from": 20, "to": 80, "step": 10, "mark": [65] } }],
+            "answer": 65,
+            "choices": [60, 65, 70],
+            "hint": "Find the big tick before the arrow. Count on the small ticks."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "numberline": { "from": 20, "to": 80, "step": 10, "mark": [43] } }],
+            "answer": 43,
+            "choices": [33, 43, 47],
+            "hint": "Find the big tick before the arrow. Count on the small ticks."
+          },
+          {
+            "say": "Which number is the arrow on?",
+            "show": [{ "numberline": { "from": 20, "to": 80, "step": 10, "mark": [79] } }],
+            "answer": 79,
+            "choices": [69, 79, 80],
+            "hint": "Find the big tick before the arrow. Count on the small ticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Listen to the clues. Tap the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I am more than 50. I end in zero. I am less than 70.",
+            "options": [{ "number": 40 }, { "number": 60 }, { "number": 80 }, { "number": 56 }],
+            "answer": 1,
+            "hint": "Check each clue, one at a time."
+          },
+          {
+            "say": "Both my digits are the same. I am between 30 and 40.",
+            "options": [{ "number": 13 }, { "number": 33 }, { "number": 30 }, { "number": 44 }],
+            "answer": 1,
+            "hint": "Check each clue, one at a time."
+          },
+          {
+            "say": "I am between 10 and 20. My ones digit is 5.",
+            "options": [{ "number": 15 }, { "number": 25 }, { "number": 51 }, { "number": 5 }],
+            "answer": 0,
+            "hint": "Check each clue, one at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Play guess my number: think of a number up to 100 and answer only yes or no."
+}

@@ -1,0 +1,72 @@
+{
+  "page": 83,
+  "kind": "activity",
+  "title": "Wheels on the road",
+  "picture": "cycle",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Look at the cycles on the road.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many groups?",
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 4, "holder": "cycle" } }],
+            "answer": 4,
+            "choices": [2, 4, 8],
+            "hint": "Count each cycle once."
+          },
+          {
+            "say": "How many in each group?",
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 4, "holder": "cycle" } }],
+            "answer": 2,
+            "choices": [2, 4, 8],
+            "hint": "Count the things in one group."
+          },
+          {
+            "say": "How many altogether?",
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 4, "holder": "cycle" } }],
+            "answer": 8,
+            "choices": [6, 8, 10],
+            "hint": "Count in twos: 2, 4, 6, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Add the same number again and again.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many wheels altogether?",
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 5, "holder": "cycle" } }],
+            "answer": 10,
+            "choices": [7, 10, 12],
+            "hint": "Count in twos: 2, 4, 6, and on."
+          },
+          {
+            "show": [{ "groups": { "of": "wheel", "each": 3, "times": 3, "holder": "auto" } }],
+            "answer": 9,
+            "choices": [6, 9, 12],
+            "hint": "Count in threes: 3, 6, 9, and on."
+          },
+          {
+            "show": [{ "groups": { "of": "wheel", "each": 4, "times": 3, "holder": "car" } }],
+            "answer": 12,
+            "choices": [7, 12, 16],
+            "hint": "Count in fours: 4, 8, 12, and on."
+          },
+          {
+            "say": "Six cars with four wheels each. That is 6 times 4. How many?",
+            "show": [{ "groups": { "of": "wheel", "each": 4, "times": 6, "holder": "car" } }],
+            "answer": 24,
+            "choices": [10, 20, 24],
+            "hint": "Count in fours: 4, 8, 12, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Stand at a window together. Count cycle wheels in twos and car wheels in fours."
+}

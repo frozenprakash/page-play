@@ -1,0 +1,47 @@
+{
+  "page": 93,
+  "kind": "activity",
+  "title": "One for you, one for me",
+  "picture": "sweet",
+  "steps": [
+    {
+      "engine": "share",
+      "say": "Give one to each, again and again, until none are left.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Share 8 sweets on 2 plates. Give every plate the same.",
+            "total": 8, "of": "sweet", "into": 2, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 10 sweets on 2 plates. Give every plate the same.",
+            "total": 10, "of": "sweet", "into": 2, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 6 bananas on 3 plates. Give every plate the same.",
+            "total": 6, "of": "banana", "into": 3, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 9 mangoes in 3 baskets. Give every basket the same.",
+            "total": 9, "of": "mango", "into": 3, "holder": "basket",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 12 biscuits on 4 plates. Give every plate the same.",
+            "total": 12, "of": "biscuit", "into": 4, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 15 marbles in 5 jars. Give every jar the same.",
+            "total": 15, "of": "marble", "into": 5, "holder": "jar",
+            "hint": "Give one to each in turn. Then start again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Share a snack with your child: one for you, one for me, until it is all gone."
+}

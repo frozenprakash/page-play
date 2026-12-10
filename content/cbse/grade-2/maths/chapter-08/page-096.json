@@ -1,0 +1,70 @@
+{
+  "page": 96,
+  "kind": "activity",
+  "title": "Strings and bunches",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "share",
+      "say": "Make the groups. Then count them.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make groups of 7 marbles.",
+            "total": 28, "of": "marble", "size": 7,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 9 flowers.",
+            "total": 27, "of": "flower", "size": 9,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 5 roses.",
+            "total": 30, "of": "rose", "size": 5,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 8 pencils.",
+            "total": 16, "of": "pencil", "size": 8,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Make groups of 10 sticks.",
+            "total": 40, "of": "stick", "size": 10,
+            "hint": "Take a group each time until none are left."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Find the right groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "20 marbles in groups of 5. Tap the picture.",
+            "options": [
+              { "groups": { "of": "marble", "each": 5, "times": 4 } },
+              { "groups": { "of": "marble", "each": 4, "times": 5 } },
+              { "groups": { "of": "marble", "each": 5, "times": 3 } }
+            ],
+            "answer": 0,
+            "hint": "Each group must have 5. Count all of them too."
+          },
+          {
+            "say": "18 roses in groups of 6. Tap the picture.",
+            "options": [
+              { "groups": { "of": "rose", "each": 3, "times": 6 } },
+              { "groups": { "of": "rose", "each": 6, "times": 2 } },
+              { "groups": { "of": "rose", "each": 6, "times": 3 } }
+            ],
+            "answer": 2,
+            "hint": "Each group must have 6. Count all of them too."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make bunches of 5 spoons from a heap. Count how many bunches you made."
+}

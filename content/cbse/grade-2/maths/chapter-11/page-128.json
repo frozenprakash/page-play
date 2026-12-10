@@ -1,0 +1,170 @@
+{
+  "page": 128,
+  "kind": "activity",
+  "title": "Charts of favourites",
+  "picture": "medal",
+  "steps": [
+    {
+      "engine": "graph",
+      "say": "Make a picture chart. One face is one child.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Show one face for each child.",
+            "from": "numbers",
+            "mark": "face",
+            "things": [
+              { "picture": "bat", "count": 8, "label": "cricket" },
+              { "picture": "football", "count": 6, "label": "football" },
+              { "picture": "hockey", "count": 3, "label": "hockey" },
+              { "picture": "badminton", "count": 5, "label": "badminton" }
+            ],
+            "hint": "Look at each number in the table. Put that many faces."
+          },
+          {
+            "say": "Show one face for each child.",
+            "from": "numbers",
+            "mark": "face",
+            "things": [
+              { "picture": "carrot", "count": 4, "label": "carrot" },
+              { "picture": "potato", "count": 7, "label": "potato" },
+              { "picture": "peas", "count": 2, "label": "peas" },
+              { "picture": "brinjal", "count": 3, "label": "brinjal" }
+            ],
+            "hint": "Look at each number in the table. Put that many faces."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now read the chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which has the most?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "football" }, { "picture": "basketball" }, { "picture": "bat" }, { "picture": "hockey" }],
+            "answer": 2,
+            "hint": "Find the tallest column."
+          },
+          {
+            "say": "Which has the least?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "hockey" }, { "picture": "badminton" }, { "picture": "basketball" }, { "picture": "bat" }],
+            "answer": 0,
+            "hint": "Find the shortest column."
+          },
+          {
+            "say": "Which two are equal?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "football" }, { "picture": "hockey" }, { "picture": "badminton" }, { "picture": "basketball" }],
+            "answer": [0, 2],
+            "hint": "Find two columns of the same height."
+          },
+          {
+            "say": "Tap the games with more than basketball.",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "bat" }, { "picture": "hockey" }, { "picture": "football" }, { "picture": "basketball" }],
+            "answer": [0, 2],
+            "hint": "Find the basketball column. Look for taller ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many more play cricket than hockey?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "answer": 6,
+            "choices": [3, 6, 12],
+            "hint": "Count both columns. Take the small one from the big one."
+          },
+          {
+            "say": "How many children are there in all?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "bat", "count": 9, "label": "cricket" },
+                    { "picture": "football", "count": 6, "label": "football" },
+                    { "picture": "badminton", "count": 6, "label": "badminton" },
+                    { "picture": "hockey", "count": 3, "label": "hockey" },
+                    { "picture": "basketball", "count": 5, "label": "basketball" }
+                  ]
+                }
+              }
+            ],
+            "answer": 29,
+            "choices": [27, 29, 30],
+            "hint": "Add the columns. Count on, one column at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask friends their favourite vegetable. Draw a face for each answer above that vegetable."
+}

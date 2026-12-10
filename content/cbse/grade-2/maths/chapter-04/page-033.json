@@ -1,0 +1,94 @@
+{
+  "page": 33,
+  "kind": "activity",
+  "title": "Shadow shapes",
+  "picture": "torch",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "A torch shines on each thing from the side.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which shape is its shadow?",
+            "show": [{ "solid": "sphere", "tint": "orange" }],
+            "options": [
+              { "shape": "circle", "tint": "black" },
+              { "shape": "square", "tint": "black" },
+              { "shape": "triangle", "tint": "black" }
+            ],
+            "answer": 0,
+            "hint": "Look at its outline from the side. Find that shape."
+          },
+          {
+            "show": [{ "solid": "cube", "tint": "green" }],
+            "options": [
+              { "shape": "triangle", "tint": "black" },
+              { "shape": "square", "tint": "black" },
+              { "shape": "circle", "tint": "black" }
+            ],
+            "answer": 1,
+            "hint": "Look at its outline from the side. Find that shape."
+          },
+          {
+            "show": [{ "solid": "cone", "tint": "red" }],
+            "options": [
+              { "shape": "circle", "tint": "black" },
+              { "shape": "rectangle", "tint": "black" },
+              { "shape": "triangle", "tint": "black" }
+            ],
+            "answer": 2,
+            "hint": "Look at its outline from the side. Find that shape."
+          },
+          {
+            "show": [{ "solid": "cylinder", "tint": "yellow" }],
+            "options": [
+              { "shape": "rectangle", "tint": "black" },
+              { "shape": "circle", "tint": "black" },
+              { "shape": "triangle", "tint": "black" }
+            ],
+            "answer": 0,
+            "hint": "Look at its outline from the side. Find that shape."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Your shadow changes during the day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "When is your shadow the shortest?",
+            "options": [
+              { "picture": "sunrise", "label": "morning" },
+              { "picture": "sun", "label": "midday" },
+              { "picture": "sunset", "label": "evening" }
+            ],
+            "answer": 1,
+            "hint": "At midday the sun is high over your head."
+          },
+          {
+            "say": "When is your shadow very long?",
+            "options": [
+              { "picture": "sun", "label": "midday" },
+              { "picture": "sunrise", "label": "morning" }
+            ],
+            "answer": 1,
+            "hint": "A low sun makes a long shadow."
+          },
+          {
+            "say": "When can you not see your shadow outside?",
+            "options": [
+              { "picture": "sun", "label": "midday" },
+              { "picture": "night", "label": "night" }
+            ],
+            "answer": 1,
+            "hint": "A shadow needs light."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Shine a torch on a ball, a box and a cup. Draw round each shadow."
+}

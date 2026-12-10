@@ -1,0 +1,23 @@
+{
+  "title": "Maths",
+  "grade": 2,
+  "colour": "#f3722c",
+  "picture": "kite",
+  "follows": "Joyful Mathematics, Class 2 (NCERT)",
+  "firstPage": 1,
+  "lastPage": 137,
+  "chapters": [
+    { "folder": "chapter-01", "title": "Count in groups", "picture": "shell", "colour": "#0096c7", "pages": [1, 15] },
+    { "folder": "chapter-02", "title": "Solid shapes", "picture": "drum", "colour": "#9d4edd", "pages": [16, 22] },
+    { "folder": "chapter-03", "title": "Numbers up to 100", "picture": "bead-string", "colour": "#e85d04", "pages": [23, 31] },
+    { "folder": "chapter-04", "title": "Flat shapes", "picture": "torch", "colour": "#2a9d8f", "pages": [32, 43] },
+    { "folder": "chapter-05", "title": "Lines", "picture": "yoga", "colour": "#d62828", "pages": [44, 49] },
+    { "folder": "chapter-06", "title": "Add and take away", "picture": "flower", "colour": "#f72585", "pages": [50, 70] },
+    { "folder": "chapter-07", "title": "Measure and weigh", "picture": "weighing-scale", "colour": "#bc6c25", "pages": [71, 82] },
+    { "folder": "chapter-08", "title": "Groups and sharing", "picture": "wheel", "colour": "#4361ee", "pages": [83, 97] },
+    { "folder": "chapter-09", "title": "Seasons and time", "picture": "alarm-clock", "colour": "#588157", "pages": [98, 112] },
+    { "folder": "chapter-10", "title": "At the fair", "picture": "merry-go-round", "colour": "#7209b7", "pages": [113, 122] },
+    { "folder": "chapter-11", "title": "Count and chart", "picture": "bus", "colour": "#0077b6", "pages": [123, 129] },
+    { "folder": "puzzles", "title": "Puzzles", "picture": "puzzle", "colour": "#fb8500", "pages": [130, 137] }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "page": 107,
+  "kind": "activity",
+  "title": "Times of my day",
+  "picture": "clock",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A clock has a short hand and a long hand. The short hand shows the hour.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What time is it?",
+            "show": [{ "clock": 6 }],
+            "answer": 6,
+            "choices": [6, 9, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "show": [{ "clock": 7 }],
+            "answer": 7,
+            "choices": [5, 7, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "show": [{ "clock": 1 }],
+            "answer": 1,
+            "choices": [1, 11, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          },
+          {
+            "show": [{ "clock": 4 }],
+            "answer": 4,
+            "choices": [4, 8, 12],
+            "hint": "Look at the short hand. It points to the hour."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Here is one child's day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap each picture to hear its time. Match it to its clock.",
+            "pairs": [
+              { "left": { "picture": "sunrise", "label": "wake up at 6 o'clock" }, "right": { "clock": 6 } },
+              { "left": { "picture": "school", "label": "school at 8 o'clock" }, "right": { "clock": 8 } },
+              { "left": { "picture": "lunch-box", "label": "lunch at 1 o'clock" }, "right": { "clock": 1 } },
+              { "left": { "picture": "sleeping", "label": "sleep at 9 o'clock" }, "right": { "clock": 9 } }
+            ],
+            "hint": "Listen to the time. Find the clock whose short hand points there."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Now put the day in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them in order, from morning to night.",
+            "things": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "school", "label": "school" },
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "football", "label": "play" },
+              { "picture": "sleeping", "label": "sleep" }
+            ],
+            "hint": "Think of your whole day, from waking up to sleeping."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask what time your child wakes up, eats lunch and sleeps. Look at a clock together."
+}

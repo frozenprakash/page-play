@@ -1,0 +1,107 @@
+{
+  "page": 99,
+  "kind": "activity",
+  "title": "Which season is it?",
+  "picture": "fallen-leaf",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the pictures. They tell the season.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which season is it?",
+            "show": [{ "picture": "sun" }, { "picture": "hand-fan" }],
+            "options": [
+              { "text": "winter", "label": "winter" },
+              { "text": "summer", "label": "summer" },
+              { "text": "autumn", "label": "autumn" }
+            ],
+            "answer": 1,
+            "hint": "Is it hot, rainy or cold? Look at the pictures."
+          },
+          {
+            "show": [{ "picture": "rain-cloud" }, { "picture": "umbrella" }],
+            "options": [
+              { "text": "rainy season", "label": "rainy season" },
+              { "text": "spring", "label": "spring" },
+              { "text": "summer", "label": "summer" }
+            ],
+            "answer": 0,
+            "hint": "Is it hot, rainy or cold? Look at the pictures."
+          },
+          {
+            "show": [{ "picture": "snowman" }, { "picture": "scarf" }],
+            "options": [
+              { "text": "spring", "label": "spring" },
+              { "text": "rainy season", "label": "rainy season" },
+              { "text": "winter", "label": "winter" }
+            ],
+            "answer": 2,
+            "hint": "Is it hot, rainy or cold? Look at the pictures."
+          },
+          {
+            "show": [{ "picture": "blossom" }, { "picture": "butterfly" }],
+            "options": [
+              { "text": "autumn", "label": "autumn" },
+              { "text": "spring", "label": "spring" },
+              { "text": "winter", "label": "winter" }
+            ],
+            "answer": 1,
+            "hint": "New flowers open in spring. Butterflies come to them."
+          },
+          {
+            "show": [{ "picture": "fallen-leaf", "count": 5, "layout": "scatter" }],
+            "options": [
+              { "text": "summer", "label": "summer" },
+              { "text": "spring", "label": "spring" },
+              { "text": "autumn", "label": "autumn" }
+            ],
+            "answer": 2,
+            "hint": "In autumn, dry leaves fall from the trees."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now listen to the season. Find its picture.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the picture for autumn.",
+            "options": [{ "picture": "sun" }, { "picture": "fallen-leaf" }, { "picture": "blossom" }],
+            "answer": 1,
+            "hint": "In autumn, dry leaves fall from the trees."
+          },
+          {
+            "say": "Tap the picture for winter.",
+            "options": [{ "picture": "rain-cloud" }, { "picture": "sun" }, { "picture": "snowman" }],
+            "answer": 2,
+            "hint": "Winter is the cold season. In some places snow falls."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "The seasons come one after another.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the seasons in order. Start with spring.",
+            "things": [
+              { "picture": "blossom", "label": "spring" },
+              { "picture": "sun", "label": "summer" },
+              { "picture": "rain-cloud", "label": "rainy season" },
+              { "picture": "fallen-leaf", "label": "autumn" },
+              { "picture": "snowflake", "label": "winter" }
+            ],
+            "hint": "Spring, then summer, then rain. Autumn comes before winter."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask which season the school holidays fall in, and what you do then."
+}

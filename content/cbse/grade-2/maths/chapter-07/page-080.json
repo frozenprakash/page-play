@@ -1,0 +1,97 @@
+{
+  "page": 80,
+  "kind": "activity",
+  "title": "Fruits on a balance",
+  "picture": "watermelon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "The balance is level. Both sides weigh the same.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many apples balance the melon?",
+            "show": [{ "balance": { "left": { "picture": "melon" }, "right": { "picture": "apple", "count": 4 }, "down": "level" } }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Count the fruits in the other pan."
+          },
+          {
+            "say": "How many bananas balance the pineapple?",
+            "show": [{ "balance": { "left": { "picture": "pineapple" }, "right": { "picture": "banana", "count": 8 }, "down": "level" } }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Count the fruits in the other pan."
+          },
+          {
+            "say": "How many mangoes balance the watermelon?",
+            "show": [{ "balance": { "left": { "picture": "watermelon" }, "right": { "picture": "mango", "count": 10 }, "down": "level" } }],
+            "answer": 10,
+            "choices": [9, 10, 11],
+            "hint": "Count the fruits in the other pan."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now swap fruits that weigh the same.",
+      "data": {
+        "rounds": [
+          {
+            "say": "One coconut balances two mangoes. How many coconuts balance ten mangoes?",
+            "show": [
+              { "balance": { "left": { "picture": "coconut" }, "right": { "picture": "mango", "count": 2 }, "down": "level" } },
+              { "groups": { "of": "mango", "each": 2, "times": 5 } }
+            ],
+            "answer": 5,
+            "choices": [2, 5, 10],
+            "hint": "Make pairs of mangoes. Each pair is one coconut."
+          },
+          {
+            "say": "One pineapple balances four apples. How many pineapples balance eight apples?",
+            "show": [
+              { "balance": { "left": { "picture": "pineapple" }, "right": { "picture": "apple", "count": 4 }, "down": "level" } },
+              { "groups": { "of": "apple", "each": 4, "times": 2 } }
+            ],
+            "answer": 2,
+            "choices": [2, 4, 8],
+            "hint": "Make groups of four apples. Each group is one pineapple."
+          },
+          {
+            "say": "One melon balances three oranges. How many melons balance nine oranges?",
+            "show": [
+              { "balance": { "left": { "picture": "melon" }, "right": { "picture": "orange", "count": 3 }, "down": "level" } },
+              { "groups": { "of": "orange", "each": 3, "times": 3 } }
+            ],
+            "answer": 3,
+            "choices": [3, 6, 9],
+            "hint": "Make groups of three oranges. Each group is one melon."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now the fruits are the same kind.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which side will go down?",
+            "show": [{ "balance": { "left": { "picture": "mango", "count": 3 }, "right": { "picture": "mango", "count": 7 }, "down": "ask" } }],
+            "options": [{ "picture": "mango", "count": 3 }, { "picture": "mango", "count": 7 }],
+            "answer": 1,
+            "hint": "More of the same fruit is heavier."
+          },
+          {
+            "show": [{ "balance": { "left": { "picture": "apple", "count": 5 }, "right": { "picture": "apple", "count": 2 }, "down": "ask" } }],
+            "options": [{ "picture": "apple", "count": 5 }, { "picture": "apple", "count": 2 }],
+            "answer": 0,
+            "hint": "More of the same fruit is heavier."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Stand on a weighing scale in turn. Who in the family weighs more than you, and who less?"
+}

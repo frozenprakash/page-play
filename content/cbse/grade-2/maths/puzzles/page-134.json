@@ -1,0 +1,126 @@
+{
+  "page": 134,
+  "kind": "activity",
+  "title": "Riddles and number cards",
+  "picture": "question",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Listen to the riddle. Tap the shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I have three sides and three corners. Who am I?",
+            "options": [
+              { "shape": "square", "tint": "red" },
+              { "shape": "triangle", "tint": "green" },
+              { "shape": "circle", "tint": "blue" },
+              { "shape": "hexagon", "tint": "orange" }
+            ],
+            "answer": 1,
+            "hint": "Count the sides on each shape."
+          },
+          {
+            "say": "I have no corners at all. A coin has my shape.",
+            "options": [
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "square", "tint": "purple" },
+              { "shape": "circle", "tint": "orange" },
+              { "shape": "diamond", "tint": "blue" }
+            ],
+            "answer": 2,
+            "hint": "Run your finger round each one. Find one with no corners."
+          },
+          {
+            "say": "I have six sides. Bees build homes in my shape.",
+            "options": [
+              { "shape": "hexagon", "tint": "yellow" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "square", "tint": "green" },
+              { "shape": "triangle", "tint": "blue" }
+            ],
+            "answer": 0,
+            "hint": "Count the sides on each shape."
+          },
+          {
+            "say": "I am a solid. I can roll, and I have one sharp tip.",
+            "options": [
+              { "solid": "cube" },
+              { "solid": "cylinder" },
+              { "solid": "cone" },
+              { "solid": "sphere" }
+            ],
+            "answer": 2,
+            "hint": "Find the solid with a point on top."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Add cards to make the number. You may use a card again.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 15 with these number cards.",
+            "target": 15,
+            "pieces": [
+              { "item": { "number": 4 }, "value": 4 },
+              { "item": { "number": 5 }, "value": 5 },
+              { "item": { "number": 6 }, "value": 6 }
+            ],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          },
+          {
+            "say": "Make 20 with these number cards.",
+            "target": 20,
+            "pieces": [
+              { "item": { "number": 8 }, "value": 8 },
+              { "item": { "number": 5 }, "value": 5 },
+              { "item": { "number": 7 }, "value": 7 }
+            ],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          },
+          {
+            "say": "Make 30 with these number cards.",
+            "target": 30,
+            "pieces": [
+              { "item": { "number": 7 }, "value": 7 },
+              { "item": { "number": 9 }, "value": 9 },
+              { "item": { "number": 14 }, "value": 14 }
+            ],
+            "hint": "Add the cards as you go. Too much? Take one back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Some numbers use one digit two times.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every number with both digits the same.",
+            "items": [
+              { "number": 44 }, { "number": 41 }, { "number": 99 },
+              { "number": 19 }, { "number": 66 }, { "number": 60 }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "Look at both digits. Are they the same?"
+          },
+          {
+            "items": [
+              { "number": 12 }, { "number": 22 }, { "number": 21 },
+              { "number": 77 }, { "number": 70 }, { "number": 55 }
+            ],
+            "answer": [1, 3, 5],
+            "layout": "grid",
+            "hint": "Look at both digits. Are they the same?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Take turns making up shape riddles. Look around the house for the answers."
+}

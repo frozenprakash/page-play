@@ -1,0 +1,69 @@
+{
+  "page": 44,
+  "kind": "activity",
+  "title": "Lines in our body",
+  "picture": "yoga",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "A line can stand, sleep, slant or curve.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which line is like this?",
+            "show": [{ "picture": "person" }],
+            "options": [{ "line": "sleeping" }, { "line": "standing" }, { "line": "curved" }],
+            "answer": 1,
+            "hint": "Is it up and down, flat, tilted or bent?"
+          },
+          {
+            "show": [{ "picture": "sleeping" }],
+            "options": [{ "line": "standing" }, { "line": "slanting" }, { "line": "sleeping" }],
+            "answer": 2,
+            "hint": "Is it up and down, flat, tilted or bent?"
+          },
+          {
+            "show": [{ "picture": "slide" }],
+            "options": [{ "line": "slanting" }, { "line": "sleeping" }, { "line": "standing" }],
+            "answer": 0,
+            "hint": "Is it up and down, flat, tilted or bent?"
+          },
+          {
+            "show": [{ "picture": "rainbow" }],
+            "options": [{ "line": "standing" }, { "line": "curved" }, { "line": "slanting" }],
+            "answer": 1,
+            "hint": "Is it up and down, flat, tilted or bent?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Find the same line in each thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each line to a thing.",
+            "pairs": [
+              { "left": { "line": "standing" }, "right": { "picture": "ladder" } },
+              { "left": { "line": "sleeping" }, "right": { "picture": "bed" } },
+              { "left": { "line": "slanting" }, "right": { "picture": "broom" } },
+              { "left": { "line": "curved" }, "right": { "picture": "snake" } }
+            ],
+            "hint": "Is it up and down, flat, tilted or bent?"
+          },
+          {
+            "pairs": [
+              { "left": { "line": "standing" }, "right": { "picture": "candle" } },
+              { "left": { "line": "sleeping" }, "right": { "picture": "sleeping" } },
+              { "left": { "line": "slanting" }, "right": { "picture": "flute" } },
+              { "left": { "line": "curved" }, "right": { "picture": "banana" } }
+            ],
+            "hint": "Is it up and down, flat, tilted or bent?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Try yoga poses together. Ask: is your back standing, sleeping, slanting or curved?"
+}

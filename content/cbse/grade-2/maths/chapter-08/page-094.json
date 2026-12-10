@@ -1,0 +1,70 @@
+{
+  "page": 94,
+  "kind": "activity",
+  "title": "Is it fair?",
+  "picture": "thumbs-up",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Shared equally means everyone gets the same.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Do both groups have the same?",
+            "show": [{ "picture": "sweet", "count": 5 }, { "picture": "sweet", "count": 3 }],
+            "options": [{ "picture": "thumbs-up" }, { "picture": "thumbs-down" }],
+            "answer": 1,
+            "hint": "Count each group. Are the numbers the same?"
+          },
+          {
+            "show": [{ "groups": { "of": "sweet", "each": 4, "times": 2, "holder": "plate" } }],
+            "options": [{ "picture": "thumbs-up" }, { "picture": "thumbs-down" }],
+            "answer": 0,
+            "hint": "Count each group. Are the numbers the same?"
+          },
+          {
+            "show": [{ "picture": "biscuit", "count": 6 }, { "picture": "biscuit", "count": 7 }],
+            "options": [{ "picture": "thumbs-up" }, { "picture": "thumbs-down" }],
+            "answer": 1,
+            "hint": "Count each group. Are the numbers the same?"
+          },
+          {
+            "show": [{ "picture": "biscuit", "count": 6 }, { "picture": "biscuit", "count": 6 }],
+            "options": [{ "picture": "thumbs-up" }, { "picture": "thumbs-down" }],
+            "answer": 0,
+            "hint": "Count each group. Are the numbers the same?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "share",
+      "say": "Now share them so it is fair.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Share 12 sweets on 2 plates. Give every plate the same.",
+            "total": 12, "of": "sweet", "into": 2, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Seven sweets and five sweets make 12. Share them on 3 plates.",
+            "total": 12, "of": "sweet", "into": 3, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 20 biscuits on 4 plates. Give every plate the same.",
+            "total": 20, "of": "biscuit", "into": 4, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Share 18 rotis on 3 plates. Give every plate the same.",
+            "total": 18, "of": "roti", "into": 3, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put uneven heaps of peanuts on two plates. Ask your child to make them fair."
+}

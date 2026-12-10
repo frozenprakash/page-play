@@ -1,0 +1,66 @@
+{
+  "page": 66,
+  "kind": "activity",
+  "title": "More opening tens",
+  "picture": "rose",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Open a garland. Its ten flowers become loose.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Open one garland. How many loose flowers now?",
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 4 } },
+              { "picture": "flower", "count": 3, "layout": "row" }
+            ],
+            "answer": 13,
+            "choices": [3, 10, 13],
+            "hint": "A garland has ten. Add them to the loose ones."
+          },
+          {
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 2 } },
+              { "picture": "flower", "count": 6, "layout": "row" }
+            ],
+            "answer": 16,
+            "choices": [6, 16, 26],
+            "hint": "A garland has ten. Add them to the loose ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "columns",
+      "say": "Not enough ones? Open a ten first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away the ones first. Then take away the tens.",
+            "a": 63,
+            "b": 37,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "a": 82,
+            "b": 45,
+            "op": "-"
+          },
+          {
+            "a": 74,
+            "b": 29,
+            "op": "-"
+          },
+          {
+            "a": 91,
+            "b": 56,
+            "op": "-"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask when we need to open a ten. Listen for: when there are too few ones."
+}

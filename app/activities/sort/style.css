@@ -115,3 +115,8 @@
   padding-top: 6px;
   border-top: 2px dashed var(--line);
 }
+
+/* When the tray and the bins do not fit, the things in the tray sit closer (see shared/fit.js). */
+.stage[class*="tight-"] .sort-tray { gap: 4px; padding: 4px; }
+.stage[class*="tight-"] .sort-thing { min-height: 60px; padding: 3px; --item-size: 44px; }
+.stage.tight-2 .sort-thing .item-label, .stage.tight-3 .sort-thing .item-label { font-size: 12px; }

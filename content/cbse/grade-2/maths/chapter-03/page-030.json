@@ -1,0 +1,67 @@
+{
+  "page": 30,
+  "kind": "activity",
+  "title": "Pieces of the chart",
+  "picture": "puzzle",
+  "steps": [
+    {
+      "engine": "chart",
+      "say": "A window shows a number and the numbers around it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 41, "to": 70, "only": [48, 57, 58, 59, 68] },
+            "gaps": [48, 57, 59, 68],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 11, "to": 40, "only": [13, 22, 23, 24, 33] },
+            "gaps": [13, 22, 24, 33],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 61, "to": 90, "only": [67, 76, 77, 78, 87] },
+            "gaps": [67, 76, 78, 87],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chart",
+      "say": "These pieces are cut from the 100 chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 11, "to": 40, "only": [16, 17, 26, 36, 37] },
+            "gaps": [16, 17, 36, 37],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 41, "to": 70, "only": [43, 44, 45, 54, 64, 65] },
+            "gaps": [43, 44, 45, 64, 65],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 61, "to": 90, "only": [69, 70, 79, 80, 89] },
+            "gaps": [69, 70, 80, 89],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          },
+          {
+            "say": "Fill the empty squares.",
+            "board": { "from": 31, "to": 60, "only": [31, 32, 41, 51, 52, 53] },
+            "gaps": [31, 32, 51, 52, 53],
+            "hint": "Left: 1 less. Right: 1 more. Up: 10 less. Down: 10 more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Cover parts of a 100 chart with paper. Ask which numbers are hiding underneath."
+}

@@ -1,0 +1,48 @@
+{
+  "page": 58,
+  "kind": "activity",
+  "title": "Adding stories",
+  "picture": "marble",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Listen to the story. Then add.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Neha has 23 pencils. She gets 14 more. How many pencils now?",
+            "a": 23,
+            "b": 14,
+            "op": "+"
+          },
+          {
+            "say": "Arjun has 28 red marbles and 45 blue ones. How many in all?",
+            "a": 28,
+            "b": 45,
+            "op": "+"
+          },
+          {
+            "say": "Mother spends 46 rupees on fruit and 38 on milk. How much in all?",
+            "a": 46,
+            "b": 38,
+            "op": "+",
+            "rupees": true
+          },
+          {
+            "say": "A bus has 39 children and 25 grown-ups. How many people?",
+            "a": 39,
+            "b": 25,
+            "op": "+"
+          },
+          {
+            "say": "Kavya made 17 diyas. Her brother made 26. How many diyas?",
+            "a": 17,
+            "b": 26,
+            "op": "+"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make up adding stories from your day, like rotis made or steps climbed."
+}

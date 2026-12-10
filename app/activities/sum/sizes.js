@@ -1,5 +1,6 @@
 // How much room each thing in the model needs, in "units".
-// One unit is one picture, one hand, one dice face, one bead or one box of a ten-frame.
+// One unit is one picture, one hand, one dice face, one bead, one box of a ten-frame
+// or one bundle of ten sticks.
 
 // For each kind: how wide a sign and the question box are (in units), how many units
 // fit on one line before it is split in two, and the biggest a unit may be (in px).
@@ -9,10 +10,11 @@ export const SCALES = {
   dots: { sign: 0.75, ask: 1.25, line: 5.5, cap: 78 },
   beads: { sign: 1.2, ask: 2, line: 14, cap: 30 },
   tenframe: { sign: 1.2, ask: 2, line: 12, cap: 34 },
+  bundles: { sign: 0.75, ask: 1.25, line: 6, cap: 50 },
 };
 
 // The most that one drawing can show. A bigger number is shown as two drawings.
-export const MOST_IN_ONE = { fingers: 10, dots: 10, beads: 100, tenframe: 100 };
+export const MOST_IN_ONE = { fingers: 10, dots: 10, beads: 100, tenframe: 100, bundles: 100 };
 
 // Columns for a group of pictures. `tight` keeps it narrow, for two groups on one line.
 export function columnsFor(count, tight) {
@@ -36,6 +38,12 @@ const DRAWN = {
   },
 };
 
-export function drawnSize(kind, count) {
-  return DRAWN[kind](count);
+const BUNDLE = 38; // how wide ../shared/bundles.js draws one bundle
+
+// `item` is the drawing itself. Bundles wrap onto more rows in their own way,
+// so their size is read from the drawing instead of being worked out again here.
+export function drawnSize(kind, count, item) {
+  if (kind !== "bundles") return DRAWN[kind](count);
+  const { width, height } = item.querySelector("svg").viewBox.baseVal;
+  return { units: width / BUNDLE, rows: height / BUNDLE };
 }

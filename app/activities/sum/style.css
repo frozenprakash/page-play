@@ -1,7 +1,7 @@
 /* sum: things to count on top, the number sentence under them, answer tiles at the bottom. */
 
 /* The model takes the room that is left. --u is the size of one unit (one picture, hand,
-   dice face, bead or ten-frame box): as big as --cap allows, but small enough for --units
+   dice face, bead, ten-frame box or bundle of ten): as big as --cap allows, but small enough for --units
    across and --rows down. model.js sets --units, --rows, --lines, --sign, --ask and --cap. */
 .sum-model {
   flex: 1 1 0;
@@ -51,6 +51,16 @@
   background: linear-gradient(to top right, var(--stroke)), linear-gradient(to top left, var(--stroke));
 }
 
+/* Multiplying: one whole drawing of groups or rows. --fit tells the shared drawing styles
+   how tall it may grow (see .drawn in ui/activity.css). */
+.sum-model.kind-times { --fit: calc(100vh - 400px); }
+@supports (width: 1cqw) {
+  .sum-model.kind-times { --fit: 100cqh; }
+}
+
+/* Bundles taken away stay clear enough to count. */
+.kind-bundles .sum-part.is-taken > .item { opacity: 0.55; }
+
 /* The number sentence. */
 .sum-sentence {
   flex: none;
@@ -64,6 +74,14 @@
   line-height: 1;
 }
 .sum-sentence.is-big { font-size: clamp(48px, 15vw, 72px); margin: auto 0; }
+/* A long sentence ("100 − 45 = ?", "3 + 3 + 3 + 3 = ?") is about --len letter heights wide:
+   its letters shrink until it fits on one line. */
+.sum-sentence.is-long {
+  gap: 0.2em;
+  --most: calc((min(100vw, 720px) - 32px) / var(--len));
+  font-size: max(16px, min(clamp(30px, 6.25dvh, 40px), var(--most)));
+}
+.sum-sentence.is-long.is-big { font-size: max(16px, min(clamp(48px, 15vw, 72px), var(--most))); }
 .sum-sign { text-align: center; font-weight: 800; line-height: 1; color: var(--muted); }
 
 /* The question mark: in the sentence, and in the model when a part is hidden. */
@@ -99,3 +117,4 @@
   font-weight: 800;
   line-height: 1;
 }
+.sum-tile.is-long { font-size: 32px; }

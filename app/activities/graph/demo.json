@@ -1,0 +1,33 @@
+{
+  "say": "Let us make a picture chart.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Count each fruit. Tap to fill the chart.",
+        "things": [
+          { "picture": "banana", "count": 5 },
+          { "picture": "apple", "count": 2 },
+          { "picture": "orange", "count": 3 }
+        ]
+      },
+      {
+        "say": "This is how the children come to school. Show one face for each child.",
+        "from": "numbers",
+        "mark": "face",
+        "things": [
+          { "picture": "bus", "count": 6 },
+          { "picture": "cycle", "count": 4 },
+          { "picture": "auto", "count": 3 },
+          { "picture": "car", "count": 1 }
+        ]
+      },
+      {
+        "say": "How many cats? How many dogs? Fill the chart.",
+        "things": [
+          { "picture": "cat", "count": 4, "label": "cat" },
+          { "picture": "dog", "count": 6, "label": "dog" }
+        ]
+      }
+    ]
+  }
+}

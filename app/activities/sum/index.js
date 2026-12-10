@@ -1,40 +1,37 @@
-// sum: add or take away, then tap the answer.
+// sum: add, take away or multiply, then tap the answer.
 // The two numbers are shown as things to count (see model.js), then as a number sentence.
 
 import { runRounds } from "../shared/rounds.js";
 import { useStyle } from "../shared/style.js";
 import { buildModel } from "./model.js";
+import { sentenceEl } from "./sentence.js";
 
 useStyle(import.meta.url);
 
-const MINUS = "−"; // a real minus sign, wider than a hyphen
+// The written signs: a real minus sign (wider than a hyphen) and a real times sign.
+const SIGNS = { "+": "+", "-": "−", x: "×" };
 
-// The written sentence: "3 + 2 = ?" or, when the second number is hidden, "14 − ? = 6".
-function sentenceEl(el, sum) {
-  const number = (value) => el("span", { class: "sum-num", text: String(value) });
-  const sign = (text) => el("span", { class: "sum-sign", text });
-  const ask = el("span", { class: "sum-ask", text: "?" });
-  return el(
-    "div",
-    { class: "sum-sentence" },
-    number(sum.a),
-    sign(sum.op),
-    sum.part ? ask : number(sum.b),
-    sign("="),
-    sum.part ? number(sum.result) : ask
-  );
+// How the numbers are drawn: a kind that model.js knows, or "numbers" for the sentence alone.
+function kindOf(round) {
+  const shown = round.with;
+  if (round.op === "x") return shown?.picture ? (shown.layout === "array" ? "array" : "groups") : "numbers";
+  return shown?.picture ? "picture" : shown || "numbers";
 }
 
 function drawRound(round, api) {
   const { el } = api.tools;
+  const { a, b } = round;
   const minus = round.op === "-";
-  const result = minus ? round.a - round.b : round.a + round.b;
+  const times = round.op === "x";
+  const result = times ? a * b : minus ? a - b : a + b;
   const part = round.find === "part";
-  const answer = part ? round.b : result;
-  const kind = typeof round.with === "object" ? "picture" : round.with || "numbers";
+  const answer = part ? b : result;
+  const kind = kindOf(round);
   // With numbers alone the sentence is all there is to see, so it is always shown.
   const signs = round.signs !== false || kind === "numbers";
-  const sum = { a: round.a, b: round.b, op: minus ? MINUS : "+", minus, result, part, kind, signs, picture: round.with?.picture };
+  // Multiplying may be written as adding the same number again and again.
+  const repeat = times && round.as === "add" && !part;
+  const sum = { a, b, op: SIGNS[round.op], minus, result, part, kind, signs, repeat, picture: round.with?.picture, holder: round.with?.holder };
 
   const model = buildModel(el, sum);
   if (model) api.stage.append(model);
@@ -46,7 +43,8 @@ function drawRound(round, api) {
 
   const row = el("div", { class: "tile-row sum-choices" });
   for (const number of round.choices) {
-    const tile = el("button", { class: "tile sum-tile", type: "button", text: String(number) });
+    // A three-figure number is written a little smaller, so it stays inside its tile.
+    const tile = el("button", { class: number > 99 ? "tile sum-tile is-long" : "tile sum-tile", type: "button", text: String(number) });
     tile.addEventListener("click", () => {
       if (number !== answer) {
         tile.classList.add("is-wrong");

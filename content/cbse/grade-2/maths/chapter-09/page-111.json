@@ -1,0 +1,92 @@
+{
+  "page": 111,
+  "kind": "activity",
+  "title": "Where the sun rises",
+  "picture": "sunrise",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "The sun comes up in the east. It goes down in the west.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The sun comes up here. Which direction is it?",
+            "show": [{ "compass": { "centre": "girl", "east": "sunrise" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 1,
+            "hint": "The sun always comes up in the east."
+          },
+          {
+            "say": "The sun goes down here. Which direction is it?",
+            "show": [{ "compass": { "centre": "girl", "west": "sunset" } }],
+            "options": [
+              { "text": "West", "label": "West" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" }
+            ],
+            "answer": 0,
+            "hint": "The sun goes down in the west."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "The girl stands facing the rising sun.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which direction is behind her?",
+            "show": [{ "compass": { "centre": "girl", "east": "sunrise" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 2,
+            "hint": "Behind you is the other side from the sun. That is west."
+          },
+          {
+            "say": "Which direction is on her left?",
+            "show": [{ "compass": { "centre": "girl", "east": "sunrise" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "East", "label": "East" },
+              { "text": "South", "label": "South" }
+            ],
+            "answer": 0,
+            "hint": "Face the rising sun. Your left hand points north."
+          },
+          {
+            "say": "Which direction is on her right?",
+            "show": [{ "compass": { "centre": "girl", "east": "sunrise" } }],
+            "options": [
+              { "text": "West", "label": "West" },
+              { "text": "South", "label": "South" },
+              { "text": "North", "label": "North" }
+            ],
+            "answer": 1,
+            "hint": "Face the rising sun. Your right hand points south."
+          },
+          {
+            "say": "Which direction is she facing?",
+            "show": [{ "compass": { "centre": "girl", "east": "sunrise" } }],
+            "options": [
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" },
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" }
+            ],
+            "answer": 0,
+            "hint": "She faces the rising sun. The sun comes up in the east."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "In the morning, stand facing the rising sun together. Point east, west, north and south."
+}

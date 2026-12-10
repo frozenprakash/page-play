@@ -1,0 +1,17 @@
+{
+  "page": 135,
+  "kind": "together",
+  "title": "Make a maze",
+  "picture": "map",
+  "say": "Draw a maze on paper. Then let someone find the way.",
+  "need": ["Paper and a pencil", "Crayons"],
+  "do": [
+    "Draw a puppy at the top. Draw a bone at the bottom.",
+    "Draw one path from the puppy to the bone.",
+    "Add more paths that stop and lead nowhere.",
+    "Draw a cat, a bird and a frog along the right path.",
+    "Give your maze to a grown-up to solve.",
+    "Which animal did the puppy meet first? Which one last?"
+  ],
+  "grownups": "Talk about the way home from school. Which shops and trees help you remember it?"
+}

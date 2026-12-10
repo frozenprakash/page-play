@@ -1,0 +1,54 @@
+{
+  "page": 63,
+  "kind": "activity",
+  "title": "Take away in columns",
+  "picture": "coin",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Take away in tens and ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away the ones first. Then take away the tens.",
+            "a": 56,
+            "b": 23,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "a": 48,
+            "b": 25,
+            "op": "-",
+            "model": "bundles"
+          },
+          {
+            "a": 67,
+            "b": 45,
+            "op": "-"
+          },
+          {
+            "a": 39,
+            "b": 19,
+            "op": "-"
+          },
+          {
+            "say": "Ravi has 75 rupees. A ball costs 30. How much is left?",
+            "a": 75,
+            "b": 30,
+            "op": "-",
+            "rupees": true
+          },
+          {
+            "say": "Meera has 68 rupees. A notebook costs 25. How much is left?",
+            "a": 68,
+            "b": 25,
+            "op": "-",
+            "rupees": true
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "With bundles and loose sticks, take away the loose ones first, then the bundles."
+}

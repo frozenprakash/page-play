@@ -1,0 +1,91 @@
+{
+  "page": 39,
+  "kind": "activity",
+  "title": "Count the corners",
+  "picture": "paper",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Touch each corner as you count.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many corners?",
+            "show": [{ "shape": "square", "tint": "orange" }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Touch each corner as you count."
+          },
+          {
+            "show": [{ "shape": "triangle", "tint": "green" }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Touch each corner as you count."
+          },
+          {
+            "show": [{ "shape": "hexagon", "tint": "purple" }],
+            "answer": 6,
+            "choices": [5, 6, 8],
+            "hint": "Touch each corner as you count."
+          },
+          {
+            "show": [{ "shape": "circle", "tint": "red" }],
+            "answer": 0,
+            "choices": [0, 1, 2],
+            "hint": "A curved edge has no corners."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "The straight edges of a shape are its sides.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sides?",
+            "show": [{ "shape": "triangle", "tint": "yellow" }],
+            "answer": 3,
+            "choices": [3, 4, 5],
+            "hint": "Run your finger along each side as you count."
+          },
+          {
+            "show": [{ "shape": "rectangle", "tint": "blue" }],
+            "answer": 4,
+            "choices": [2, 4, 6],
+            "hint": "Run your finger along each side as you count."
+          },
+          {
+            "show": [{ "shape": "hexagon", "tint": "pink" }],
+            "answer": 6,
+            "choices": [4, 6, 7],
+            "hint": "Run your finger along each side as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now fold a square sheet of paper.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fold it corner to corner. Which shape do you get?",
+            "show": [{ "shape": "square", "tint": "orange" }],
+            "options": [{ "shape": "circle" }, { "shape": "triangle" }, { "shape": "square" }],
+            "answer": 1,
+            "hint": "The fold makes one long straight edge from corner to corner."
+          },
+          {
+            "say": "Fold it edge to edge. Which shape do you get?",
+            "show": [{ "shape": "square", "tint": "orange" }],
+            "options": [{ "shape": "rectangle" }, { "shape": "triangle" }, { "shape": "circle" }],
+            "answer": 0,
+            "hint": "Half a square is long and thin, with four corners."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Fold a square paper into a triangle, then a dog's face. Count corners at each step."
+}

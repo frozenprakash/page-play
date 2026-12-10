@@ -1,0 +1,76 @@
+{
+  "page": 55,
+  "kind": "activity",
+  "title": "Make a new ten",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "columns",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the ones first. Then add the tens.",
+            "a": 32,
+            "b": 45,
+            "op": "+"
+          },
+          {
+            "a": 62,
+            "b": 34,
+            "op": "+"
+          },
+          {
+            "a": 70,
+            "b": 18,
+            "op": "+"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Ten loose sticks make one more bundle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks altogether?",
+            "a": 27,
+            "b": 34,
+            "op": "+",
+            "with": "bundles",
+            "choices": [51, 61, 71],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "a": 15,
+            "b": 48,
+            "op": "+",
+            "with": "bundles",
+            "choices": [53, 63, 73],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "4 tens and 12 ones. Which number is it?",
+            "options": [{ "number": 52 }, { "number": 42 }, { "text": "412" }],
+            "answer": 0,
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "say": "3 tens and 15 ones. Which number is it?",
+            "options": [{ "text": "315" }, { "number": 35 }, { "number": 45 }],
+            "answer": 2,
+            "hint": "Ten ones make one more ten. Count the tens again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Add two heaps of sticks. When ten loose sticks gather, tie them into a new bundle."
+}

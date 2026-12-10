@@ -33,19 +33,33 @@ function groupEl(name, count, layout = "grid") {
   return group;
 }
 
+// A quarter, half or three-quarter turn clockwise, or 0 for anything else.
+const turnOf = (turn) => ([90, 180, 270].includes(Number(turn)) ? Number(turn) : 0);
+
 // One picture drawn bigger, smaller or longer: `scale` changes its size, `stretch` only its width.
-// The CSS turns --scale and --stretch into a size (see .sized in activity.css).
-function sizedEl(name, scale, stretch) {
+// The CSS turns --scale and --stretch into a width (see .sized in activity.css); the height
+// follows the drawing's shape. A turn is done inside the drawing, so a long picture turned
+// on its side really takes up a tall space instead of spilling over its neighbours.
+function sizedEl(name, scale, stretch, turn) {
   const wide = within(stretch, 0.4, 2.5);
-  const body = `<image href="${esc(pictureUrl(name))}" width="100" height="100" transform="scale(${wide} 1)"/>`;
-  const holder = drawingEl("sized", { width: 100 * wide, height: 100, maxWidth: 92, label: name.replaceAll("-", " ") }, body);
+  const [w, h] = [100 * wide, 100];
+  const sideways = turn === 90 || turn === 270;
+  const place = { 0: "", 90: `translate(${h} 0) rotate(90)`, 180: `translate(${w} ${h}) rotate(180)`, 270: `translate(0 ${w}) rotate(270)` }[turn];
+  const body = `<image href="${esc(pictureUrl(name))}" width="100" height="100" transform="${place} scale(${wide} 1)"/>`;
+  const size = sideways ? { width: h, height: w } : { width: w, height: h };
+  const holder = drawingEl("sized", { ...size, maxWidth: 92, label: name.replaceAll("-", " ") }, body);
   holder.style.setProperty("--scale", within(scale, 0.4, 2.5));
-  holder.style.setProperty("--stretch", wide);
+  // On its side the stretch makes the picture taller, not wider, so the width must not grow with it.
+  holder.style.setProperty("--stretch", sideways ? 1 : wide);
   return holder;
 }
 
 export function pictureItemEl(spec) {
   if (spec.count != null) return groupEl(spec.picture, spec.count, spec.layout);
-  if (spec.scale != null || spec.stretch != null) return sizedEl(spec.picture, spec.scale, spec.stretch);
-  return pictureEl(spec.picture);
+  const turn = turnOf(spec.turn);
+  if (spec.scale != null || spec.stretch != null) return sizedEl(spec.picture, spec.scale, spec.stretch, turn);
+  const picture = pictureEl(spec.picture);
+  // A plain picture is square, so turning it in place takes no more room.
+  if (turn) picture.style.rotate = `${turn}deg`;
+  return picture;
 }

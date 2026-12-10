@@ -1,0 +1,74 @@
+{
+  "page": 10,
+  "kind": "activity",
+  "title": "Which is more?",
+  "picture": "basket",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Ten loose oranges can fill one more box.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many altogether?",
+            "show": [
+              { "groups": { "of": "orange", "each": 10, "times": 3, "holder": "box" } },
+              { "picture": "orange", "count": 13 }
+            ],
+            "answer": 43,
+            "choices": [16, 34, 43],
+            "hint": "Ten loose ones make one more ten. Count again."
+          },
+          {
+            "show": [
+              { "groups": { "of": "orange", "each": 10, "times": 2, "holder": "box" } },
+              { "picture": "orange", "count": 12 }
+            ],
+            "answer": 32,
+            "choices": [14, 23, 32],
+            "hint": "Ten loose ones make one more ten. Count again."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Look at the tens first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the bigger number.",
+            "options": [{ "number": 43 }, { "number": 34 }],
+            "answer": 0,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "say": "Tap the smaller number.",
+            "options": [{ "bundles": 27 }, { "bundles": 72 }],
+            "answer": 0,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "say": "Tap the smaller number.",
+            "options": [{ "number": 61 }, { "number": 16 }],
+            "answer": 1,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "say": "Tap the bigger number.",
+            "options": [{ "number": 58 }, { "number": 85 }],
+            "answer": 1,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "say": "Tap the bigger number.",
+            "options": [{ "number": 71 }, { "number": 17 }],
+            "answer": 0,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask why 43 is more than 34. Listen for: it has more tens."
+}

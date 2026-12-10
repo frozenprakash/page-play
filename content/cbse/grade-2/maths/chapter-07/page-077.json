@@ -1,0 +1,59 @@
+{
+  "page": 77,
+  "kind": "activity",
+  "title": "Find the heaviest",
+  "picture": "school-bag",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Find the heaviest thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which is the heaviest?",
+            "options": [{ "picture": "pen" }, { "picture": "chair" }, { "picture": "sock" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the hardest to lift?"
+          },
+          {
+            "options": [{ "picture": "apple" }, { "picture": "television" }, { "picture": "leaf" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the hardest to lift?"
+          },
+          {
+            "options": [{ "picture": "cycle" }, { "picture": "ball" }, { "picture": "key" }],
+            "answer": 0,
+            "hint": "Think of lifting each one. Which is the hardest to lift?"
+          },
+          {
+            "options": [{ "picture": "ring" }, { "picture": "guitar" }, { "picture": "feather" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the hardest to lift?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Put them in order by weight.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them from lightest to heaviest.",
+            "things": [{ "picture": "feather" }, { "picture": "apple" }, { "picture": "brick" }],
+            "hint": "Start with the lightest one. Then find the next heavier one."
+          },
+          {
+            "things": [{ "picture": "leaf" }, { "picture": "book" }, { "picture": "chair" }],
+            "hint": "Start with the lightest one. Then find the next heavier one."
+          },
+          {
+            "things": [{ "picture": "feather" }, { "picture": "spoon" }, { "picture": "book" }, { "picture": "television" }],
+            "hint": "Start with the lightest one. Then find the next heavier one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a balance: hang two paper cups from a clothes hanger with thread. Compare small things."
+}

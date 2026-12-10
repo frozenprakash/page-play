@@ -1,0 +1,33 @@
+{
+  "say": "Let us look at the number chart.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Tap every number you say when you count in fives.",
+        "board": { "from": 1, "to": 50 },
+        "answer": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      {
+        "say": "Tap every number that ends in zero.",
+        "board": { "from": 1, "to": 100 },
+        "answer": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+      },
+      {
+        "say": "This piece is cut from the chart. Which numbers are missing?",
+        "board": { "from": 11, "to": 40, "only": [18, 27, 28, 29, 38] },
+        "gaps": [18, 38]
+      },
+      {
+        "say": "Fill the empty boxes.",
+        "board": { "from": 41, "to": 50 },
+        "gaps": [43, 46, 49],
+        "tray": [43, 46, 49, 39, 53, 64]
+      },
+      {
+        "say": "Tap every Sunday in August.",
+        "board": { "month": "August", "days": 31, "first": "Tue" },
+        "answer": [6, 13, 20, 27]
+      }
+    ]
+  }
+}

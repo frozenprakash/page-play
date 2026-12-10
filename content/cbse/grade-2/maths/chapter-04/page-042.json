@@ -1,0 +1,138 @@
+{
+  "page": 42,
+  "kind": "activity",
+  "title": "Make the pattern longer",
+  "picture": "tulip",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "Look at what repeats. Then go on.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [
+              { "shape": "arrow", "tint": "red", "turn": 270 },
+              { "shape": "arrow", "tint": "red", "turn": 90 },
+              { "shape": "arrow", "tint": "red", "turn": 270 },
+              { "shape": "arrow", "tint": "red", "turn": 90 },
+              { "shape": "arrow", "tint": "red", "turn": 270 },
+              null
+            ],
+            "fill": [{ "shape": "arrow", "tint": "red", "turn": 90 }],
+            "tray": [
+              { "shape": "arrow", "tint": "red", "turn": 270 },
+              { "shape": "arrow", "tint": "red", "turn": 90 },
+              { "shape": "arrow", "tint": "red" }
+            ],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "picture": "tulip" },
+              { "picture": "rose" },
+              { "picture": "rose" },
+              { "picture": "tulip" },
+              { "picture": "rose" },
+              { "picture": "rose" },
+              { "picture": "tulip" },
+              null,
+              null
+            ],
+            "fill": [{ "picture": "rose" }, { "picture": "rose" }],
+            "tray": [{ "picture": "rose" }, { "picture": "tulip" }, { "picture": "sunflower" }],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          },
+          {
+            "row": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "circle", "tint": "red" },
+              null,
+              null
+            ],
+            "fill": [
+              { "shape": "square", "tint": "blue" },
+              { "shape": "square", "tint": "blue" }
+            ],
+            "tray": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "triangle", "tint": "yellow" }
+            ],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          },
+          {
+            "say": "The arrow turns a little each time. What comes next?",
+            "row": [
+              { "shape": "arrow", "tint": "green" },
+              { "shape": "arrow", "tint": "green", "turn": 90 },
+              { "shape": "arrow", "tint": "green", "turn": 180 },
+              { "shape": "arrow", "tint": "green", "turn": 270 },
+              { "shape": "arrow", "tint": "green" },
+              { "shape": "arrow", "tint": "green", "turn": 90 },
+              null
+            ],
+            "fill": [{ "shape": "arrow", "tint": "green", "turn": 180 }],
+            "tray": [
+              { "shape": "arrow", "tint": "green", "turn": 270 },
+              { "shape": "arrow", "tint": "green", "turn": 180 },
+              { "shape": "arrow", "tint": "green" }
+            ],
+            "hint": "Watch where the arrow points: right, down, left, up."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "say": "These patterns grow. Find what comes next.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [
+              { "picture": "star", "count": 1 },
+              { "picture": "star", "count": 2 },
+              { "picture": "star", "count": 3 },
+              { "picture": "star", "count": 4 },
+              null
+            ],
+            "fill": [{ "picture": "star", "count": 5 }],
+            "tray": [
+              { "picture": "star", "count": 4 },
+              { "picture": "star", "count": 5 },
+              { "picture": "star", "count": 6 }
+            ],
+            "hint": "Count each group. How many more each time?"
+          },
+          {
+            "row": [
+              { "picture": "leaf", "count": 1 },
+              { "picture": "leaf", "count": 3 },
+              { "picture": "leaf", "count": 5 },
+              null
+            ],
+            "fill": [{ "picture": "leaf", "count": 7 }],
+            "tray": [
+              { "picture": "leaf", "count": 6 },
+              { "picture": "leaf", "count": 7 },
+              { "picture": "leaf", "count": 8 }
+            ],
+            "hint": "Count each group. How many more each time?"
+          },
+          {
+            "row": [{ "dots": 2 }, { "dots": 4 }, { "dots": 6 }, null],
+            "fill": [{ "dots": 8 }],
+            "tray": [{ "dots": 7 }, { "dots": 8 }, { "dots": 10 }],
+            "hint": "Count each group. How many more each time?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw three steps of a pattern. Ask your child to draw the next two."
+}

@@ -1,0 +1,102 @@
+{
+  "page": 119,
+  "kind": "activity",
+  "title": "Win the right amount",
+  "picture": "trophy",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "Tap stars to win just the rupees asked.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Win 16 rupees.",
+            "target": 16,
+            "pieces": [
+              { "item": { "shape": "star", "tint": "yellow", "label": "1" }, "value": 1 },
+              { "item": { "shape": "star", "tint": "red", "label": "2" }, "value": 2 },
+              { "item": { "shape": "star", "tint": "blue", "label": "5" }, "value": 5 },
+              { "item": { "shape": "star", "tint": "green", "label": "10" }, "value": 10 }
+            ],
+            "hint": "Start with the biggest star. Then add smaller ones."
+          },
+          {
+            "say": "Win 23 rupees.",
+            "target": 23,
+            "pieces": [
+              { "item": { "shape": "star", "tint": "yellow", "label": "1" }, "value": 1 },
+              { "item": { "shape": "star", "tint": "red", "label": "2" }, "value": 2 },
+              { "item": { "shape": "star", "tint": "green", "label": "10" }, "value": 10 },
+              { "item": { "shape": "star", "tint": "purple", "label": "20" }, "value": 20 }
+            ],
+            "hint": "Start with the biggest star. Then add smaller ones."
+          },
+          {
+            "say": "Win 25 rupees.",
+            "target": 25,
+            "pieces": [
+              { "item": { "shape": "star", "tint": "yellow", "label": "1" }, "value": 1 },
+              { "item": { "shape": "star", "tint": "red", "label": "2" }, "value": 2 },
+              { "item": { "shape": "star", "tint": "blue", "label": "5" }, "value": 5 },
+              { "item": { "shape": "star", "tint": "purple", "label": "20" }, "value": 20 }
+            ],
+            "hint": "Start with the biggest star. Then add smaller ones."
+          },
+          {
+            "say": "Win 34 rupees.",
+            "target": 34,
+            "pieces": [
+              { "item": { "shape": "star", "tint": "red", "label": "2" }, "value": 2 },
+              { "item": { "shape": "star", "tint": "blue", "label": "5" }, "value": 5 },
+              { "item": { "shape": "star", "tint": "green", "label": "10" }, "value": 10 },
+              { "item": { "shape": "star", "tint": "purple", "label": "20" }, "value": 20 }
+            ],
+            "hint": "Start with the biggest star. Then add smaller ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Which stars should you aim for?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two stars that win the most.",
+            "options": [
+              { "shape": "star", "tint": "blue", "label": "5" },
+              { "shape": "star", "tint": "yellow", "label": "1" },
+              { "shape": "star", "tint": "green", "label": "10" },
+              { "shape": "star", "tint": "red", "label": "2" }
+            ],
+            "answer": [0, 2],
+            "hint": "Find the biggest numbers."
+          },
+          {
+            "say": "Tap the three stars that win the most.",
+            "options": [
+              { "shape": "star", "tint": "yellow", "label": "1" },
+              { "shape": "star", "tint": "red", "label": "2" },
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "green", "label": "10" }
+            ],
+            "answer": [1, 2, 3],
+            "hint": "Find the biggest numbers."
+          },
+          {
+            "say": "Tap the two stars that win the least.",
+            "options": [
+              { "shape": "star", "tint": "green", "label": "10" },
+              { "shape": "star", "tint": "red", "label": "2" },
+              { "shape": "star", "tint": "purple", "label": "20" },
+              { "shape": "star", "tint": "yellow", "label": "1" }
+            ],
+            "answer": [1, 3],
+            "hint": "Find the smallest numbers."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Use the paper stars again. Call out an amount; your child picks stars that add up to it."
+}

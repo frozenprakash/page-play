@@ -1,0 +1,80 @@
+{
+  "page": 38,
+  "kind": "activity",
+  "title": "Straight or curved edges",
+  "picture": "ruler",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "Some edges are straight. Some edges are curved.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Are its edges straight or curved?",
+            "bins": [
+              { "label": "Straight edges", "picture": "ruler" },
+              { "label": "Curved edges", "picture": "rainbow" }
+            ],
+            "items": [
+              { "item": { "picture": "book" }, "bin": 0 },
+              { "item": { "picture": "coin" }, "bin": 1 },
+              { "item": { "picture": "door" }, "bin": 0 },
+              { "item": { "picture": "button" }, "bin": 1 },
+              { "item": { "picture": "envelope" }, "bin": 0 },
+              { "item": { "picture": "wheel" }, "bin": 1 }
+            ],
+            "hint": "Run your finger round the edge. Does it bend?"
+          },
+          {
+            "bins": [
+              { "label": "Straight edges", "picture": "ruler" },
+              { "label": "Curved edges", "picture": "rainbow" }
+            ],
+            "items": [
+              { "item": { "shape": "square" }, "bin": 0 },
+              { "item": { "shape": "circle" }, "bin": 1 },
+              { "item": { "shape": "triangle" }, "bin": 0 },
+              { "item": { "shape": "oval" }, "bin": 1 },
+              { "item": { "shape": "hexagon" }, "bin": 0 },
+              { "item": { "shape": "rectangle" }, "bin": 0 }
+            ],
+            "hint": "Run your finger round the edge. Does it bend?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "A corner is where two straight edges meet.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the shape with no corners.",
+            "options": [{ "shape": "triangle" }, { "shape": "circle" }, { "shape": "square" }],
+            "answer": 1,
+            "hint": "A curved edge has no corners."
+          },
+          {
+            "say": "Tap the thing with no corners.",
+            "options": [{ "picture": "book" }, { "picture": "wheel" }, { "picture": "window" }],
+            "answer": 1,
+            "hint": "A curved edge has no corners."
+          },
+          {
+            "say": "Tap the shape with no corners.",
+            "options": [{ "shape": "rectangle" }, { "shape": "hexagon" }, { "shape": "oval" }],
+            "answer": 2,
+            "hint": "A curved edge has no corners."
+          },
+          {
+            "say": "Tap the thing with no corners.",
+            "options": [{ "picture": "envelope" }, { "picture": "phone" }, { "picture": "coin" }, { "picture": "sandwich" }],
+            "answer": 2,
+            "hint": "A curved edge has no corners."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Walk round a table while someone claps. When the clapping stops, grab a corner!"
+}

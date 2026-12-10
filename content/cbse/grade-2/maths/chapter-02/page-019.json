@@ -1,0 +1,81 @@
+{
+  "page": 19,
+  "kind": "activity",
+  "title": "Faces and edges",
+  "picture": "gift",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "A flat side of a box is called a face.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many flat faces?",
+            "show": [{ "solid": "cuboid", "tint": "orange", "mark": "faces" }],
+            "answer": 6,
+            "choices": [3, 4, 6],
+            "hint": "Count the coloured faces. Dashed ones are at the back."
+          },
+          {
+            "say": "How many flat faces?",
+            "show": [{ "solid": "cube", "tint": "purple", "mark": "faces" }],
+            "answer": 6,
+            "choices": [3, 6, 8],
+            "hint": "Count the coloured faces. Dashed ones are at the back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "An edge is where two faces meet.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many edges?",
+            "show": [{ "solid": "cuboid", "tint": "orange", "mark": "edges" }],
+            "answer": 12,
+            "choices": [9, 10, 12],
+            "hint": "Count the bright lines. Dashed ones are at the back."
+          },
+          {
+            "say": "How many edges?",
+            "show": [{ "solid": "cube", "tint": "purple", "mark": "edges" }],
+            "answer": 12,
+            "choices": [6, 8, 12],
+            "hint": "Count the bright lines. Dashed ones are at the back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Tap every one that fits. Then tap Done.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every thing with flat faces.",
+            "items": [
+              { "picture": "box" }, { "picture": "ball" }, { "picture": "dice" },
+              { "picture": "orange" }, { "picture": "book" }, { "picture": "globe" }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "A flat face is flat like a table top. A ball has none."
+          },
+          {
+            "say": "Tap every thing with flat faces.",
+            "items": [
+              { "picture": "plain-ball" }, { "picture": "juice-box" }, { "picture": "marble" },
+              { "picture": "ice-cube" }, { "picture": "basketball" }, { "picture": "chocolate" }
+            ],
+            "answer": [1, 3, 5],
+            "layout": "grid",
+            "hint": "A flat face is flat like a table top. A ball has none."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Give your child an empty box. Touch and count its faces and edges together."
+}

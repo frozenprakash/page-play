@@ -1,0 +1,86 @@
+{
+  "page": 74,
+  "kind": "activity",
+  "title": "Towers of bricks",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Each toy stands next to a tower just as tall.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many bricks tall is the teddy?",
+            "show": [{ "picture": "teddy" }, { "picture": "brick", "count": 5, "layout": "stack" }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Count the bricks from the bottom to the top."
+          },
+          {
+            "say": "How many bricks tall is the doll?",
+            "show": [{ "picture": "doll" }, { "picture": "brick", "count": 6, "layout": "stack" }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count the bricks from the bottom to the top."
+          },
+          {
+            "say": "How many bricks tall is the robot?",
+            "show": [{ "picture": "robot" }, { "picture": "brick", "count": 8, "layout": "stack" }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Count the bricks from the bottom to the top."
+          },
+          {
+            "say": "How many bricks tall is the rocket?",
+            "show": [{ "picture": "rocket" }, { "picture": "brick", "count": 11, "layout": "stack" }],
+            "answer": 11,
+            "choices": [10, 11, 12],
+            "hint": "Count the bricks from the bottom to the top."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "More bricks means a taller tower.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The robot is 8 bricks tall. The teddy is 5. Which is taller?",
+            "options": [{ "picture": "robot" }, { "picture": "teddy" }],
+            "answer": 0,
+            "hint": "More bricks means taller."
+          },
+          {
+            "say": "Tap the tallest tower.",
+            "options": [
+              { "picture": "brick", "count": 4, "layout": "stack" },
+              { "picture": "brick", "count": 9, "layout": "stack" },
+              { "picture": "brick", "count": 6, "layout": "stack" }
+            ],
+            "answer": 1,
+            "hint": "Count the bricks in each tower."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Now put the towers in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them from shortest to tallest.",
+            "things": [
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              { "picture": "brick", "count": 6, "layout": "stack" },
+              { "picture": "brick", "count": 9, "layout": "stack" }
+            ],
+            "hint": "Start with the shortest one. Then find the next taller one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Build a tower of blocks or matchboxes beside a toy. Count how many blocks tall it is."
+}

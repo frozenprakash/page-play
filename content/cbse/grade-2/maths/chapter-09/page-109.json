@@ -1,0 +1,87 @@
+{
+  "page": 109,
+  "kind": "activity",
+  "title": "My times, our ages",
+  "picture": "grandmother",
+  "steps": [
+    {
+      "engine": "clock",
+      "say": "Set the clock for each part of the day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Lunch is at 1 o'clock. Show 1 o'clock.",
+            "hour": 1,
+            "show": [{ "picture": "lunch-box", "label": "lunch" }],
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          },
+          {
+            "say": "Play time is at 5 o'clock. Show 5 o'clock.",
+            "hour": 5,
+            "show": [{ "picture": "football", "label": "play" }],
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          },
+          {
+            "say": "Study time is at 7 o'clock. Show 7 o'clock.",
+            "hour": 7,
+            "show": [{ "picture": "notebook", "label": "study" }],
+            "hint": "Tap the number for the short hand. The long hand stays on 12."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "We count our age in years.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Who has lived the most years?",
+            "options": [
+              { "picture": "baby", "label": "baby" },
+              { "picture": "grandmother", "label": "grandmother" },
+              { "picture": "girl", "label": "girl" }
+            ],
+            "answer": 1,
+            "hint": "The oldest person has lived the most years."
+          },
+          {
+            "say": "Who is the youngest?",
+            "options": [
+              { "picture": "mother", "label": "mother" },
+              { "picture": "grandfather", "label": "grandfather" },
+              { "picture": "baby", "label": "baby" }
+            ],
+            "answer": 2,
+            "hint": "The youngest has lived the fewest years."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Every year, we grow one year older.",
+      "data": {
+        "rounds": [
+          {
+            "say": "A girl is 7 years old. How old will she be in 2 years?",
+            "a": 7,
+            "b": 2,
+            "op": "+",
+            "choices": [5, 9, 10],
+            "hint": "Count on from 7: 8, 9."
+          },
+          {
+            "say": "Grandma is 60 years old. How old will she be in 5 years?",
+            "a": 60,
+            "b": 5,
+            "op": "+",
+            "choices": [55, 65, 70],
+            "hint": "Count on 5 from 60."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask everyone at home their age. Write the ages down and find the oldest."
+}

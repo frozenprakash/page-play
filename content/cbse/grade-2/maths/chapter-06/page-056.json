@@ -1,0 +1,77 @@
+{
+  "page": 56,
+  "kind": "activity",
+  "title": "Bundle the loose ones",
+  "picture": "box",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Put the heaps together. Bundle ten loose sticks.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks altogether?",
+            "a": 26,
+            "b": 37,
+            "op": "+",
+            "with": "bundles",
+            "choices": [53, 63, 73],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "a": 45,
+            "b": 28,
+            "op": "+",
+            "with": "bundles",
+            "choices": [63, 73, 83],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "a": 18,
+            "b": 54,
+            "op": "+",
+            "with": "bundles",
+            "choices": [62, 72, 82],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "a": 50,
+            "b": 23,
+            "op": "+",
+            "with": "bundles",
+            "choices": [28, 73, 83],
+            "hint": "Add the ones first. Then add the tens."
+          },
+          {
+            "a": 39,
+            "b": 39,
+            "op": "+",
+            "with": "bundles",
+            "choices": [68, 78, 88],
+            "hint": "Ten ones make one more ten. Count the tens again."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "6 tens and 14 ones. Which number is it?",
+            "options": [{ "number": 74 }, { "number": 64 }, { "text": "614" }],
+            "answer": 0,
+            "hint": "Ten ones make one more ten. Count the tens again."
+          },
+          {
+            "say": "5 tens and 10 ones. Which number is it?",
+            "options": [{ "number": 51 }, { "number": 60 }, { "number": 50 }],
+            "answer": 1,
+            "hint": "Ten ones make one more ten. Count the tens again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Let your child do the bundling: ten loose sticks, one rubber band, one new ten."
+}

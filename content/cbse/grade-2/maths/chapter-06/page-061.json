@@ -1,0 +1,87 @@
+{
+  "page": 61,
+  "kind": "activity",
+  "title": "Jump back a ten",
+  "picture": "kangaroo",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "There are two ways to count back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away 13 from 18. Hop 13 steps back.",
+            "from": 18,
+            "hops": 13,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "kangaroo"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Now jump back a ten first. Then hop back the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away 13 from 18. Jump back one ten first.",
+            "from": 18,
+            "hops": 1,
+            "direction": "back",
+            "by": 10,
+            "strip": [8, 48],
+            "hopper": "kangaroo",
+            "hint": "Each hop back is ten less. Count back in tens."
+          },
+          {
+            "say": "Now hop 3 ones back.",
+            "from": 8,
+            "hops": 3,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "kangaroo"
+          },
+          {
+            "say": "Take away 12 from 17. Jump back one ten first.",
+            "from": 17,
+            "hops": 1,
+            "direction": "back",
+            "by": 10,
+            "strip": [7, 47],
+            "hopper": "kangaroo",
+            "hint": "Each hop back is ten less. Count back in tens."
+          },
+          {
+            "say": "Now hop 2 ones back.",
+            "from": 7,
+            "hops": 2,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "kangaroo"
+          },
+          {
+            "say": "Take away 14 from 29. Jump back one ten first.",
+            "from": 29,
+            "hops": 1,
+            "direction": "back",
+            "by": 10,
+            "strip": [9, 49],
+            "hopper": "kangaroo",
+            "hint": "Each hop back is ten less. Count back in tens."
+          },
+          {
+            "say": "Now hop 4 ones back.",
+            "from": 19,
+            "hops": 4,
+            "direction": "back",
+            "strip": [10, 30],
+            "hopper": "kangaroo"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask your child to take away 10 in one jump, then the rest in small steps."
+}

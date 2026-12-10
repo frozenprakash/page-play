@@ -4,7 +4,7 @@
 .hop-strip {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--columns, 10), minmax(0, 1fr));
   gap: 6px 3px;
   width: 100%;
   max-width: 660px;
@@ -12,7 +12,16 @@
   --number: 68px;
   --hopper: 50px;
 }
-.hop-strip[data-up-to="20"] { --perch: 50px; --number: 58px; --hopper: 44px; }
+/* More rows are shorter rows, so that three still fit a phone. */
+.hop-strip[data-rows="2"] { --perch: 50px; --number: 58px; --hopper: 44px; }
+.hop-strip[data-rows="3"] { --perch: 40px; --number: 48px; --hopper: 38px; }
+
+/* A strip of bigger numbers (fives, tens, 50 to 70) has fewer, wider cells in a row:
+   each is at least 44 px on a phone, and "100" fits. */
+.hop-strip.is-wide { max-width: min(660px, calc(var(--columns) * 96px)); }
+.hop-strip.is-wide .hop-number {
+  font-size: clamp(18px, calc(min(100vw - 24px, 660px) / var(--columns) * 0.4), 30px);
+}
 
 /* The arcs are drawn over the whole strip and let taps through. */
 .hop-arcs {

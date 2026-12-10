@@ -1,0 +1,166 @@
+{
+  "page": 124,
+  "kind": "activity",
+  "title": "Fruits at the picnic",
+  "picture": "mango",
+  "steps": [
+    {
+      "engine": "graph",
+      "say": "At the picnic, each child picked one fruit.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "mango", "count": 5, "label": "mango" },
+              { "picture": "banana", "count": 3, "label": "banana" },
+              { "picture": "apple", "count": 2, "label": "apple" },
+              { "picture": "kiwi", "count": 1, "label": "kiwi" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          },
+          {
+            "say": "Count each kind. Tap to fill the chart.",
+            "things": [
+              { "picture": "orange", "count": 4, "label": "orange" },
+              { "picture": "grapes", "count": 2, "label": "grapes" },
+              { "picture": "banana", "count": 4, "label": "banana" },
+              { "picture": "pear", "count": 3, "label": "pear" }
+            ],
+            "hint": "Count one kind at a time. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Here is the picnic chart. Read it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many children picked mango?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Count the pictures in that column."
+          },
+          {
+            "say": "How many children are there in all?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "answer": 14,
+            "choices": [12, 14, 15],
+            "hint": "Add the columns. Count on, one column at a time."
+          },
+          {
+            "say": "How many more picked mango than banana?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "answer": 2,
+            "choices": [2, 3, 8],
+            "hint": "Count both columns. Take the small one from the big one."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which has the least?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "orange" }, { "picture": "kiwi" }, { "picture": "apple" }, { "picture": "mango" }],
+            "answer": 1,
+            "hint": "Find the shortest column."
+          },
+          {
+            "say": "Which two are equal?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "banana" }, { "picture": "mango" }, { "picture": "apple" }, { "picture": "orange" }],
+            "answer": [0, 2],
+            "hint": "Find two columns of the same height."
+          },
+          {
+            "say": "Which has fewer, apple or mango?",
+            "show": [
+              {
+                "graph": {
+                  "columns": [
+                    { "picture": "mango", "count": 5, "label": "mango" },
+                    { "picture": "banana", "count": 3, "label": "banana" },
+                    { "picture": "apple", "count": 3, "label": "apple" },
+                    { "picture": "kiwi", "count": 1, "label": "kiwi" },
+                    { "picture": "orange", "count": 2, "label": "orange" }
+                  ]
+                }
+              }
+            ],
+            "options": [{ "picture": "mango" }, { "picture": "apple" }],
+            "answer": 1,
+            "hint": "Look at both columns. The shorter one has fewer."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At snack time, ask who wants which fruit. Count each kind before you cut them."
+}

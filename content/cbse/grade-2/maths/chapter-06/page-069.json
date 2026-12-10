@@ -1,0 +1,102 @@
+{
+  "page": 69,
+  "kind": "activity",
+  "title": "Number families",
+  "picture": "family",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Three numbers make a family of four sums.",
+      "data": {
+        "rounds": [
+          {
+            "say": "40, 30 and 70 are a family. Tap the answer.",
+            "a": 40,
+            "b": 30,
+            "op": "+",
+            "choices": [10, 70, 80],
+            "hint": "The two small numbers make the big number."
+          },
+          {
+            "a": 30,
+            "b": 40,
+            "op": "+",
+            "find": "part",
+            "choices": [30, 40, 100],
+            "hint": "The two small numbers make the big number."
+          },
+          {
+            "a": 70,
+            "b": 30,
+            "op": "-",
+            "choices": [30, 40, 100],
+            "hint": "The two small numbers make the big number."
+          },
+          {
+            "a": 70,
+            "b": 40,
+            "op": "-",
+            "find": "part",
+            "choices": [30, 40, 100],
+            "hint": "The two small numbers make the big number."
+          },
+          {
+            "say": "60, 40 and 100 are a family too.",
+            "a": 60,
+            "b": 40,
+            "op": "+",
+            "choices": [20, 90, 100],
+            "hint": "The two small numbers make the big number."
+          },
+          {
+            "a": 100,
+            "b": 60,
+            "op": "-",
+            "choices": [20, 40, 60],
+            "hint": "The two small numbers make the big number."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Each brick is the two bricks below it added.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the two bricks below. What goes on top?",
+            "a": 6,
+            "b": 9,
+            "op": "+",
+            "choices": [13, 15, 16],
+            "hint": "Add the two bricks below."
+          },
+          {
+            "a": 9,
+            "b": 4,
+            "op": "+",
+            "choices": [12, 13, 14],
+            "hint": "Add the two bricks below."
+          },
+          {
+            "a": 15,
+            "b": 13,
+            "op": "+",
+            "choices": [18, 28, 38],
+            "hint": "Add the two bricks below."
+          },
+          {
+            "say": "The top brick is 30. One brick below is 12. What is the other?",
+            "a": 12,
+            "b": 18,
+            "op": "+",
+            "find": "part",
+            "choices": [18, 22, 28],
+            "hint": "Count on from the smaller number to the bigger one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Pick three numbers like 20, 30 and 50. Say all four sums of the family together."
+}

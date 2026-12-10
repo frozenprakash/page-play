@@ -1,0 +1,79 @@
+{
+  "page": 9,
+  "kind": "activity",
+  "title": "Two cards, one number",
+  "picture": "orange",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Tap one tens card and one ones card.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 52.",
+            "options": [{ "number": 50 }, { "number": 20 }, { "number": 2 }, { "number": 7 }],
+            "answer": [0, 2],
+            "hint": "Find the tens card first. Then find the ones card."
+          },
+          {
+            "say": "Make 27.",
+            "options": [{ "number": 50 }, { "number": 20 }, { "number": 2 }, { "number": 7 }],
+            "answer": [1, 3],
+            "hint": "Find the tens card first. Then find the ones card."
+          },
+          {
+            "say": "Make 72.",
+            "options": [{ "number": 70 }, { "number": 20 }, { "number": 7 }, { "number": 2 }],
+            "answer": [0, 3],
+            "hint": "Find the tens card first. Then find the ones card."
+          },
+          {
+            "say": "Make 22.",
+            "options": [{ "number": 70 }, { "number": 20 }, { "number": 7 }, { "number": 2 }],
+            "answer": [1, 3],
+            "hint": "Find the tens card first. Then find the ones card."
+          },
+          {
+            "say": "Make 85.",
+            "options": [{ "number": 5 }, { "number": 80 }, { "number": 8 }, { "number": 50 }],
+            "answer": [0, 1],
+            "hint": "Find the tens card first. Then find the ones card."
+          },
+          {
+            "say": "Make 58.",
+            "options": [{ "number": 5 }, { "number": 80 }, { "number": 8 }, { "number": 50 }],
+            "answer": [2, 3],
+            "hint": "Find the tens card first. Then find the ones card."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Put ten oranges in each box.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 43 oranges.",
+            "target": 43,
+            "pieces": [
+              { "item": { "groups": { "of": "orange", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "orange" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 34 oranges.",
+            "target": 34,
+            "pieces": [
+              { "item": { "groups": { "of": "orange", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "orange" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write 10 to 90 and 1 to 9 on cards. Call a number; your child picks two cards."
+}

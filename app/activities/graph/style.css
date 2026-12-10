@@ -1,0 +1,127 @@
+/* graph: things to count at the top, and a picture chart to build below, with a tick beside it. */
+
+/* All the things mixed together on one card. */
+.graph-mix {
+  flex: none;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 3px;
+  padding: 8px 10px;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.graph-loose { width: var(--pic); height: var(--pic); }
+
+/* Or a table: each kind's picture with its number under it. */
+.graph-table {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(var(--kinds), minmax(0, 78px));
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  overflow: hidden;
+}
+.graph-entry { display: grid; justify-items: center; gap: 2px; padding: 6px 4px 4px; }
+.graph-entry + .graph-entry { border-left: 3px solid var(--line); }
+.graph-entry .pic { width: 40px; height: 40px; }
+.graph-number { font-size: 32px; font-weight: 800; line-height: 1; }
+
+/* The chart takes all the room that is left, so the stacks are as tall as the phone allows. */
+.graph-chart {
+  flex: 1 1 0;
+  min-height: 170px;
+  max-height: 460px;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.graph-column { flex: 1 1 0; min-width: 56px; max-width: 88px; display: flex; flex-direction: column; gap: 4px; }
+
+/* The part that is tapped to add one: the stack, the line it stands on, and the kind's picture. */
+.graph-grow {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 3px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  touch-action: manipulation;
+}
+/* The stack grows upwards from the line. --slots is how many pictures it must have room for:
+   the pictures shrink as the tallest stack grows, so ten still fit, however short the column is. */
+.graph-stack {
+  flex: 1 1 0;
+  min-height: 0;
+  width: 100%;
+  container-type: size;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+.graph-one,
+.graph-next {
+  flex: none;
+  width: min(calc(100cqh / var(--slots, 10)), 100cqw, 44px);
+  height: min(calc(100cqh / var(--slots, 10)), 100cqw, 44px);
+}
+.graph-one.is-new { animation: graph-pop 0.2s ease-out; }
+@keyframes graph-pop {
+  from { transform: scale(0.3); opacity: 0.3; }
+}
+/* The faint plus where the next picture will go. */
+.graph-next {
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: min(calc(70cqh / var(--slots, 10)), 28px);
+  font-weight: 800;
+  line-height: 1;
+  transform: scale(0.84);
+}
+.graph-floor { flex: none; width: 100%; height: 3px; margin: 2px 0 4px; border-radius: 2px; background: var(--ink); }
+.graph-name { flex: none; width: 32px; height: 32px; }
+
+.graph-less {
+  flex: none;
+  height: 48px;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+  touch-action: manipulation;
+}
+.graph-less:disabled { opacity: 0.35; }
+
+/* A full column shakes its head. A column with the wrong number turns red, then shakes
+   a moment later, after the whole stage has finished its own shake. */
+.graph-column.is-full { animation: shake 0.35s; }
+.graph-column.is-off { animation: shake 0.35s 0.4s; }
+.graph-column.is-off .graph-grow { border-color: var(--bad); background: var(--bad-bg); }
+.graph-chart.is-right .graph-grow { border-color: var(--good); background: var(--good-bg); }
+
+.graph-check {
+  flex: none;
+  align-self: center;
+  width: 64px;
+  height: 64px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 32px;
+  line-height: 1;
+}

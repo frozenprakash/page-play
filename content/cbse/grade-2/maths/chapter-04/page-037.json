@@ -1,0 +1,126 @@
+{
+  "page": 37,
+  "kind": "activity",
+  "title": "Shapes on a carpet",
+  "picture": "paintbrush",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "Put each thing with its shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which shape is it like?",
+            "bins": [
+              { "label": "Circle", "picture": "red-circle" },
+              { "label": "Rectangle", "picture": "door" },
+              { "label": "Triangle", "picture": "red-triangle" }
+            ],
+            "items": [
+              { "item": { "picture": "coin" }, "bin": 0 },
+              { "item": { "picture": "book" }, "bin": 1 },
+              { "item": { "picture": "sandwich" }, "bin": 2 },
+              { "item": { "picture": "plate" }, "bin": 0 },
+              { "item": { "picture": "envelope" }, "bin": 1 },
+              { "item": { "picture": "mountain" }, "bin": 2 }
+            ],
+            "hint": "Look at the outline. Is it round, or does it have corners?"
+          },
+          {
+            "bins": [
+              { "label": "Circle", "picture": "red-circle" },
+              { "label": "Square", "picture": "blue-square" },
+              { "label": "Triangle", "picture": "red-triangle" }
+            ],
+            "items": [
+              { "item": { "picture": "biscuit" }, "bin": 0 },
+              { "item": { "picture": "window" }, "bin": 1 },
+              { "item": { "picture": "sandwich" }, "bin": 2 },
+              { "item": { "picture": "wheel" }, "bin": 0 },
+              { "item": { "picture": "calendar" }, "bin": 1 },
+              { "item": { "picture": "mountain" }, "bin": 2 }
+            ],
+            "hint": "Look at the outline. Is it round, or does it have corners?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "This carpet is made of shapes.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every triangle.",
+            "items": [
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "green" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "rectangle", "tint": "yellow" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "green" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "triangle", "tint": "green" }
+            ],
+            "answer": [0, 4, 8],
+            "layout": "grid",
+            "hint": "Look at the shape, not the colour."
+          },
+          {
+            "say": "Tap every circle.",
+            "items": [
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "green" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "rectangle", "tint": "yellow" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "green" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "triangle", "tint": "green" }
+            ],
+            "answer": [1, 5],
+            "layout": "grid",
+            "hint": "Look at the shape, not the colour."
+          },
+          {
+            "say": "Tap every square.",
+            "items": [
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "green" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "rectangle", "tint": "yellow" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "green" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "triangle", "tint": "green" }
+            ],
+            "answer": [2, 7],
+            "layout": "grid",
+            "hint": "A square has four sides, all the same length."
+          },
+          {
+            "say": "Tap every rectangle.",
+            "items": [
+              { "shape": "triangle", "tint": "red" },
+              { "shape": "circle", "tint": "green" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "rectangle", "tint": "yellow" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "rectangle", "tint": "green" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "triangle", "tint": "green" }
+            ],
+            "answer": [3, 6],
+            "layout": "grid",
+            "hint": "A rectangle has two long sides and two short sides."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Cut shapes from old cards. Make a carpet design together and name each shape."
+}

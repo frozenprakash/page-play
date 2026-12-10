@@ -1,0 +1,143 @@
+/* columns: an optional picture of bundles on top, the written sum in the middle, the digit pad at the bottom. */
+
+/* The round fills the stage and measures itself, so every size below comes from the room there is:
+   --key is the height of a pad button, --r the height of one written row. A round with a picture
+   keeps --need of room for it, and one with an "open a ten" button keeps --side beside the sum. */
+.col-round {
+  flex: 1 1 0;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  --tall: calc(100vh - 250px);
+  --wide: calc(100vw - 24px);
+  --need: 0px;
+  --side: 0px;
+  --key: clamp(48px, var(--tall) * 0.132, 60px);
+  --r: clamp(34px, min((var(--tall) - 2 * var(--key) - 30px - var(--need)) / 4.45, (var(--wide) - var(--side)) / 3.9), 58px);
+}
+/* Better where it works: measure the round's own box, not the whole screen. */
+@supports (width: 1cqw) {
+  .col-round { container-type: size; --tall: 100cqh; --wide: 100cqw; }
+}
+.col-round.has-model { --need: calc(clamp(60px, var(--room) * 0.75px, 112px) + 10px); }
+.col-round.has-open { --side: 116px; }
+
+/* The picture. --s is the size of one drawing unit: as big as 1.3px, but small enough for
+   --uw units across and --uh down (model.js sets both, and --room). It takes only the room the sum leaves. */
+.col-model {
+  flex: 1 1 0;
+  min-height: 0;
+  max-height: calc(var(--room) * 1.3px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  --s: min(1.3px, (var(--wide) - 60px) / var(--uw), (var(--tall) - 2 * var(--key) - 40px - var(--r) * 4.45) / var(--uh));
+}
+.col-number { flex: none; display: flex; align-items: flex-start; gap: calc(var(--s) * 4); }
+.col-number.is-new { animation: col-pop 0.4s ease-out; }
+.col-drawing { flex: none; width: calc(var(--s) * var(--dw)); }
+.col-drawing .item svg { display: block; width: 100%; max-width: none; height: auto; }
+.col-model-sign { flex: none; width: 24px; text-align: center; font-size: 28px; font-weight: 800; line-height: 1; color: var(--muted); }
+
+/* The written sum, with the "open a ten" button beside its top number. */
+.col-work { flex: none; display: flex; align-items: flex-start; justify-content: center; gap: 12px; }
+.col-sum {
+  position: relative;
+  display: grid;
+  grid-template-columns: calc(var(--r) * 0.7) auto repeat(2, calc(var(--r) * 1.2));
+  grid-template-rows: calc(var(--r) * 0.55) calc(var(--r) * 0.6) var(--r) var(--r) 4px calc(var(--r) * 1.25);
+  place-items: center;
+  direction: ltr;
+  font-size: calc(var(--r) * 0.84);
+  font-weight: 800;
+  line-height: 1;
+}
+.col-band { place-self: stretch; margin: 0 3px; border-radius: 12px; }
+.col-band.is-tens { background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.col-band.is-ones { background: color-mix(in srgb, var(--good) 12%, transparent); }
+.col-cell { position: relative; display: flex; align-items: flex-start; justify-content: center; }
+.col-head { align-self: center; font-size: 0.5em; color: var(--muted); }
+.col-sign { color: var(--muted); }
+.col-rupee { width: calc(var(--r) * 0.6); font-size: 0.72em; align-self: center; color: var(--muted); }
+.col-line { place-self: stretch; border-radius: 2px; background: var(--ink); }
+
+/* Small numbers written above: the carried 1, the tens left after opening a ten, and the ten more ones. */
+.col-above { font-size: 0.56em; color: var(--accent); }
+.col-extra { margin-right: 1px; font-size: 0.56em; color: var(--accent); }
+.col-above.is-flying { animation: col-fly 0.7s ease-in-out; }
+.col-above.is-new, .col-extra.is-new { animation: col-pop 0.4s ease-out; }
+@keyframes col-fly {
+  from { transform: translate(var(--dx), var(--dy)) scale(1.7); }
+}
+@keyframes col-pop {
+  from { transform: scale(0.3); opacity: 0.3; }
+}
+/* A crossed-out digit: pale, with a red stroke through it. */
+.col-cell.is-crossed { color: var(--muted); }
+.col-cell.is-crossed::after {
+  content: "";
+  position: absolute;
+  inset: -8% -30%;
+  pointer-events: none;
+  background: linear-gradient(to top right, transparent calc(50% - 2px), var(--bad) calc(50% - 2px), var(--bad) calc(50% + 2px), transparent calc(50% + 2px));
+}
+
+/* The answer boxes. The one being filled has a bright edge that gently beats. */
+.col-box {
+  width: calc(var(--r) * 1.05);
+  height: calc(var(--r) * 1.1);
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.col-box.is-active { border-color: var(--accent); animation: col-beat 1.2s ease-in-out infinite; }
+.col-box.is-locked { border-style: dashed; border-color: var(--muted); background: var(--line); }
+.col-box.is-right { border-color: var(--good); background: var(--good-bg); }
+.col-box.is-faint { color: color-mix(in srgb, var(--ink) 28%, transparent); }
+@keyframes col-beat {
+  50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 30%, transparent); }
+}
+
+/* "Open a ten": level with the top number. Once used it stays, pale, so the sum does not jump. */
+.col-open {
+  flex: none;
+  width: 104px;
+  height: max(52px, var(--r) * 1.45);
+  min-width: 0;
+  min-height: 0;
+  margin-top: calc(var(--r) * 0.6);
+  padding: 4px;
+  border-color: var(--accent);
+  color: var(--accent);
+  animation: col-beat 1.2s ease-in-out infinite;
+}
+.col-open svg { display: block; width: 100%; height: auto; }
+.col-open:disabled { border-color: var(--line); opacity: 0.45; animation: none; }
+.col-open.is-nudged { animation: shake 0.35s; }
+
+/* The digit pad: two rows of five. */
+.col-pad {
+  flex: none;
+  width: 100%;
+  max-width: 420px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.col-key {
+  height: var(--key);
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}

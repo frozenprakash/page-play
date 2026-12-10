@@ -1,0 +1,135 @@
+{
+  "page": 131,
+  "kind": "activity",
+  "title": "Shapes, mirrors and tricks",
+  "picture": "mirror",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "The first two go together. Find a partner for the third.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one fits?",
+            "show": [
+              { "shape": "square", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "star", "tint": "red" },
+              { "picture": "question" }
+            ],
+            "options": [
+              { "shape": "star", "tint": "blue" },
+              { "shape": "star", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "heart", "tint": "blue" }
+            ],
+            "answer": 0,
+            "hint": "Red turned to blue. Keep the shape. Change the colour."
+          },
+          {
+            "show": [
+              { "shape": "arrow", "tint": "green" },
+              { "shape": "arrow", "tint": "green", "turn": 90 },
+              { "shape": "triangle", "tint": "green" },
+              { "picture": "question" }
+            ],
+            "options": [
+              { "shape": "triangle", "tint": "green", "turn": 180 },
+              { "shape": "triangle", "tint": "green", "turn": 90 },
+              { "shape": "triangle", "tint": "green" },
+              { "shape": "arrow", "tint": "green", "turn": 90 }
+            ],
+            "answer": 1,
+            "hint": "The first one made a quarter turn. Turn the third the same way."
+          },
+          {
+            "show": [
+              { "shape": "circle", "tint": "yellow" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "circle", "tint": "purple" },
+              { "picture": "question" }
+            ],
+            "options": [
+              { "shape": "circle", "tint": "purple" },
+              { "shape": "square", "tint": "yellow" },
+              { "shape": "square", "tint": "purple" },
+              { "shape": "triangle", "tint": "purple" }
+            ],
+            "answer": 2,
+            "hint": "The circle became a square. The colour stayed the same."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Hold a mirror beside it. What will you see?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is the mirror picture?",
+            "show": [{ "shape": "arrow", "tint": "orange" }],
+            "options": [
+              { "shape": "arrow", "tint": "orange" },
+              { "shape": "arrow", "tint": "orange", "turn": 180 },
+              { "shape": "arrow", "tint": "orange", "turn": 90 },
+              { "shape": "arrow", "tint": "orange", "turn": 270 }
+            ],
+            "answer": 1,
+            "hint": "A mirror beside it swaps left and right."
+          },
+          {
+            "show": [{ "shape": "arrow", "tint": "purple", "turn": 270 }],
+            "options": [
+              { "shape": "arrow", "tint": "purple", "turn": 90 },
+              { "shape": "arrow", "tint": "purple", "turn": 270 },
+              { "shape": "arrow", "tint": "purple", "turn": 180 },
+              { "shape": "arrow", "tint": "purple" }
+            ],
+            "answer": 1,
+            "hint": "A mirror beside it swaps left and right. Up stays up."
+          },
+          {
+            "say": "Which number looks the same in a mirror?",
+            "options": [{ "number": 3 }, { "number": 8 }, { "number": 7 }, { "number": 4 }],
+            "answer": 1,
+            "hint": "Think of each number in a mirror. Only one looks the same."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Here is a number trick. Follow each step.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Think of 6. Add 5.",
+            "a": 6,
+            "b": 5,
+            "op": "+",
+            "choices": [10, 11, 12],
+            "hint": "Count on for plus. Count back for minus."
+          },
+          {
+            "say": "Now add 3.",
+            "a": 11,
+            "b": 3,
+            "op": "+",
+            "choices": [13, 14, 15],
+            "hint": "Count on for plus. Count back for minus."
+          },
+          {
+            "say": "Take away the 6 you thought of.",
+            "a": 14,
+            "b": 6,
+            "op": "-",
+            "choices": [7, 8, 9],
+            "hint": "Count on for plus. Count back for minus."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Try the trick with any start number: add 5, add 3, take away the start. It is always 8!"
+}

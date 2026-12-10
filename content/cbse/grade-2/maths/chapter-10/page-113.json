@@ -1,0 +1,13 @@
+{
+  "page": 113,
+  "kind": "listen",
+  "title": "A day at the fair",
+  "picture": "giant-wheel",
+  "say": "The fair is in town! There is a giant wheel, a merry-go-round and a toy train. Grandpa gives you some money to spend. What will you choose?",
+  "talk": [
+    "Have you been to a fair or a mela?",
+    "Which ride would you choose first?",
+    "What would you buy at the fair?"
+  ],
+  "grownups": "Talk about a fair or mela you went to. What did the rides and snacks cost?"
+}

@@ -13,6 +13,8 @@
   --item-size: 110px;
 }
 .choose-show .item { width: auto; min-width: 90px; max-width: 46%; }
+/* One drawing on its own (a compass, a balance, a calendar) may use the whole width. */
+.choose-show .item:only-child:has(> .drawn) { width: 100%; max-width: 100%; }
 .choose-show .scene { width: clamp(96px, 18dvh, 150px); }
 .choose-show .item > .pic { width: clamp(64px, 14dvh, 110px); }
 
@@ -36,3 +38,13 @@
 .choose-options.is-wide .tile { min-height: clamp(72px, 13dvh, 110px); }
 .choose-options.is-wide { --fit: clamp(60px, 11dvh, 96px); }
 .stage[class*="tight-"] .choose-options.is-wide .tile { min-height: 64px; }
+
+/* A tall drawing in an answer tile (an array of eight rows, say) is held to a share of the screen. */
+.choose-options { --fit: clamp(90px, 21dvh, 170px); }
+.stage.tight-1 .choose-options { --fit: clamp(84px, 17dvh, 130px); }
+.stage.tight-2 .choose-options { --fit: clamp(72px, 14dvh, 110px); }
+.stage.tight-3 .choose-options { --fit: clamp(60px, 11dvh, 90px); }
+/* A big drawing above the answers (a picture chart, a calendar) gives up height when the round is tight. */
+.stage.tight-1 .choose-show { --fit: 34dvh; }
+.stage.tight-2 .choose-show { --fit: 28dvh; }
+.stage.tight-3 .choose-show { --fit: 22dvh; }

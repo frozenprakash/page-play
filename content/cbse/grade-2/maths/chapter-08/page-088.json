@@ -1,0 +1,84 @@
+{
+  "page": 88,
+  "kind": "activity",
+  "title": "Tables of 5 and 10",
+  "picture": "pencil",
+  "steps": [
+    {
+      "engine": "chart",
+      "say": "Count in fives and tens on the chart.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every number in the table of 5.",
+            "board": { "from": 1, "to": 50 },
+            "answer": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "say": "Tap every number in the table of 10.",
+            "board": { "from": 1, "to": 100 },
+            "answer": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Every hop is the same size.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Four hops of 5. Where does the frog land?",
+            "from": 0, "hops": 4, "by": 5, "strip": [0, 50],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "say": "Seven hops of 5. Where does the frog land?",
+            "from": 0, "hops": 7, "by": 5, "strip": [0, 50],
+            "hint": "Count in fives: 5, 10, 15, and on."
+          },
+          {
+            "say": "Six hops of 10. Where does the frog land?",
+            "from": 0, "hops": 6, "by": 10, "strip": [0, 100],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          },
+          {
+            "say": "Nine hops of 10. Where does the frog land?",
+            "from": 0, "hops": 9, "by": 10, "strip": [0, 100],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now use the tables.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What is the answer?",
+            "a": 5, "b": 6, "op": "x",
+            "with": "numbers",
+            "choices": [11, 25, 30],
+            "hint": "Say the table of 5: 5, 10, 15, and on."
+          },
+          {
+            "a": 10, "b": 8, "op": "x",
+            "with": "numbers",
+            "choices": [18, 70, 80],
+            "hint": "Say the table of 10: 10, 20, 30, and on."
+          },
+          {
+            "a": 5, "b": 9, "op": "x",
+            "with": "numbers",
+            "choices": [14, 40, 45],
+            "hint": "Say the table of 5: 5, 10, 15, and on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count fingers on hands in fives and toes on feet in tens."
+}

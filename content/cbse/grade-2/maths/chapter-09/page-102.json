@@ -1,0 +1,89 @@
+{
+  "page": 102,
+  "kind": "activity",
+  "title": "Weeks and Sundays",
+  "picture": "party-hat",
+  "steps": [
+    {
+      "engine": "arrange",
+      "say": "A week has seven days. They always come in the same order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the days in order. Start with Sunday.",
+            "things": [
+              { "text": "Sunday", "label": "Sunday" },
+              { "text": "Monday", "label": "Monday" },
+              { "text": "Tuesday", "label": "Tuesday" },
+              { "text": "Wednesday", "label": "Wednesday" },
+              { "text": "Thursday", "label": "Thursday" }
+            ],
+            "hint": "Say the days of the week aloud. Tap each one as you say it."
+          },
+          {
+            "say": "Tap the days in order. Start with Wednesday.",
+            "things": [
+              { "text": "Wednesday", "label": "Wednesday" },
+              { "text": "Thursday", "label": "Thursday" },
+              { "text": "Friday", "label": "Friday" },
+              { "text": "Saturday", "label": "Saturday" },
+              { "text": "Sunday", "label": "Sunday" }
+            ],
+            "hint": "Say the days of the week aloud. Tap each one as you say it."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "chart",
+      "say": "Sundays are red on the calendar.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every Sunday. Then tap the tick.",
+            "board": { "month": "April", "days": 30, "first": "Wed" },
+            "answer": [5, 12, 19, 26],
+            "hint": "Find Sun at the top. Tap every date under it."
+          },
+          {
+            "board": { "month": "March", "days": 31, "first": "Sun" },
+            "answer": [1, 8, 15, 22, 29],
+            "hint": "Find Sun at the top. Tap every date under it."
+          },
+          {
+            "board": { "month": "May", "days": 31, "first": "Fri" },
+            "answer": [3, 10, 17, 24, 31],
+            "hint": "Find Sun at the top. Tap every date under it."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Add the days of two months.",
+      "data": {
+        "rounds": [
+          {
+            "say": "June has 30 days. July has 31 days. How many in both?",
+            "a": 30,
+            "b": 31,
+            "op": "+",
+            "with": "bundles",
+            "choices": [51, 61, 71],
+            "hint": "Add the tens first. Then add the ones."
+          },
+          {
+            "say": "January has 31 days. February has 28 days. How many in both?",
+            "a": 31,
+            "b": 28,
+            "op": "+",
+            "with": "bundles",
+            "choices": [49, 59, 69],
+            "hint": "Add the tens first. Then add the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a calendar page for your child's birthday month. Ring the birthday."
+}

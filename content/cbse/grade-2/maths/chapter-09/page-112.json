@@ -1,0 +1,114 @@
+{
+  "page": 112,
+  "kind": "activity",
+  "title": "North, south, east, west",
+  "picture": "compass",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "N is north, E is east, S is south, W is west.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What is to the east of the girl?",
+            "show": [{ "compass": { "centre": "girl", "north": "tree", "east": "house", "south": "cow", "west": "bus" } }],
+            "options": [{ "picture": "tree" }, { "picture": "house" }, { "picture": "bus" }],
+            "answer": 1,
+            "hint": "Find the letter E. Look at the picture beside it."
+          },
+          {
+            "say": "What is to the west of the girl?",
+            "show": [{ "compass": { "centre": "girl", "north": "tree", "east": "house", "south": "cow", "west": "bus" } }],
+            "options": [{ "picture": "bus" }, { "picture": "cow" }, { "picture": "house" }],
+            "answer": 0,
+            "hint": "Find the letter W. Look at the picture beside it."
+          },
+          {
+            "say": "What is to the south of the girl?",
+            "show": [{ "compass": { "centre": "girl", "north": "tree", "east": "house", "south": "cow", "west": "bus" } }],
+            "options": [{ "picture": "tree" }, { "picture": "cow" }, { "picture": "house" }],
+            "answer": 1,
+            "hint": "Find the letter S. Look at the picture beside it."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now tap the direction.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which way is the school from the boy?",
+            "show": [{ "compass": { "centre": "boy", "north": "school", "east": "temple", "south": "park", "west": "shop" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 0,
+            "hint": "Find the school. Read the letter beside it."
+          },
+          {
+            "say": "Which way is the shop from the boy?",
+            "show": [{ "compass": { "centre": "boy", "north": "school", "east": "temple", "south": "park", "west": "shop" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 3,
+            "hint": "Find the shop. Read the letter beside it."
+          },
+          {
+            "say": "Which way is the park from the boy?",
+            "show": [{ "compass": { "centre": "boy", "north": "school", "east": "temple", "south": "park", "west": "shop" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 1,
+            "hint": "Find the park. Read the letter beside it."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "This is a classroom. The bench is in the middle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which way is the window from the bench?",
+            "show": [{ "compass": { "centre": "bench", "east": "door", "south": "window", "west": "cupboard" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 1,
+            "hint": "Find the window. Read the letter beside it."
+          },
+          {
+            "say": "Which way is the door from the bench?",
+            "show": [{ "compass": { "centre": "bench", "east": "door", "south": "window", "west": "cupboard" } }],
+            "options": [
+              { "text": "North", "label": "North" },
+              { "text": "South", "label": "South" },
+              { "text": "East", "label": "East" },
+              { "text": "West", "label": "West" }
+            ],
+            "answer": 2,
+            "hint": "Find the door. Read the letter beside it."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Find north in your home with a phone compass. Ask what is on each side of the room."
+}

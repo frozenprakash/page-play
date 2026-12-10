@@ -1,0 +1,79 @@
+{
+  "page": 27,
+  "kind": "activity",
+  "title": "Count back",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "missing",
+      "say": "Now count back. The numbers get smaller.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [10, 9, 8, null, 6, null, 4],
+            "tray": [3, 5, 7, 11],
+            "hint": "The numbers go down. Count back."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [50, 47, 44, null, 38, null, 32],
+            "tray": [35, 36, 40, 41],
+            "hint": "The numbers go down. Find the jump. Then jump back."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [95, 90, 85, null, 75, null],
+            "tray": [65, 70, 80, 82],
+            "hint": "The numbers go down. Find the jump. Then jump back."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [90, 80, null, 60, null, 40],
+            "tray": [50, 55, 70, 75],
+            "hint": "The numbers go down. Find the jump. Then jump back."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [100, 80, 60, null, null, 0],
+            "tray": [20, 30, 40, 50],
+            "hint": "The numbers go down. Find the jump. Then jump back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Hop back along the numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The frog is on 20. It hops 3 steps back. Where does it land?",
+            "from": 20,
+            "hops": 3,
+            "direction": "back",
+            "upTo": 20
+          },
+          {
+            "say": "Count back in fives. The rabbit is on 60. It makes 3 hops. Where does it land?",
+            "from": 60,
+            "hops": 3,
+            "by": 5,
+            "direction": "back",
+            "strip": [0, 60],
+            "hopper": "rabbit"
+          },
+          {
+            "say": "Count back in tens. The frog is on 100. It makes 4 hops. Where does it land?",
+            "from": 100,
+            "hops": 4,
+            "by": 10,
+            "direction": "back",
+            "strip": [0, 100]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count back together in tens from 100, like a rocket launch: 100, 90, 80."
+}

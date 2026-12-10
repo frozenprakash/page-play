@@ -1,0 +1,12 @@
+{
+  "say": "Let us add and take away in columns.",
+  "data": {
+    "rounds": [
+      { "say": "Add twenty-three and fourteen.", "a": 23, "b": 14, "op": "+" },
+      { "say": "Add twenty-seven and fifteen.", "a": 27, "b": 15, "op": "+", "model": "bundles" },
+      { "say": "Take away twenty-three from forty-eight.", "a": 48, "b": 23, "op": "-" },
+      { "say": "Take away twenty-seven from fifty-three.", "a": 53, "b": 27, "op": "-", "model": "bundles" },
+      { "say": "Meena has forty-five rupees. She spends eighteen rupees. How many rupees are left?", "a": 45, "b": 18, "op": "-", "rupees": true }
+    ]
+  }
+}

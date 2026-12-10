@@ -1,0 +1,76 @@
+{
+  "page": 76,
+  "kind": "activity",
+  "title": "Heavy and light",
+  "picture": "pumpkin",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Think of lifting each one.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which is heavier?",
+            "options": [{ "picture": "pumpkin" }, { "picture": "chilli" }],
+            "answer": 0,
+            "hint": "Think of lifting each one. Which is harder to lift?"
+          },
+          {
+            "options": [{ "picture": "lemon" }, { "picture": "watermelon" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is harder to lift?"
+          },
+          {
+            "say": "Which is lighter?",
+            "options": [{ "picture": "cauliflower" }, { "picture": "peas" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is easier to lift?"
+          },
+          {
+            "options": [{ "picture": "garlic" }, { "picture": "coconut" }],
+            "answer": 0,
+            "hint": "Think of lifting each one. Which is easier to lift?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at three.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which is the heaviest?",
+            "options": [{ "picture": "carrot" }, { "picture": "pumpkin" }, { "picture": "tomato" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the hardest to lift?"
+          },
+          {
+            "say": "Which is the lightest?",
+            "options": [{ "picture": "watermelon" }, { "picture": "chilli" }, { "picture": "cauliflower" }],
+            "answer": 1,
+            "hint": "Think of lifting each one. Which is the easiest to lift?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Now put them in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them from lightest to heaviest.",
+            "things": [{ "picture": "chilli" }, { "picture": "onion" }, { "picture": "pumpkin" }],
+            "hint": "Start with the lightest one. Then find the next heavier one."
+          },
+          {
+            "things": [{ "picture": "cherries" }, { "picture": "mango" }, { "picture": "watermelon" }],
+            "hint": "Start with the lightest one. Then find the next heavier one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At the vegetable shop, let your child hold two vegetables and say which is heavier."
+}

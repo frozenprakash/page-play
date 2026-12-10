@@ -1,0 +1,47 @@
+{
+  "page": 97,
+  "kind": "activity",
+  "title": "Share or make groups",
+  "picture": "candle",
+  "steps": [
+    {
+      "engine": "share",
+      "say": "Listen well. Share them, or make groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Share 18 candles in 3 boxes. Give every box the same.",
+            "total": 18, "of": "candle", "into": 3, "holder": "box",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Each shirt needs 7 buttons. Make groups of 7 buttons.",
+            "total": 35, "of": "button", "size": 7,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Share 32 bananas on 4 plates. Give every plate the same.",
+            "total": 32, "of": "banana", "into": 4, "holder": "plate",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Make groups of 8 crayons.",
+            "total": 40, "of": "crayon", "size": 8,
+            "hint": "Take a group each time until none are left."
+          },
+          {
+            "say": "Share 30 marbles in 5 jars. Give every jar the same.",
+            "total": 30, "of": "marble", "into": 5, "holder": "jar",
+            "hint": "Give one to each in turn. Then start again."
+          },
+          {
+            "say": "Make groups of 6 eggs.",
+            "total": 36, "of": "egg", "size": 6,
+            "hint": "Take a group each time until none are left."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask: share 12 grapes with 3 friends. Then: put 12 grapes in bowls of 4."
+}

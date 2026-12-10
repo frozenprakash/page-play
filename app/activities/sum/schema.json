@@ -5,23 +5,28 @@
   "properties": {
     "say": { "type": "string" },
     "hint": { "type": "string" },
-    "a": { "type": "integer", "minimum": 0, "maximum": 20 },
-    "b": { "type": "integer", "minimum": 0, "maximum": 20 },
-    "op": { "enum": ["+", "-"] },
+    "a": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "b": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "op": { "enum": ["+", "-", "x"] },
     "with": {
       "anyOf": [
-        { "enum": ["numbers", "fingers", "dots", "beads", "tenframe"] },
+        { "enum": ["numbers", "fingers", "dots", "beads", "tenframe", "bundles"] },
         {
           "type": "object",
           "required": ["picture"],
-          "properties": { "picture": { "type": "string" } },
+          "properties": {
+            "picture": { "type": "string" },
+            "holder": { "type": "string" },
+            "layout": { "enum": ["groups", "array"] }
+          },
           "additionalProperties": false
         }
       ]
     },
     "find": { "enum": ["total", "part"] },
+    "as": { "enum": ["times", "add"] },
     "signs": { "type": "boolean" },
-    "choices": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "integer", "minimum": 0, "maximum": 20 } }
+    "choices": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "integer", "minimum": 0, "maximum": 100 } }
   },
   "additionalProperties": false
 }

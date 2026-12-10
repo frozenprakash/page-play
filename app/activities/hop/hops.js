@@ -43,14 +43,15 @@ function glide({ arcs, hopper }, [a, c, b], home, time, fade) {
   return finished(hopper.animate(frames, { duration: time }));
 }
 
-// Hops from `from` to `to`, one cell at a time. `ended()` says the round is over, so stop.
+// Hops from `from` to `to`, one cell at a time. `cells` is every cell in strip order, and
+// `from` and `to` are places in that list. `ended()` says the round is over, so stop.
 export async function playHops(parts) {
   const { strip, cells, hopper, from, to, sfx, ended } = parts;
   const step = to > from ? 1 : -1;
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   // Many hops go faster, so a long run does not drag.
   const time = calm ? 40 : Math.max(200, Math.min(440, 2600 / Math.abs(to - from)));
-  const pitch = footOf(cells[2], strip).x - footOf(cells[1], strip).x; // from one cell to the next
+  const pitch = footOf(cells[1], strip).x - footOf(cells[0], strip).x; // from one cell to the next
 
   for (let at = from; at !== to; at += step) {
     if (ended()) return;

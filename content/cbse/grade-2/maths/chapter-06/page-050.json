@@ -1,0 +1,84 @@
+{
+  "page": 50,
+  "kind": "activity",
+  "title": "Garlands of ten",
+  "picture": "flower",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Each garland has ten flowers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many flowers altogether?",
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 2 } },
+              { "picture": "flower", "count": 6, "layout": "row" }
+            ],
+            "answer": 26,
+            "choices": [8, 26, 62],
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          },
+          {
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 4 } },
+              { "picture": "flower", "count": 1, "layout": "row" }
+            ],
+            "answer": 41,
+            "choices": [5, 14, 41],
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          },
+          {
+            "show": [{ "groups": { "of": "flower", "each": 10, "times": 3 } }],
+            "answer": 30,
+            "choices": [3, 13, 30],
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          },
+          {
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 4 } },
+              { "picture": "flower", "count": 7, "layout": "row" }
+            ],
+            "answer": 47,
+            "choices": [11, 47, 74],
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Garlands are tens. Loose flowers are ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one shows the same number?",
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 3 } },
+              { "picture": "flower", "count": 8, "layout": "row" }
+            ],
+            "options": [{ "text": "30 + 8" }, { "text": "80 + 3" }, { "text": "3 + 8" }],
+            "answer": 0,
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          },
+          {
+            "show": [
+              { "groups": { "of": "flower", "each": 10, "times": 2 } },
+              { "picture": "flower", "count": 9, "layout": "row" }
+            ],
+            "options": [{ "text": "9 + 2" }, { "text": "20 + 9" }, { "text": "90 + 2" }],
+            "answer": 1,
+            "hint": "Count the garlands in tens. Then add the loose flowers."
+          },
+          {
+            "say": "Which number is 40 + 5?",
+            "options": [{ "number": 54 }, { "number": 9 }, { "number": 45 }],
+            "answer": 2,
+            "hint": "Say the tens first. Then the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "String flowers or beads in tens. Count the strings in tens, then the loose ones."
+}

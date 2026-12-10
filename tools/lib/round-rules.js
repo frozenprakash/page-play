@@ -1,6 +1,8 @@
 // Rules about a round that go beyond its shape (its schema.json).
 // Each returns a list of problems, empty when the round is fine.
 
+import { makeMoreRules } from "./round-rules-more.js";
+
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 // Can `amount` be made by adding piece values, each used any number of times?
@@ -12,7 +14,7 @@ function canMake(amount, values) {
   return reach.has(amount);
 }
 
-export const ROUND_RULES = {
+const BASIC_RULES = {
   choose(round) {
     const answers = [].concat(round.answer);
     return answers.every((a) => a < (round.options?.length || 0)) ? [] : ["answer points past the last option"];
@@ -53,21 +55,25 @@ export const ROUND_RULES = {
   },
   sum(round) {
     const problems = [];
-    const result = round.op === "-" ? round.a - round.b : round.a + round.b;
-    if (result < 0 || result > 20) problems.push("the result must be 0 to 20");
-    const answer = round.find === "part" ? round.b : result;
+    const { a, b, op } = round;
+    const shown = typeof round.with === "object" ? "picture" : round.with || "numbers";
+    const result = op === "x" ? a * b : op === "-" ? a - b : a + b;
+    if (result < 0 || result > 100) problems.push("the result must be 0 to 100");
+    const answer = round.find === "part" ? b : result;
     if (!round.choices.includes(answer)) problems.push(`the answer ${answer} is not among the choices`);
-    if ((round.with === "fingers" || round.with === "dots") && (round.a > 10 || round.b > 10)) {
-      problems.push("fingers and dots show 10 at most");
+    if (op === "x") {
+      if (a < 1 || a > 10 || b < 1 || b > 10) problems.push("for x, a (the groups) and b (in each group) are 1 to 10");
+      if (!["numbers", "picture"].includes(shown)) problems.push('x is shown with a picture or "numbers"');
+      if (round.find === "part") problems.push('x has no "part" form');
+      if (round.as === "add" && a > 6) problems.push('"as": "add" writes b out a times, so a is 6 at most');
+      return problems;
     }
-    return problems;
-  },
-  hop(round) {
-    const upTo = round.upTo || 10;
-    const land = round.direction === "back" ? round.from - round.hops : round.from + round.hops;
-    const problems = [];
-    if (round.from > upTo) problems.push("from is past the end of the strip");
-    if (land < 1 || land > upTo) problems.push(`the hops land on ${land}, which is off the strip`);
+    if (round.as) problems.push('"as" goes with x');
+    if (round.with?.holder || round.with?.layout) problems.push("holder and layout go with x");
+    if ((shown === "fingers" || shown === "dots") && (a > 10 || b > 10)) problems.push("fingers and dots show 10 at most");
+    if (["picture", "beads", "tenframe"].includes(shown) && Math.max(a, b, result) > 20) {
+      problems.push(`${shown} shows 20 at most; use "bundles" or "numbers" for bigger sums`);
+    }
     return problems;
   },
   pattern(round) {
@@ -84,3 +90,9 @@ export const ROUND_RULES = {
     return [];
   },
 };
+
+// Every engine's rules. `pictures` is the set of picture names, for rounds that name pictures outside items.
+export function makeRoundRules(pictures) {
+  const { sumPictures, ...more } = makeMoreRules(pictures);
+  return { ...BASIC_RULES, ...more, sum: (round) => [...BASIC_RULES.sum(round), ...sumPictures(round)] };
+}

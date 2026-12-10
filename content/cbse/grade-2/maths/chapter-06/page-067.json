@@ -1,0 +1,68 @@
+{
+  "page": 67,
+  "kind": "activity",
+  "title": "Take away practice",
+  "picture": "rope",
+  "steps": [
+    {
+      "engine": "columns",
+      "say": "Sometimes you need to open a ten. Sometimes not.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away the ones first. Then take away the tens.",
+            "a": 53,
+            "b": 26,
+            "op": "-"
+          },
+          {
+            "a": 76,
+            "b": 39,
+            "op": "-"
+          },
+          {
+            "a": 58,
+            "b": 38,
+            "op": "-"
+          },
+          {
+            "a": 46,
+            "b": 46,
+            "op": "-"
+          },
+          {
+            "a": 82,
+            "b": 47,
+            "op": "-"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Rahul wants to skip the rope 20 times.",
+      "data": {
+        "rounds": [
+          {
+            "say": "He has done 13 skips. How many more?",
+            "a": 20,
+            "b": 13,
+            "op": "-",
+            "choices": [6, 7, 8],
+            "hint": "Count on from the smaller number to the bigger one."
+          },
+          {
+            "say": "Say it another way. 13 and how many make 20?",
+            "a": 13,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "choices": [6, 7, 8],
+            "hint": "Count on from the smaller number to the bigger one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Skip a rope together. Ask how many more skips are needed to reach 20."
+}

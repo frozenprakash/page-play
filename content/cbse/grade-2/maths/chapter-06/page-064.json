@@ -1,0 +1,13 @@
+{
+  "page": 64,
+  "kind": "listen",
+  "title": "Open a garland",
+  "picture": "bouquet",
+  "say": "Priya has 3 garlands and 5 loose flowers. Grandma needs 17 flowers for the puja. That is 1 garland and 7 loose ones. Priya has only 5 loose ones. What can she do?",
+  "talk": [
+    "How many flowers does Priya have in all?",
+    "Can she give 7 loose flowers right now?",
+    "What if she opens one garland?"
+  ],
+  "grownups": "String ten beads on a thread. Untie one string to get ten loose ones."
+}

@@ -1,0 +1,77 @@
+{
+  "page": 25,
+  "kind": "activity",
+  "title": "Skip and jump",
+  "picture": "frog",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Big hops jump over some numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count in twos. The frog is on 2. It makes 4 hops. Where does it land?",
+            "from": 2,
+            "hops": 4,
+            "by": 2,
+            "strip": [0, 20]
+          },
+          {
+            "say": "Count in threes. The frog is on 3. It makes 4 hops. Where does it land?",
+            "from": 3,
+            "hops": 4,
+            "by": 3,
+            "strip": [0, 21]
+          },
+          {
+            "say": "Count in fives. The frog is on 40. It makes 3 hops. Where does it land?",
+            "from": 40,
+            "hops": 3,
+            "by": 5,
+            "strip": [40, 75]
+          },
+          {
+            "say": "Count in tens. The frog is on 50. It makes 4 hops. Where does it land?",
+            "from": 50,
+            "hops": 4,
+            "by": 10,
+            "strip": [0, 100]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Each jump is the same size.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [2, 5, 8, null, 14, null, 20],
+            "tray": [10, 11, 16, 17],
+            "hint": "Find the jump between two numbers. Then jump on."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [35, 40, 45, null, 55, null],
+            "tray": [46, 50, 60, 65],
+            "hint": "Find the jump between two numbers. Then jump on."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [30, 40, null, 60, null, 80],
+            "tray": [50, 51, 70, 71],
+            "hint": "Find the jump between two numbers. Then jump on."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [12, 14, 16, null, null, 22],
+            "tray": [17, 18, 19, 20],
+            "hint": "Find the jump between two numbers. Then jump on."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk a number line on the floor. Jump along it in twos, then in fives."
+}

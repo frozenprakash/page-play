@@ -1,0 +1,101 @@
+/* chart: a board of number squares (or a month of dates), with a tick or a tray of numbers below. */
+
+/* The board is as big as the screen allows: as wide as the stage, and shorter when the stage is short.
+   Its squares are sized from the board, so a whole 1 to 100 chart still fits a phone. */
+.chart-area {
+  flex: 0 1 auto;
+  width: min(100%, calc(var(--columns) * (var(--most) + var(--gap))));
+  /* The shape of the board gives its height; --head is the room above the squares, counted in rows. */
+  aspect-ratio: var(--columns) / calc(var(--rows) + var(--head));
+  min-height: calc(var(--rows) * 20px + var(--extra));
+  container-type: size;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  --gap: 2px;
+  --most: 76px; /* the biggest a square may grow */
+  --extra: 0px; /* height taken by the month's name and the row of day names */
+  --head: 0;
+}
+.chart-area.is-month { --gap: 3px; --extra: 58px; --head: 1.3; }
+
+.chart-grid {
+  /* A square is as wide as the board allows, and no taller than it is wide. */
+  --cw: min(var(--most), calc((100cqw - (var(--columns) - 1) * var(--gap)) / var(--columns)));
+  --ch: min(var(--cw), calc((100cqh - var(--extra) - (var(--rows) - 1) * var(--gap)) / var(--rows)));
+  display: grid;
+  grid-template-columns: repeat(var(--columns), var(--cw));
+  grid-auto-rows: var(--ch);
+  gap: var(--gap);
+}
+
+.chart-cell {
+  min-width: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 28%, var(--paper));
+  border-radius: 6px;
+  background: var(--paper);
+  /* As big as the square allows: two figures fill most of its width. */
+  font-size: min(calc(var(--cw) * 0.58), calc(var(--ch) * 0.74));
+  font-weight: 800;
+  line-height: 1;
+  touch-action: manipulation;
+  transition: background 0.12s, border-color 0.12s, color 0.12s;
+}
+/* 100 has three figures, so it is written smaller. */
+.chart-cell.is-long { font-size: min(calc(var(--cw) * 0.44), calc(var(--ch) * 0.74)); }
+.chart-cell:active { transform: scale(0.94); }
+
+/* A picked square is filled in, so it is clear at a glance even when small. */
+.chart-cell.is-picked { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.chart-cell.is-right { border-color: var(--good); background: var(--good); color: var(--paper); }
+
+/* An empty square waiting for its number. The one to fill next pulses. */
+.chart-cell.is-gap { border-style: dashed; background: var(--bg); }
+.chart-cell.is-now {
+  border: 3px solid var(--accent);
+  animation: chart-pulse 1.2s ease-in-out infinite;
+}
+.chart-cell.is-filled { border: 2px solid var(--good); background: var(--good-bg); }
+@keyframes chart-pulse {
+  50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 35%, transparent); }
+}
+
+/* The calendar: the month's name, the days of the week, then the dates. Sunday's column is red. */
+.chart-month { flex: none; height: 30px; font-size: 22px; font-weight: 800; line-height: 30px; }
+.chart-area.is-month .chart-grid { grid-template-rows: 22px; }
+.chart-day {
+  grid-row: 1;
+  align-self: end;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 20px;
+  color: var(--muted);
+}
+.chart-day.is-sunday { color: var(--bad); }
+.chart-cell.is-sunday:not(.is-picked, .is-right) {
+  color: var(--bad);
+  border-color: color-mix(in srgb, var(--bad) 55%, var(--paper));
+  background: color-mix(in srgb, var(--bad) 9%, var(--paper));
+}
+
+/* The tick, and the tray of numbers. */
+.chart-check { flex: none; min-width: 130px; font-size: 32px; line-height: 1; }
+/* The tray is laid out in even lines (three and three, not five and one). */
+.chart-tray { flex: none; display: grid; grid-template-columns: repeat(var(--per-line), 60px); justify-content: center; gap: 8px; }
+.chart-tile {
+  width: 60px;
+  height: 60px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}
+.chart-tile.is-long { font-size: 24px; }
+.chart-tile.is-used { visibility: hidden; }

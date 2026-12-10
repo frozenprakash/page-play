@@ -1,0 +1,75 @@
+{
+  "page": 3,
+  "kind": "activity",
+  "title": "Packed in tens",
+  "picture": "box",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "The seller puts ten mangoes in each box.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many in each box?",
+            "show": [{ "groups": { "of": "mango", "each": 10, "times": 8, "holder": "box" } }],
+            "answer": 10,
+            "choices": [5, 8, 10],
+            "hint": "Count the mangoes in one box."
+          },
+          {
+            "say": "How many altogether?",
+            "show": [{ "groups": { "of": "mango", "each": 10, "times": 8, "holder": "box" } }],
+            "answer": 80,
+            "choices": [8, 18, 80],
+            "hint": "Count in tens: 10, 20, 30, and on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Pack the mangoes. Ten go in each box.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 25 mangoes.",
+            "target": 25,
+            "pieces": [
+              { "item": { "groups": { "of": "mango", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "mango" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 43 mangoes.",
+            "target": 43,
+            "pieces": [
+              { "item": { "groups": { "of": "mango", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "mango" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 35 mangoes.",
+            "target": 35,
+            "pieces": [
+              { "item": { "groups": { "of": "mango", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "mango" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          },
+          {
+            "say": "Make 58 mangoes.",
+            "target": 58,
+            "pieces": [
+              { "item": { "groups": { "of": "mango", "each": 10, "times": 1, "holder": "box" } }, "value": 10 },
+              { "item": { "picture": "mango" }, "value": 1 }
+            ],
+            "hint": "Take a box for each ten. Then add the loose ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Look for things sold in packs of ten, like eggs or pencils. Count them in tens."
+}

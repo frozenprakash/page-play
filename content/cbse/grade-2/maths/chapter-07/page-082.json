@@ -1,0 +1,87 @@
+{
+  "page": 82,
+  "kind": "activity",
+  "title": "How much water?",
+  "picture": "bottle",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Some things hold more water than others.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which holds more water?",
+            "options": [{ "picture": "bucket" }, { "picture": "cup" }],
+            "answer": 0,
+            "hint": "Think of filling each one. Which takes more water?"
+          },
+          {
+            "options": [{ "picture": "glass" }, { "picture": "jug" }],
+            "answer": 1,
+            "hint": "Think of filling each one. Which takes more water?"
+          },
+          {
+            "say": "Which holds less water?",
+            "options": [{ "picture": "bathtub" }, { "picture": "tea-cup" }],
+            "answer": 1,
+            "hint": "Think of filling each one. Which takes less water?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Pour glass after glass until it is full.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many glasses fill the bottle?",
+            "show": [{ "picture": "bottle" }, { "picture": "glass", "count": 4, "layout": "row" }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Touch each glass as you count."
+          },
+          {
+            "say": "How many glasses fill the jug?",
+            "show": [{ "picture": "jug" }, { "picture": "glass", "count": 6, "layout": "row" }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Touch each glass as you count."
+          },
+          {
+            "say": "How many cups fill the pot?",
+            "show": [{ "picture": "big-pot" }, { "picture": "cup", "count": 9 }],
+            "answer": 9,
+            "choices": [8, 9, 10],
+            "hint": "Touch each cup as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "A bigger one holds more water.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which bottle holds the most?",
+            "options": [
+              { "picture": "bottle", "scale": 1 },
+              { "picture": "bottle", "scale": 1.8 },
+              { "picture": "bottle", "scale": 0.7 }
+            ],
+            "answer": 1,
+            "hint": "The biggest one holds the most."
+          },
+          {
+            "say": "Which holds the least?",
+            "options": [{ "picture": "bucket" }, { "picture": "tea-cup" }, { "picture": "jug" }],
+            "answer": 1,
+            "hint": "Think of filling each one. Which takes less water?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count how many glasses of water fill each bottle at home. Give the water to the plants after."
+}

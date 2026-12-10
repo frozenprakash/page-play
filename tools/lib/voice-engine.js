@@ -30,7 +30,14 @@ function run(command, args) {
 // How a line should be read aloud. A sum card such as "9 - 2" is shown with
 // signs but must be spoken with words, or the voice may skip the sign.
 export function readAloud(text) {
-  return text.replace(/(\d)\s*\+\s*(?=\d)/g, "$1 plus ").replace(/(\d)\s*-\s*(?=\d)/g, "$1 minus ");
+  const part = "(\\d|\\?)"; // a number, or the "?" that stands for the missing one
+  const sign = (marks, word) => [new RegExp(`${part}\\s*[${marks}]\\s*(?=\\d|\\?)`, "g"), `$1 ${word} `];
+  return text
+    .replace(...sign("+", "plus"))
+    .replace(...sign("\\-−", "minus"))
+    .replace(...sign("×", "times"))
+    .replace(/\s*=\s*/g, " equals ")
+    .replace(/(^|\s)\?(?=\s|$)/g, "$1what");
 }
 
 // Speaks each { text, file } job and saves it as an MP3 at job.file.

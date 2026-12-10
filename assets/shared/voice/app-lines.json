@@ -20,7 +20,22 @@
     "Which one comes next?",
     "Well done!",
     "Great work!",
-    "You did it!"
+    "You did it!",
+    "Look at the numbers next to the empty box. Which number goes here?",
+    "Count each kind again. Then fix the chart.",
+    "There are not enough ones. Open a ten first.",
+    "Add the ones first.",
+    "Take away the ones first.",
+    "Now add the tens.",
+    "Now take away the tens.",
+    "Do not forget the one you carried.",
+    "You opened a ten. There is one ten less now.",
+    "How many does each one get?",
+    "How many groups did you make?",
+    "They do not all have the same. Take one back and give it to another.",
+    "Look at just one of them. Count what it has.",
+    "Count the groups, not the things in them.",
+    "The short hand shows the hour. Tap that number."
   ],
   "numbersUpTo": 100
 }

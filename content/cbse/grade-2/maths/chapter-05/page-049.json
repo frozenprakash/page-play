@@ -1,0 +1,17 @@
+{
+  "page": 49,
+  "kind": "together",
+  "title": "Fold and find lines",
+  "picture": "paper",
+  "say": "Let us fold paper and find the lines it makes.",
+  "need": ["Two sheets of paper", "A red and a blue crayon", "A friend or a grown-up"],
+  "do": [
+    "Fold the paper in half. Press hard. Open it.",
+    "The line left behind is a crease.",
+    "Fold it again and again in new ways.",
+    "Colour the straight creases red and the slanting ones blue.",
+    "Count your creases. Who made more, you or your friend?",
+    "Can you fold the paper to make a curved line?"
+  ],
+  "grownups": "Show a Warli or Madhubani painting. Hunt for its straight and curved lines."
+}

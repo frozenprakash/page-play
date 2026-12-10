@@ -1,0 +1,121 @@
+/* share: a pile of things on top; under it the holders they are shared onto, or the groups made. */
+
+/* The top of the stage: the pile, and later the number buttons in its place. */
+.share-top {
+  flex: 3 1 0;
+  min-height: 96px;
+  max-height: 150px;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+}
+.share-pile {
+  flex: 1;
+  min-width: 0;
+  padding: 6px;
+  display: grid;
+  place-content: center;
+  border: 3px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+/* When the pile is a button (making groups) it looks like one. */
+button.share-pile {
+  border: 3px solid color-mix(in srgb, var(--accent) 55%, var(--paper));
+  background: color-mix(in srgb, var(--accent) 8%, var(--paper));
+  touch-action: manipulation;
+}
+button.share-pile:active { transform: scale(0.98); }
+
+/* One thing. Whatever holds it sets --bit, its size, and --columns, how many go in a row (see fit.js). */
+.share-bits { display: grid; grid-template-columns: repeat(var(--columns, 10), var(--bit, 24px)); }
+.share-bit {
+  position: relative;
+  z-index: 1; /* a thing flying to its place passes over the cards */
+  width: var(--bit, 24px);
+  height: var(--bit, 24px);
+  padding: 1px;
+  pointer-events: none;
+}
+.share-bit.is-gone { visibility: hidden; }
+
+/* The cards: one for each holder or group. */
+.share-holders {
+  flex: 7 1 0;
+  min-height: 0;
+  max-height: 250px;
+  width: 100%;
+  max-width: 520px;
+  display: grid;
+  grid-template-columns: repeat(var(--across, 3), minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 8px;
+  --holder: 80px;
+}
+.share-holders[data-across="4"] { --holder: 60px; }
+.share-holders[data-rows="2"] { max-height: 400px; --holder: 56px; }
+.share-card {
+  min-width: 0;
+  min-height: 0;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  transition: border-color 0.15s, background 0.15s;
+}
+/* A group that has not been made yet keeps its place but is not seen. */
+.share-card.is-waiting { visibility: hidden; }
+.share-holders.is-locked { pointer-events: none; }
+.share-holders.is-locked .share-card { border-color: var(--good); background: var(--good-bg); }
+
+/* The things on a card pile up from the bottom, as if resting on the holder. */
+.share-things {
+  flex: 1 1 0;
+  min-height: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border: 0;
+  background: none;
+  touch-action: manipulation;
+}
+.share-stack {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  width: calc(var(--columns, 3) * var(--bit, 24px) + 0.5px);
+}
+
+/* The holder: a picture, or a plain plate when the page names none. */
+.share-holder {
+  flex: none;
+  width: 100%;
+  height: var(--holder);
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: none;
+  touch-action: manipulation;
+  transition: transform 0.1s;
+}
+button.share-holder:active { transform: scale(0.92); }
+.share-holder .pic { width: auto; max-width: 100%; height: var(--holder); object-fit: contain; }
+.share-dish {
+  width: min(86%, 120px);
+  height: 46%;
+  border: 3px solid var(--muted);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--muted) 14%, var(--paper));
+}
+
+.share-nudged { animation: shake 0.35s; }
+
+/* The question: a button to hear it again, and three numbers. */
+.share-ask { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.share-again { width: 52px; height: 52px; }
+.share-answer { width: 68px; height: 68px; font-size: 36px; font-weight: 800; line-height: 1; }

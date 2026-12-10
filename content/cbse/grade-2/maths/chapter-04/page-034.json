@@ -1,0 +1,87 @@
+{
+  "page": 34,
+  "kind": "activity",
+  "title": "Draw round it",
+  "picture": "pencil",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Stand it on paper. Draw round it with a pencil.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which shape do you get?",
+            "show": [{ "solid": "cylinder", "tint": "yellow" }],
+            "options": [{ "shape": "circle" }, { "shape": "square" }, { "shape": "triangle" }],
+            "answer": 0,
+            "hint": "Look at the flat side that sits on the paper."
+          },
+          {
+            "show": [{ "solid": "cube", "tint": "green" }],
+            "options": [{ "shape": "circle" }, { "shape": "triangle" }, { "shape": "square" }],
+            "answer": 2,
+            "hint": "Look at the flat side that sits on the paper."
+          },
+          {
+            "show": [{ "picture": "book" }],
+            "options": [{ "shape": "rectangle" }, { "shape": "circle" }, { "shape": "triangle" }],
+            "answer": 0,
+            "hint": "Look at the flat side that sits on the paper."
+          },
+          {
+            "show": [{ "solid": "cone", "tint": "red" }],
+            "options": [{ "shape": "triangle" }, { "shape": "circle" }, { "shape": "square" }],
+            "answer": 1,
+            "hint": "Look at the flat side that sits on the paper."
+          },
+          {
+            "show": [{ "picture": "coin" }],
+            "options": [{ "shape": "square" }, { "shape": "circle" }, { "shape": "rectangle" }],
+            "answer": 1,
+            "hint": "Look at the flat side that sits on the paper."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Some things draw a circle. Some draw a rectangle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Does it draw a circle or a rectangle?",
+            "bins": [
+              { "label": "Circle", "picture": "red-circle" },
+              { "label": "Rectangle", "picture": "door" }
+            ],
+            "items": [
+              { "item": { "picture": "coin" }, "bin": 0 },
+              { "item": { "picture": "phone" }, "bin": 1 },
+              { "item": { "picture": "biscuit" }, "bin": 0 },
+              { "item": { "picture": "notebook" }, "bin": 1 },
+              { "item": { "picture": "disc" }, "bin": 0 },
+              { "item": { "picture": "envelope" }, "bin": 1 }
+            ],
+            "hint": "Look at the flat side that sits on the paper."
+          },
+          {
+            "bins": [
+              { "label": "Circle", "picture": "red-circle" },
+              { "label": "Rectangle", "picture": "door" }
+            ],
+            "items": [
+              { "item": { "picture": "wheel" }, "bin": 0 },
+              { "item": { "picture": "book" }, "bin": 1 },
+              { "item": { "picture": "button" }, "bin": 0 },
+              { "item": { "picture": "paper" }, "bin": 1 },
+              { "item": { "clock": 3 }, "bin": 0 },
+              { "item": { "picture": "ticket" }, "bin": 1 }
+            ],
+            "hint": "Look at the flat side that sits on the paper."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw round a bottle cap, an eraser and a matchbox. Talk about each outline."
+}
