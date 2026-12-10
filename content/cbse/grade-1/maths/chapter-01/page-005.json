@@ -1,0 +1,114 @@
+{
+  "page": 5,
+  "kind": "activity",
+  "title": "Find the right place",
+  "picture": "tree",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Find everything that is outside.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap everything that is outside.",
+            "items": [
+              { "scene": { "thing": "goat", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "goat", "where": "inside", "place": "house" } },
+              { "scene": { "thing": "pencil", "where": "inside", "place": "box" } },
+              { "scene": { "thing": "pencil", "where": "outside", "place": "box" } }
+            ],
+            "answer": [0, 3],
+            "layout": "grid",
+            "hint": "Outside means it is not in the thing. It is next to it."
+          },
+          {
+            "say": "Tap everything that is outside.",
+            "items": [
+              { "scene": { "thing": "hen", "where": "inside", "place": "basket" } },
+              { "scene": { "thing": "cow", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "orange", "where": "outside", "place": "basket" } },
+              { "scene": { "thing": "baby", "where": "inside", "place": "house" } },
+              { "scene": { "thing": "sock", "where": "outside", "place": "bucket" } }
+            ],
+            "answer": [1, 2, 4],
+            "layout": "grid",
+            "hint": "Three pictures show something outside. Find all three."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "On or under? Tap the right picture.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the book on the bed.",
+            "options": [
+              { "scene": { "thing": "book", "where": "under", "place": "bed" } },
+              { "scene": { "thing": "book", "where": "on", "place": "bed" } }
+            ],
+            "answer": 1,
+            "hint": "On means on top. The book lies on the bed."
+          },
+          {
+            "say": "Tap the dog under the chair.",
+            "options": [
+              { "scene": { "thing": "dog", "where": "under", "place": "chair" } },
+              { "scene": { "thing": "dog", "where": "on", "place": "chair" } }
+            ],
+            "answer": 0,
+            "hint": "Under means below the seat, near the floor."
+          },
+          {
+            "say": "Tap the mouse under the car.",
+            "options": [
+              { "scene": { "thing": "mouse", "where": "on", "place": "car" } },
+              { "scene": { "thing": "mouse", "where": "under", "place": "car" } },
+              { "scene": { "thing": "mouse", "where": "inside", "place": "car" } }
+            ],
+            "answer": 1,
+            "hint": "Under means below the car, near the wheels."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Above or below? Look carefully.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the kite above the tree.",
+            "options": [
+              { "scene": { "thing": "kite", "where": "above", "place": "tree" } },
+              { "scene": { "thing": "kite", "where": "below", "place": "tree" } }
+            ],
+            "answer": 0,
+            "hint": "Above means higher up. Look for the kite over the tree."
+          },
+          {
+            "say": "Tap the butterfly below the basket.",
+            "options": [
+              { "scene": { "thing": "butterfly", "where": "above", "place": "basket" } },
+              { "scene": { "thing": "butterfly", "where": "below", "place": "basket" } }
+            ],
+            "answer": 1,
+            "hint": "Below means lower down. Look under the basket."
+          },
+          {
+            "say": "Tap the bird above the house.",
+            "options": [
+              { "scene": { "thing": "bird", "where": "on", "place": "house" } },
+              { "scene": { "thing": "bird", "where": "below", "place": "house" } },
+              { "scene": { "thing": "bird", "where": "above", "place": "house" } }
+            ],
+            "answer": 2,
+            "hint": "On touches the roof. Above is higher, up in the air."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw a house together. Ask your child to add a sun above it and grass below it."
+}

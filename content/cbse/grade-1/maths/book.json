@@ -1,0 +1,14 @@
+{
+  "title": "Maths",
+  "grade": 1,
+  "colour": "#3a86ff",
+  "picture": "mango",
+  "follows": "Joyful Mathematics, Class 1 (NCERT)",
+  "firstPage": 1,
+  "lastPage": 32,
+  "chapters": [
+    { "folder": "chapter-01", "title": "Where is it?", "picture": "cat", "colour": "#e85d04", "pages": [1, 9] },
+    { "folder": "chapter-02", "title": "Long and round", "picture": "ball", "colour": "#2a9d8f", "pages": [10, 17] },
+    { "folder": "chapter-03", "title": "Numbers 1 to 9", "picture": "mango", "colour": "#8338ec", "pages": [18, 32] }
+  ]
+}

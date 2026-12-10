@@ -1,0 +1,109 @@
+{
+  "page": 3,
+  "kind": "activity",
+  "title": "On, under, inside, outside",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Listen to the words. Then tap the right picture.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the ball on the chair.",
+            "options": [
+              { "scene": { "thing": "ball", "where": "on", "place": "chair" } },
+              { "scene": { "thing": "ball", "where": "under", "place": "chair" } }
+            ],
+            "answer": 0,
+            "hint": "On means sitting on top. Look for the ball on the seat."
+          },
+          {
+            "say": "Tap the shoe under the bed.",
+            "options": [
+              { "scene": { "thing": "shoe", "where": "on", "place": "bed" } },
+              { "scene": { "thing": "shoe", "where": "under", "place": "bed" } }
+            ],
+            "answer": 1,
+            "hint": "Under means down below it. Look below the bed."
+          },
+          {
+            "say": "Tap the apple inside the basket.",
+            "options": [
+              { "scene": { "thing": "apple", "where": "inside", "place": "basket" } },
+              { "scene": { "thing": "apple", "where": "outside", "place": "basket" } }
+            ],
+            "answer": 0,
+            "hint": "Inside means in it. The basket holds the apple."
+          },
+          {
+            "say": "Tap the hen outside the house.",
+            "options": [
+              { "scene": { "thing": "hen", "where": "inside", "place": "house" } },
+              { "scene": { "thing": "hen", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "hen", "where": "on", "place": "house" } }
+            ],
+            "answer": 1,
+            "hint": "Outside means not in the house. The hen is next to it."
+          },
+          {
+            "say": "Tap the monkey on the box.",
+            "options": [
+              { "scene": { "thing": "monkey", "where": "inside", "place": "box" } },
+              { "scene": { "thing": "monkey", "where": "on", "place": "box" } },
+              { "scene": { "thing": "monkey", "where": "outside", "place": "box" } }
+            ],
+            "answer": 1,
+            "hint": "On means sitting on top of the box."
+          },
+          {
+            "say": "Tap the frog inside the bucket.",
+            "options": [
+              { "scene": { "thing": "frog", "where": "on", "place": "bucket" } },
+              { "scene": { "thing": "frog", "where": "outside", "place": "bucket" } },
+              { "scene": { "thing": "frog", "where": "inside", "place": "bucket" } }
+            ],
+            "answer": 2,
+            "hint": "Inside means in it. Find the frog sitting in the bucket."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now think about where things happen.",
+      "data": {
+        "rounds": [
+          {
+            "say": "It is raining. Where do you stay dry?",
+            "options": [
+              { "scene": { "thing": "girl", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "girl", "where": "inside", "place": "house" } }
+            ],
+            "answer": 1,
+            "hint": "Inside the house, the roof keeps the rain away."
+          },
+          {
+            "say": "Where do we fly a kite?",
+            "options": [
+              { "scene": { "thing": "boy", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "boy", "where": "inside", "place": "house" } }
+            ],
+            "answer": 0,
+            "hint": "A kite needs the open sky. We fly it outside."
+          },
+          {
+            "say": "Where do your books go for school?",
+            "options": [
+              { "scene": { "thing": "book", "where": "inside", "place": "school-bag" } },
+              { "scene": { "thing": "book", "where": "outside", "place": "school-bag" } }
+            ],
+            "answer": 0,
+            "hint": "Books go inside the bag, so they do not fall out."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hide a toy and give clues like \"under the table\". Then let your child hide it."
+}

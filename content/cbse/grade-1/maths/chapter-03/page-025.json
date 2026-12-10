@@ -1,0 +1,108 @@
+{
+  "page": 25,
+  "kind": "activity",
+  "title": "One, two, three",
+  "picture": "auto",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count the things. Tap the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many autos?",
+            "show": [{ "picture": "auto", "count": 1 }],
+            "answer": 1,
+            "choices": [1, 2, 3],
+            "hint": "Look again. There is only one auto."
+          },
+          {
+            "say": "How many drums?",
+            "show": [{ "picture": "drum", "count": 2 }],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "Touch each drum as you count."
+          },
+          {
+            "say": "How many coconuts?",
+            "show": [{ "picture": "coconut", "count": 3 }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Count slowly. One, two, three."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Find the groups of one, two and three.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every group that has just one.",
+            "items": [
+              { "picture": "bus", "count": 1 },
+              { "picture": "cup", "count": 2 },
+              { "picture": "bell", "count": 1 },
+              { "picture": "key", "count": 3 }
+            ],
+            "answer": [0, 2],
+            "layout": "grid",
+            "hint": "Some groups have two or three. Find the ones with one."
+          },
+          {
+            "say": "Tap every group that has two.",
+            "items": [
+              { "picture": "sock", "count": 2 },
+              { "picture": "hat", "count": 3 },
+              { "picture": "cow", "count": 1 },
+              { "picture": "shoe", "count": 2 }
+            ],
+            "answer": [0, 3],
+            "layout": "grid",
+            "hint": "Count each group. Two groups have two things."
+          },
+          {
+            "say": "Tap every group that has three.",
+            "items": [
+              { "picture": "leaf", "count": 2 },
+              { "picture": "egg", "count": 3 },
+              { "picture": "brinjal", "count": 3 },
+              { "picture": "pot", "count": 1 }
+            ],
+            "answer": [1, 2],
+            "layout": "grid",
+            "hint": "Count each group. Look for one, two, three."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Now write the numbers with your finger.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Trace the number one.",
+            "glyph": "1",
+            "show": [{ "picture": "auto", "count": 1 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number two.",
+            "glyph": "2",
+            "show": [{ "picture": "drum", "count": 2 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number three.",
+            "glyph": "3",
+            "show": [{ "picture": "coconut", "count": 3 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Let your child write 1, 2 and 3 with a finger on a plate of flour."
+}

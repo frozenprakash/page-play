@@ -1,0 +1,107 @@
+{
+  "page": 26,
+  "kind": "activity",
+  "title": "Four, five, six",
+  "picture": "butterfly",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count the things. Tap the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many butterflies?",
+            "show": [{ "picture": "butterfly", "count": 4 }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Touch each butterfly as you count."
+          },
+          {
+            "say": "How many chillies?",
+            "show": [{ "picture": "chilli", "count": 5 }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Count slowly. Do not count any chilli twice."
+          },
+          {
+            "say": "How many buckets?",
+            "show": [{ "picture": "bucket", "count": 6 }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count again. Say one number for each bucket."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Find four, five and six.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every group that has four.",
+            "items": [
+              { "picture": "wheel", "count": 4 },
+              { "picture": "ladybird", "count": 5 },
+              { "picture": "lemon", "count": 4 }
+            ],
+            "answer": [0, 2],
+            "layout": "grid",
+            "hint": "Count each group. Two groups have four things."
+          },
+          {
+            "say": "Tap everything that shows five.",
+            "items": [
+              { "picture": "candle", "count": 5 },
+              { "fingers": 5 },
+              { "picture": "onion", "count": 6 },
+              { "dots": 4 }
+            ],
+            "answer": [0, 1],
+            "layout": "grid",
+            "hint": "Count the candles, fingers, onions and dots. Find five."
+          },
+          {
+            "say": "Tap everything that shows six.",
+            "items": [
+              { "dots": 6 },
+              { "picture": "spoon", "count": 5 },
+              { "fingers": 6 },
+              { "picture": "rose", "count": 6 }
+            ],
+            "answer": [0, 2, 3],
+            "layout": "grid",
+            "hint": "Count each card. Three of them show six."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Now write the numbers with your finger.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Trace the number four.",
+            "glyph": "4",
+            "show": [{ "picture": "butterfly", "count": 4 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number five.",
+            "glyph": "5",
+            "show": [{ "picture": "chilli", "count": 5 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number six.",
+            "glyph": "6",
+            "show": [{ "picture": "bucket", "count": 6 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw a big 4, 5 or 6 on your child's back and let them guess it."
+}

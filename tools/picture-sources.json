@@ -1,0 +1,50 @@
+{
+  "source": "https://raw.githubusercontent.com/googlefonts/noto-emoji/main/2D/svg/emoji_u{code}.svg",
+  "pictures": {
+    "cat": "1f408", "dog": "1f415", "bird": "1f426", "parrot": "1f99c", "squirrel": "1f43f", "monkey": "1f412",
+    "elephant": "1f418", "cow": "1f404", "sheep": "1f411", "goat": "1f410", "horse": "1f40e", "hen": "1f414",
+    "chick": "1f425", "duck": "1f986", "fish": "1f41f", "frog": "1f438", "butterfly": "1f98b", "bee": "1f41d",
+    "ant": "1f41c", "snail": "1f40c", "rabbit": "1f407", "bear": "1f43b", "tiger": "1f405", "mouse": "1f401",
+    "turtle": "1f422", "peacock": "1f99a", "owl": "1f989", "ladybird": "1f41e",
+
+    "mango": "1f96d", "apple": "1f34e", "banana": "1f34c", "orange": "1f34a", "grapes": "1f347",
+    "watermelon": "1f349", "lemon": "1f34b", "pineapple": "1f34d", "strawberry": "1f353", "cherries": "1f352",
+    "coconut": "1f965", "carrot": "1f955", "tomato": "1f345", "brinjal": "1f346", "potato": "1f954",
+    "corn": "1f33d", "onion": "1f9c5", "chilli": "1f336", "cucumber": "1f952",
+
+    "roti": "1fad3", "rice": "1f35a", "cake": "1f382", "ice-cream": "1f366", "biscuit": "1f36a",
+    "sweet": "1f36c", "milk": "1f95b", "bread": "1f35e", "egg": "1f95a",
+
+    "ball": "26bd", "basketball": "1f3c0", "tennis-ball": "1f94e", "bat": "1f3cf", "balloon": "1f388",
+    "kite": "1fa81", "drum": "1f941", "book": "1f4d5", "open-book": "1f4d6", "pencil": "270f",
+    "crayon": "1f58d", "school-bag": "1f392", "cup": "1f964", "tea-cup": "1f375", "spoon": "1f944",
+    "plate": "1f37d", "box": "1f4e6", "gift": "1f381", "basket": "1f9fa", "bucket": "1faa3",
+    "chair": "1fa91", "bed": "1f6cf", "door": "1f6aa", "hat": "1f452", "cap": "1f9e2",
+    "party-hat": "1f973", "candle": "1f56f", "umbrella": "2602", "clock": "1f570", "key": "1f511",
+    "bell": "1f514", "lamp": "1fa94", "scissors": "2702", "coin": "1fa99", "dice": "1f3b2",
+    "brick": "1f9f1", "battery": "1f50b", "paper-roll": "1f9fb", "tin": "1f96b", "wheel": "1f6de",
+    "log": "1fab5", "ring": "1f48d", "teddy": "1f9f8", "yo-yo": "1fa80", "puzzle": "1f9e9",
+    "magnet": "1f9f2", "broom": "1f9f9", "soap": "1f9fc", "comb": "1faae", "shoe": "1f45f",
+    "sock": "1f9e6", "shirt": "1f455", "glasses": "1f453", "ladder": "1fa9c", "window": "1fa9f",
+    "bottle": "1f9f4", "jar": "1fad9", "pot": "1f372", "ruler": "1f4cf", "paintbrush": "1f58c",
+
+    "star": "2b50", "sun": "2600", "moon": "1f319", "cloud": "2601", "rainbow": "1f308",
+    "flower": "1f33c", "lotus": "1fab7", "rose": "1f339", "sunflower": "1f33b", "tree": "1f333",
+    "leaf": "1f343", "mushroom": "1f344", "stone": "1faa8", "shell": "1f41a", "nest": "1faba",
+
+    "house": "1f3e0", "car": "1f697", "bus": "1f68c", "engine": "1f682", "bogie": "1f683",
+    "boat": "26f5", "cycle": "1f6b2", "plane": "2708", "auto": "1f6fa", "rocket": "1f680",
+    "tractor": "1f69c", "truck": "1f69a",
+
+    "boy": "1f466", "girl": "1f467", "baby": "1f476", "grandmother": "1f475", "grandfather": "1f474",
+
+    "red-circle": "1f534", "blue-circle": "1f535", "green-circle": "1f7e2", "yellow-circle": "1f7e1",
+    "orange-circle": "1f7e0", "red-square": "1f7e5", "blue-square": "1f7e6", "green-square": "1f7e9",
+    "yellow-square": "1f7e8", "red-triangle": "1f53a", "blue-diamond": "1f537", "heart": "2764",
+
+    "melon": "1f348", "plain-ball": "1f3d0", "marble": "1f52e", "slide": "1f6dd", "dustbin": "1f5d1",
+    "cupboard": "1f5c4", "flag": "1f6a9", "juice-box": "1f9c3", "ice-cube": "1f9ca", "thread": "1f9f5",
+    "wool": "1f9f6", "disc": "1f4bf", "doughnut": "1f369", "party-popper": "1f389", "hand": "1f590",
+    "child": "1f9d2", "family": "1f46a"
+  }
+}

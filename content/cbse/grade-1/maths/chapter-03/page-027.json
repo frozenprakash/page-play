@@ -1,0 +1,103 @@
+{
+  "page": 27,
+  "kind": "activity",
+  "title": "Seven, eight, nine",
+  "picture": "rainbow",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count the things. Tap the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many turtles?",
+            "show": [{ "picture": "turtle", "count": 7 }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each turtle as you count."
+          },
+          {
+            "say": "How many bricks?",
+            "show": [{ "picture": "brick", "count": 8 }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Count slowly. Say one number for each brick."
+          },
+          {
+            "say": "How many bells?",
+            "show": [{ "picture": "bell", "count": 9 }],
+            "answer": 9,
+            "choices": [7, 8, 9],
+            "hint": "Count row by row. Do not miss any bell."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Find seven, eight and nine.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap everything that shows seven.",
+            "items": [{ "fingers": 7 }, { "dots": 6 }, { "picture": "carrot", "count": 7 }],
+            "answer": [0, 2],
+            "layout": "grid",
+            "hint": "Count the fingers, dots and carrots. Two cards show seven."
+          },
+          {
+            "say": "Tap everything that shows eight.",
+            "items": [
+              { "dots": 8 },
+              { "picture": "mushroom", "count": 8 },
+              { "fingers": 9 },
+              { "fingers": 8 }
+            ],
+            "answer": [0, 1, 3],
+            "layout": "grid",
+            "hint": "Count each card. Three of them show eight."
+          },
+          {
+            "say": "Tap everything that shows nine.",
+            "items": [
+              { "picture": "coin", "count": 8 },
+              { "fingers": 9 },
+              { "dots": 9 },
+              { "picture": "egg", "count": 9 }
+            ],
+            "answer": [1, 2, 3],
+            "layout": "grid",
+            "hint": "Count each card. Three of them show nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Now write the numbers with your finger.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Trace the number seven.",
+            "glyph": "7",
+            "show": [{ "picture": "turtle", "count": 7 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number eight.",
+            "glyph": "8",
+            "show": [{ "picture": "brick", "count": 8 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Trace the number nine.",
+            "glyph": "9",
+            "show": [{ "picture": "bell", "count": 9 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Look for 7, 8 and 9 on a clock, a calendar or a phone."
+}

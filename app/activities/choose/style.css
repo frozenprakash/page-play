@@ -1,0 +1,22 @@
+/* choose: the thing being asked about sits above the options. */
+
+.choose-show {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 70%, transparent);
+  --item-size: 110px;
+}
+.choose-show .item { width: auto; min-width: 90px; max-width: 46%; }
+.choose-show .scene { width: clamp(96px, 18dvh, 150px); }
+.choose-show .item > .pic { width: clamp(64px, 14dvh, 110px); }
+
+.choose-options { --item-size: 124px; --pic-size: 48px; }
+.choose-options .tile { min-height: clamp(92px, 19dvh, 150px); }
+.choose-options .scene { width: min(100%, 150px); }
+.choose-options .item > .pic { max-height: clamp(70px, 16dvh, 124px); width: auto; max-width: 100%; }

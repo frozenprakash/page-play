@@ -1,0 +1,74 @@
+{
+  "page": 13,
+  "kind": "activity",
+  "title": "Find the same shape",
+  "picture": "tin",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the thing on top. Find one shaped like it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is shaped like the ice cream?",
+            "show": [ { "picture": "ice-cream" } ],
+            "options": [ { "picture": "carrot" }, { "picture": "coin" }, { "picture": "box" } ],
+            "answer": 0,
+            "hint": "It is wide at one end and pointed at the other."
+          },
+          {
+            "say": "Which one is shaped like the tin?",
+            "show": [ { "picture": "tin" } ],
+            "options": [ { "picture": "orange" }, { "picture": "book" }, { "picture": "paper-roll" }, { "picture": "carrot" } ],
+            "answer": 2,
+            "hint": "A tin has a round side and two flat ends."
+          },
+          {
+            "say": "Which one is shaped like the soap?",
+            "show": [ { "picture": "soap" } ],
+            "options": [ { "picture": "tennis-ball" }, { "picture": "book" }, { "picture": "candle" }, { "picture": "roti" } ],
+            "answer": 1,
+            "hint": "Soap has flat sides and corners, like a box."
+          },
+          {
+            "say": "Which one is shaped like the dice?",
+            "show": [ { "picture": "dice" } ],
+            "options": [ { "picture": "gift" }, { "picture": "wheel" }, { "picture": "tin" }, { "picture": "ice-cream" } ],
+            "answer": 0,
+            "hint": "A dice has flat sides and corners all around."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now find every thing with that shape.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap all the things shaped like a ball.",
+            "items": [ { "picture": "box" }, { "picture": "orange" }, { "picture": "tomato" }, { "picture": "pencil" }, { "picture": "tin" }, { "picture": "basketball" } ],
+            "answer": [1, 2, 5],
+            "layout": "grid",
+            "hint": "Three of these are round all over. Find all three."
+          },
+          {
+            "say": "Tap all the things shaped like a box.",
+            "items": [ { "picture": "dice" }, { "picture": "coin" }, { "picture": "carrot" }, { "picture": "gift" }, { "picture": "book" }, { "picture": "tennis-ball" } ],
+            "answer": [0, 3, 4],
+            "layout": "grid",
+            "hint": "Look for flat sides and corners. There are three."
+          },
+          {
+            "say": "Tap all the things shaped like a tin.",
+            "items": [ { "picture": "drum" }, { "picture": "soap" }, { "picture": "orange" }, { "picture": "paper-roll" }, { "picture": "dice" }, { "picture": "log" } ],
+            "answer": [0, 3, 5],
+            "layout": "grid",
+            "hint": "Look for a round side and two flat ends. There are three."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Collect empty boxes, tins and bottles. Build anything you like and talk about the shapes."
+}

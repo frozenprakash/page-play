@@ -1,0 +1,52 @@
+/* Looks for the book viewer. book.js adds this file to the page by itself.
+   The sizes and positions the viewer cannot work without are set in the code,
+   so nothing breaks while this file is still loading. */
+
+.pp-book {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: grab;
+}
+
+.pp-book:active {
+  cursor: grabbing;
+}
+
+/* Flat view: one leaf holds the page or the two pages on show. */
+
+.pp-flat-leaf {
+  border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(40, 30, 10, 0.25);
+  transition: transform 0.26s ease, opacity 0.26s ease;
+}
+
+.pp-flat-leaf canvas + canvas {
+  border-left: 1px solid rgba(40, 30, 10, 0.2); /* the fold */
+}
+
+.pp-flat-leaf.pp-leaving {
+  pointer-events: none;
+}
+
+.pp-flat-leaf.pp-off-left {
+  transform: translateX(-12%);
+  opacity: 0;
+}
+
+.pp-flat-leaf.pp-off-right {
+  transform: translateX(12%);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-flat-leaf {
+    transition: opacity 0.15s linear;
+  }
+
+  .pp-flat-leaf.pp-off-left,
+  .pp-flat-leaf.pp-off-right {
+    transform: none;
+  }
+}

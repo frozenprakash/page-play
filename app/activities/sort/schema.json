@@ -1,0 +1,38 @@
+{
+  "title": "sort round",
+  "type": "object",
+  "required": ["bins", "items"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "bins": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string" },
+          "picture": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["item", "bin"],
+        "properties": {
+          "item": { "$ref": "item" },
+          "bin": { "type": "integer", "minimum": 0, "maximum": 2 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

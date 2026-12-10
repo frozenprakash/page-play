@@ -1,0 +1,104 @@
+{
+  "page": 4,
+  "kind": "activity",
+  "title": "In or out?",
+  "picture": "bucket",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "We throw a ball. Is it in or out?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the ball that went in the bucket.",
+            "options": [
+              { "scene": { "thing": "ball", "where": "outside", "place": "bucket" } },
+              { "scene": { "thing": "ball", "where": "inside", "place": "bucket" } }
+            ],
+            "answer": 1,
+            "hint": "In means inside. Find the ball sitting in the bucket."
+          },
+          {
+            "say": "Tap the ball that is out of the box.",
+            "options": [
+              { "scene": { "thing": "tennis-ball", "where": "outside", "place": "box" } },
+              { "scene": { "thing": "tennis-ball", "where": "inside", "place": "box" } }
+            ],
+            "answer": 0,
+            "hint": "Out means outside. This ball missed the box."
+          },
+          {
+            "say": "Tap the mango that is in the basket.",
+            "options": [
+              { "scene": { "thing": "mango", "where": "outside", "place": "basket" } },
+              { "scene": { "thing": "mango", "where": "on", "place": "basket" } },
+              { "scene": { "thing": "mango", "where": "inside", "place": "basket" } }
+            ],
+            "answer": 2,
+            "hint": "In means inside. The basket holds this mango."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now find everything that is inside.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap everything that is inside.",
+            "items": [
+              { "scene": { "thing": "banana", "where": "outside", "place": "basket" } },
+              { "scene": { "thing": "dog", "where": "inside", "place": "house" } },
+              { "scene": { "thing": "banana", "where": "inside", "place": "basket" } },
+              { "scene": { "thing": "dog", "where": "outside", "place": "house" } }
+            ],
+            "answer": [1, 2],
+            "layout": "grid",
+            "hint": "Inside means it is in the thing, not next to it."
+          },
+          {
+            "say": "Tap everything that is inside.",
+            "items": [
+              { "scene": { "thing": "key", "where": "inside", "place": "box" } },
+              { "scene": { "thing": "rabbit", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "key", "where": "outside", "place": "box" } },
+              { "scene": { "thing": "rabbit", "where": "inside", "place": "house" } }
+            ],
+            "answer": [0, 3],
+            "layout": "grid",
+            "hint": "Two pictures show something inside. Look at each one slowly."
+          },
+          {
+            "say": "Tap everything that is inside.",
+            "items": [
+              { "scene": { "thing": "frog", "where": "inside", "place": "bucket" } },
+              { "scene": { "thing": "shoe", "where": "outside", "place": "box" } },
+              { "scene": { "thing": "egg", "where": "inside", "place": "basket" } },
+              { "scene": { "thing": "frog", "where": "outside", "place": "bucket" } },
+              { "scene": { "thing": "grandmother", "where": "inside", "place": "car" } }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "Three pictures show something inside. Find all three."
+          },
+          {
+            "say": "Tap everything that is inside.",
+            "items": [
+              { "scene": { "thing": "duck", "where": "outside", "place": "house" } },
+              { "scene": { "thing": "apple", "where": "inside", "place": "basket" } },
+              { "scene": { "thing": "teddy", "where": "outside", "place": "car" } },
+              { "scene": { "thing": "apple", "where": "outside", "place": "basket" } },
+              { "scene": { "thing": "duck", "where": "inside", "place": "house" } },
+              { "scene": { "thing": "teddy", "where": "inside", "place": "car" } }
+            ],
+            "answer": [1, 4, 5],
+            "layout": "grid",
+            "hint": "Check each picture. Is the thing in, or is it out?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Throw a soft ball into a bucket. Call out \"in\" or \"out\" together after each throw."
+}

@@ -1,0 +1,13 @@
+{
+  "say": "Let us write numbers.",
+  "data": {
+    "rounds": [
+      { "say": "Trace the number one.", "glyph": "1", "show": [ { "picture": "sun" } ] },
+      { "say": "Trace the number two.", "glyph": "2", "show": [ { "fingers": 2 } ] },
+      { "say": "Trace the number three.", "glyph": "3", "show": [ { "picture": "fish", "count": 3, "layout": "row" } ] },
+      { "say": "Trace the number four.", "glyph": "4", "show": [ { "dots": 4 }, { "number": 4 } ] },
+      { "say": "Trace the number five. It has two parts.", "glyph": "5" },
+      { "say": "Trace the number eight.", "glyph": "8", "show": [ { "picture": "star", "count": 8 } ] }
+    ]
+  }
+}

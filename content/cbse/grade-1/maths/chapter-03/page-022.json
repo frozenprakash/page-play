@@ -1,0 +1,16 @@
+{
+  "page": 22,
+  "kind": "together",
+  "title": "Clap and make groups",
+  "picture": "drum",
+  "say": "Play this game outside with your friends or family.",
+  "need": ["Five or more people", "An open space to move about"],
+  "do": [
+    "Everyone walks or skips around in a big ring.",
+    "One player claps and calls out a number, like three.",
+    "Quickly stand together in groups of that many.",
+    "Count each group aloud to check it.",
+    "Anyone left without a group calls the next number."
+  ],
+  "grownups": "Start with two and three, then go up to nine. With few players, let toys join the groups."
+}

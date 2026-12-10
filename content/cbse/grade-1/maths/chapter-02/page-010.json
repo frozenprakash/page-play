@@ -1,0 +1,15 @@
+{
+  "page": 10,
+  "kind": "together",
+  "title": "Long or round?",
+  "picture": "pencil",
+  "say": "Look around you. Some things are long. Some things are round.",
+  "need": ["Two or more people", "The things in your room"],
+  "do": [
+    "Sit together and look around the room.",
+    "Take turns. Name one long thing and one round thing.",
+    "Do not say a thing that someone has already said.",
+    "Pick up each thing and feel its shape."
+  ],
+  "grownups": "A glass can look long to one child and round to another. Ask why, and accept both."
+}

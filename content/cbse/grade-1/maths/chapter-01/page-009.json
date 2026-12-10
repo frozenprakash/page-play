@@ -1,0 +1,100 @@
+{
+  "page": 9,
+  "kind": "activity",
+  "title": "Sort them out",
+  "picture": "red-circle",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the group. What is the same about them?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one goes with this group?",
+            "show": [ { "picture": "apple" }, { "picture": "banana" }, { "picture": "mango" } ],
+            "options": [ { "picture": "shoe" }, { "picture": "orange" }, { "picture": "car" } ],
+            "answer": 1,
+            "hint": "These are all fruits. Find another fruit."
+          },
+          {
+            "say": "Which one goes with this group?",
+            "show": [ { "picture": "cow" }, { "picture": "goat" }, { "picture": "hen" } ],
+            "options": [ { "picture": "sheep" }, { "picture": "cup" }, { "picture": "kite" } ],
+            "answer": 0,
+            "hint": "These are all animals. Find another animal."
+          },
+          {
+            "say": "Which one goes with this group?",
+            "show": [ { "picture": "red-circle" }, { "picture": "red-square" }, { "picture": "red-triangle" } ],
+            "options": [ { "picture": "blue-circle" }, { "picture": "yellow-square" }, { "picture": "heart" } ],
+            "answer": 2,
+            "hint": "These are all red. Find another red thing."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Now put the things that are alike together.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Do we eat it or wear it?",
+            "bins": [ { "label": "Eat", "picture": "plate" }, { "label": "Wear", "picture": "cap" } ],
+            "items": [
+              { "item": { "picture": "mango" }, "bin": 0 },
+              { "item": { "picture": "shoe" }, "bin": 1 },
+              { "item": { "picture": "roti" }, "bin": 0 },
+              { "item": { "picture": "sock" }, "bin": 1 },
+              { "item": { "picture": "banana" }, "bin": 0 },
+              { "item": { "picture": "shirt" }, "bin": 1 }
+            ],
+            "hint": "Think. Does it go in your mouth or on your body?"
+          },
+          {
+            "say": "Put the same colours together.",
+            "bins": [ { "label": "Red", "picture": "red-triangle" }, { "label": "Blue", "picture": "blue-diamond" } ],
+            "items": [
+              { "item": { "picture": "red-circle" }, "bin": 0 },
+              { "item": { "picture": "blue-square" }, "bin": 1 },
+              { "item": { "picture": "red-square" }, "bin": 0 },
+              { "item": { "picture": "blue-circle" }, "bin": 1 }
+            ],
+            "hint": "Look only at the colour, not at the shape."
+          },
+          {
+            "say": "Now sort another way. Put the same shapes together.",
+            "bins": [ { "label": "Round", "picture": "orange-circle" }, { "label": "Square", "picture": "green-square" } ],
+            "items": [
+              { "item": { "picture": "red-circle" }, "bin": 0 },
+              { "item": { "picture": "blue-square" }, "bin": 1 },
+              { "item": { "picture": "red-square" }, "bin": 1 },
+              { "item": { "picture": "blue-circle" }, "bin": 0 },
+              { "item": { "picture": "yellow-circle" }, "bin": 0 },
+              { "item": { "picture": "yellow-square" }, "bin": 1 }
+            ],
+            "hint": "This time look only at the shape, not at the colour."
+          },
+          {
+            "say": "Sort these things by their colour.",
+            "bins": [
+              { "label": "Red", "picture": "red-circle" },
+              { "label": "Yellow", "picture": "yellow-circle" },
+              { "label": "Green", "picture": "green-circle" }
+            ],
+            "items": [
+              { "item": { "picture": "apple" }, "bin": 0 },
+              { "item": { "picture": "banana" }, "bin": 1 },
+              { "item": { "picture": "frog" }, "bin": 2 },
+              { "item": { "picture": "strawberry" }, "bin": 0 },
+              { "item": { "picture": "lemon" }, "bin": 1 },
+              { "item": { "picture": "cucumber" }, "bin": 2 }
+            ],
+            "hint": "Look at each thing. Is it red, yellow or green?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Sort beads or bottle caps one way, then another way. Ask your child to say the rule."
+}

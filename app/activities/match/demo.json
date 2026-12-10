@@ -1,0 +1,53 @@
+{
+  "say": "Let us join the partners.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Match the birds to the fingers.",
+        "pairs": [
+          { "left": { "picture": "bird", "count": 4 }, "right": { "fingers": 4 } },
+          { "left": { "picture": "bird", "count": 7 }, "right": { "fingers": 7 } }
+        ],
+        "hint": "Count the birds. Then find the hand with the same number of fingers."
+      },
+      {
+        "say": "Match the dots to the numbers.",
+        "pairs": [
+          { "left": { "dots": 3 }, "right": { "number": 3 } },
+          { "left": { "dots": 6 }, "right": { "number": 6 } },
+          { "left": { "dots": 9 }, "right": { "number": 9 } }
+        ]
+      },
+      {
+        "say": "Match each thing to its colour.",
+        "pairs": [
+          { "left": { "picture": "banana", "label": "banana" }, "right": { "colour": "yellow" } },
+          { "left": { "picture": "leaf", "label": "leaf" }, "right": { "colour": "green" } },
+          { "left": { "picture": "tomato", "label": "tomato" }, "right": { "colour": "red" } },
+          { "left": { "picture": "brinjal", "label": "brinjal" }, "right": { "colour": "purple" } }
+        ],
+        "hint": "Look at the colour of the thing. Find the same colour."
+      },
+      {
+        "say": "Match the picture to the word.",
+        "pairs": [
+          { "left": { "scene": { "thing": "cat", "where": "on", "place": "chair" } }, "right": { "text": "on" } },
+          { "left": { "scene": { "thing": "cat", "where": "under", "place": "chair" } }, "right": { "text": "under" } },
+          { "left": { "scene": { "thing": "ball", "where": "inside", "place": "box" } }, "right": { "text": "inside" } }
+        ],
+        "hint": "Tap a word to hear it. Then look for the picture that shows it."
+      },
+      {
+        "say": "Match the same number.",
+        "pairs": [
+          { "left": { "picture": "star", "count": 2, "layout": "row" }, "right": { "number": 2 } },
+          { "left": { "picture": "mango", "count": 5 }, "right": { "fingers": 5 } },
+          { "left": { "picture": "fish", "count": 8 }, "right": { "dots": 8 } },
+          { "left": { "picture": "kite", "count": 10, "layout": "row" }, "right": { "fingers": 10 } },
+          { "left": { "picture": "apple", "count": 6, "layout": "scatter" }, "right": { "number": 6, "label": "six" } }
+        ],
+        "hint": "Count the things. Then find the same number."
+      }
+    ]
+  }
+}

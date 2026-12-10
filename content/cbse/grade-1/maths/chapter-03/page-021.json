@@ -1,0 +1,96 @@
+{
+  "page": 21,
+  "kind": "activity",
+  "title": "Fingers and dots",
+  "picture": "dice",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Count the fingers. Find the dots that match.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the dots that match the fingers.",
+            "show": [{ "fingers": 2 }],
+            "options": [{ "dots": 3 }, { "dots": 2 }],
+            "answer": 1,
+            "hint": "Two fingers are up. Find two dots."
+          },
+          {
+            "say": "Tap the dots that match the fingers.",
+            "show": [{ "fingers": 5 }],
+            "options": [{ "dots": 4 }, { "dots": 6 }, { "dots": 5 }],
+            "answer": 2,
+            "hint": "One full hand is five. Find five dots."
+          },
+          {
+            "say": "Tap the dots that match the fingers.",
+            "show": [{ "fingers": 7 }],
+            "options": [{ "dots": 7 }, { "dots": 8 }, { "dots": 6 }],
+            "answer": 0,
+            "hint": "Count the fingers. Then count the dots, one by one."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Match the fingers to the dots.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each hand to its dots.",
+            "pairs": [
+              { "left": { "fingers": 1 }, "right": { "dots": 1 } },
+              { "left": { "fingers": 3 }, "right": { "dots": 3 } },
+              { "left": { "fingers": 4 }, "right": { "dots": 4 } }
+            ],
+            "hint": "Count the fingers. Then find that many dots."
+          },
+          {
+            "say": "Match the hands to the dots.",
+            "pairs": [
+              { "left": { "fingers": 5 }, "right": { "dots": 5 } },
+              { "left": { "fingers": 6 }, "right": { "dots": 6 } },
+              { "left": { "fingers": 8 }, "right": { "dots": 8 } },
+              { "left": { "fingers": 9 }, "right": { "dots": 9 } }
+            ],
+            "hint": "Count slowly. Touch each dot as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "One number can be shown in different ways.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two cards that show three.",
+            "options": [{ "fingers": 3 }, { "dots": 2 }, { "dots": 3 }],
+            "answer": [0, 2],
+            "hint": "Count each card. Two of them show three."
+          },
+          {
+            "say": "Tap the two cards that show four.",
+            "options": [
+              { "dots": 5 },
+              { "fingers": 4 },
+              { "picture": "leaf", "count": 4 },
+              { "fingers": 3 }
+            ],
+            "answer": [1, 2],
+            "hint": "Count the fingers, dots and leaves. Find four and four."
+          },
+          {
+            "say": "Tap the two cards that show six.",
+            "options": [{ "dots": 6 }, { "fingers": 7 }, { "fingers": 6 }, { "dots": 8 }],
+            "answer": [0, 2],
+            "hint": "Count each card. Two of them show six."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask your child to show four fingers, then show four in another way using both hands."
+}

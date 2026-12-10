@@ -1,0 +1,24 @@
+{
+  "title": "match round",
+  "type": "object",
+  "required": ["pairs"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "pairs": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["left", "right"],
+        "properties": {
+          "left": { "$ref": "item" },
+          "right": { "$ref": "item" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

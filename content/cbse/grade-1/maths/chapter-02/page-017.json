@@ -1,0 +1,96 @@
+{
+  "page": 17,
+  "kind": "activity",
+  "title": "Roll, slide or both?",
+  "picture": "paper-roll",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Some things can roll and also slide.",
+      "data": {
+        "rounds": [
+          {
+            "say": "A tin can roll and slide. Which one can too?",
+            "show": [ { "picture": "tin" } ],
+            "options": [ { "picture": "soap" }, { "picture": "paper-roll" }, { "picture": "tennis-ball" } ],
+            "answer": 1,
+            "hint": "Lying down it rolls. Standing up it slides."
+          },
+          {
+            "say": "Which one can roll and also slide?",
+            "options": [ { "picture": "tomato" }, { "picture": "key" }, { "picture": "coin" } ],
+            "answer": 2,
+            "hint": "A coin rolls on its edge. Lying flat, it slides."
+          },
+          {
+            "say": "Which one can only roll?",
+            "options": [ { "picture": "candle" }, { "picture": "tennis-ball" }, { "picture": "gift" } ],
+            "answer": 1,
+            "hint": "A ball is round all over. It has no flat side to slide on."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Think about each thing. What can it do?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Does it roll, slide, or do both?",
+            "bins": [
+              { "label": "Rolls", "picture": "basketball" },
+              { "label": "Slides", "picture": "shoe" },
+              { "label": "Both", "picture": "tin" }
+            ],
+            "items": [
+              { "item": { "picture": "tennis-ball" }, "bin": 0 },
+              { "item": { "picture": "soap" }, "bin": 1 },
+              { "item": { "picture": "paper-roll" }, "bin": 2 },
+              { "item": { "picture": "gift" }, "bin": 1 },
+              { "item": { "picture": "coin" }, "bin": 2 }
+            ],
+            "hint": "Round all over rolls. Flat sides slide. Round with flat ends does both."
+          },
+          {
+            "say": "Does it roll, slide, or do both?",
+            "bins": [
+              { "label": "Rolls", "picture": "basketball" },
+              { "label": "Slides", "picture": "shoe" },
+              { "label": "Both", "picture": "tin" }
+            ],
+            "items": [
+              { "item": { "picture": "tomato" }, "bin": 0 },
+              { "item": { "picture": "key" }, "bin": 1 },
+              { "item": { "picture": "drum" }, "bin": 2 },
+              { "item": { "picture": "ruler" }, "bin": 1 },
+              { "item": { "picture": "log" }, "bin": 2 }
+            ],
+            "hint": "Turn it in your mind. Does it have a round side and a flat side?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now let us build a tall tower.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is good for building a tower?",
+            "options": [ { "picture": "basketball" }, { "picture": "box" } ],
+            "answer": 1,
+            "hint": "Flat sides sit steady, one on top of another."
+          },
+          {
+            "say": "Which one will roll off the tower?",
+            "options": [ { "picture": "book" }, { "picture": "tennis-ball" }, { "picture": "dice" } ],
+            "answer": 1,
+            "hint": "A ball has no flat side, so it rolls off."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Test real things on a tilted board. Then stack them and see which tower stands tallest."
+}

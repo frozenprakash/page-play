@@ -1,0 +1,97 @@
+{
+  "page": 11,
+  "kind": "activity",
+  "title": "Long things, round things",
+  "picture": "wheel",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the shape of each thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is round?",
+            "options": [ { "picture": "ruler" }, { "picture": "orange" } ],
+            "answer": 1,
+            "hint": "Round things curve all the way around, with no corners."
+          },
+          {
+            "say": "Which one is long?",
+            "options": [ { "picture": "pencil" }, { "picture": "coin" } ],
+            "answer": 0,
+            "hint": "Long things stretch out, like a stick."
+          },
+          {
+            "say": "Which one is round?",
+            "options": [ { "picture": "broom" }, { "picture": "ladder" }, { "picture": "wheel" } ],
+            "answer": 2,
+            "hint": "Run your finger around it. A round thing has no corners."
+          },
+          {
+            "say": "Which one is long?",
+            "options": [ { "picture": "tomato" }, { "picture": "crayon" }, { "picture": "biscuit" } ],
+            "answer": 1,
+            "hint": "Two of these are round. Find the one that stretches out."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Round things go with the wheel. Long things go with the ruler.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Is it round or long?",
+            "bins": [ { "label": "Round", "picture": "wheel" }, { "label": "Long", "picture": "ruler" } ],
+            "items": [
+              { "item": { "picture": "tennis-ball" }, "bin": 0 },
+              { "item": { "picture": "pencil" }, "bin": 1 },
+              { "item": { "picture": "coin" }, "bin": 0 },
+              { "item": { "picture": "broom" }, "bin": 1 },
+              { "item": { "picture": "orange" }, "bin": 0 },
+              { "item": { "picture": "spoon" }, "bin": 1 }
+            ],
+            "hint": "Does it curve all around, or does it stretch out?"
+          },
+          {
+            "say": "Is it round or long?",
+            "bins": [ { "label": "Round", "picture": "wheel" }, { "label": "Long", "picture": "ruler" } ],
+            "items": [
+              { "item": { "picture": "cucumber" }, "bin": 1 },
+              { "item": { "picture": "roti" }, "bin": 0 },
+              { "item": { "picture": "ladder" }, "bin": 1 },
+              { "item": { "picture": "basketball" }, "bin": 0 },
+              { "item": { "picture": "paintbrush" }, "bin": 1 },
+              { "item": { "picture": "yo-yo" }, "bin": 0 }
+            ],
+            "hint": "A roti is round. A ladder is long. Now try the others."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now find them all.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap all the round things.",
+            "items": [ { "picture": "tomato" }, { "picture": "crayon" }, { "picture": "biscuit" }, { "picture": "chilli" }, { "picture": "ball" }, { "picture": "ruler" } ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "Three things here are round. Look for curves, not corners."
+          },
+          {
+            "say": "Tap all the long things.",
+            "items": [ { "picture": "broom" }, { "picture": "orange" }, { "picture": "pencil" }, { "picture": "ladder" }, { "picture": "coin" }, { "picture": "tennis-ball" } ],
+            "answer": [0, 2, 3],
+            "layout": "grid",
+            "hint": "Three things here are long. They stretch out like a stick."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On a walk, spot long things and round things. A bottle can be both, so talk about it."
+}

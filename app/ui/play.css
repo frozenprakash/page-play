@@ -1,0 +1,63 @@
+/* The page screen: listen and together cards, and the finish screen. */
+
+.page-number { flex: none; font-size: 15px; font-weight: 700; color: var(--muted); }
+
+.card {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0 12px;
+}
+.card-picture {
+  flex: none;
+  width: 132px;
+  height: 132px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 3px solid var(--line);
+}
+.card-picture .pic { width: 66%; height: auto; }
+.card .prompt { font-size: 19px; }
+.card .big-button { position: sticky; bottom: 0; flex: none; box-shadow: 0 0 0 10px var(--bg); }
+
+.card-list { width: 100%; }
+.card-list h2 { margin: 0 0 4px; font-size: 17px; color: var(--muted); }
+.card-list ul { margin: 0; padding-left: 24px; display: grid; gap: 4px; font-size: 19px; font-weight: 600; }
+.card-steps ul { list-style: decimal; }
+
+.grownups {
+  width: 100%;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 70%, transparent);
+  border: 2px dashed var(--line);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.finish {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+}
+.finish-title { margin: 0; font-size: 38px; }
+.finish-stars { display: flex; gap: 8px; font-size: 76px; line-height: 1; }
+.star { color: var(--line); }
+.star.is-on { color: var(--star); animation: pop 0.45s var(--delay) both; }
+
+@keyframes pop {
+  0% { transform: scale(0.2) rotate(-25deg); opacity: 0; }
+  70% { transform: scale(1.25) rotate(6deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}

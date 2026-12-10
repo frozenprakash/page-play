@@ -4,7 +4,7 @@ School books a child can play.
 
 PagePlay is a free, open-source website that looks like a shelf of school books. A child picks a book, turns the pages, taps a page, and that page opens as a small visual activity that teaches what the page teaches. Homework and revision feel like play.
 
-**Status: just started.** Nothing is playable yet. See the [plan](PLAN.html).
+**Status: early.** The first three chapters of Grade 1 Maths (pages 1 to 32) are playable. See the [plan](PLAN.html).
 
 ## How it works
 
@@ -37,7 +37,12 @@ Two ideas hold it together:
 - **Activities are engines, pages are data.** A small set of reusable activities (match pairs, count and choose, trace a letter…) is written once. Each page is a short data file that says which activity to use and with what numbers, words and pictures.
 - **Small files.** One job per file, 300 lines at most. `node tools/check-file-length.mjs` checks it.
 
-More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+More in the docs:
+
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) – how the parts fit together
+- [docs/CONTENT-GUIDE.md](docs/CONTENT-GUIDE.md) – how to write a page (no coding needed)
+- [docs/ACTIVITY-GUIDE.md](docs/ACTIVITY-GUIDE.md) – the activity engines and their data
+- [docs/LEGAL.md](docs/LEGAL.md) – what may and may not be used
 
 ## Run it on your computer
 
@@ -48,6 +53,15 @@ python -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
+
+Checks to run before sending a change (they need [Node.js](https://nodejs.org/)):
+
+```
+node tools/check-file-length.mjs
+node tools/check-content.mjs
+```
+
+Pages for trying parts on their own: `tests/engine.html?engine=choose` (one activity engine), `tests/book.html` (the 3D book), `tests/pictures.html` and `tests/items.html` (the pictures).
 
 ## Contributing
 

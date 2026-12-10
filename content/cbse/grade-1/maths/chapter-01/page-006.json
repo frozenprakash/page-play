@@ -1,0 +1,89 @@
+{
+  "page": 6,
+  "kind": "activity",
+  "title": "Middle, above and below",
+  "picture": "rainbow",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Let us count colours.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many colours do you see?",
+            "show": [ { "colour": "red" }, { "colour": "yellow" }, { "colour": "blue" } ],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Touch each colour once as you count."
+          },
+          {
+            "say": "How many colours do you see?",
+            "show": [ { "colour": "green" }, { "colour": "pink" }, { "colour": "orange" }, { "colour": "purple" } ],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Count slowly. Every colour here is different."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the colour in the middle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which colour is in the middle?",
+            "show": [ { "colour": "red" }, { "colour": "yellow" }, { "colour": "blue" } ],
+            "options": [ { "colour": "red" }, { "colour": "yellow" }, { "colour": "blue" } ],
+            "answer": 1,
+            "hint": "The middle one has a colour on both sides of it."
+          },
+          {
+            "say": "Which colour is in the middle?",
+            "show": [ { "colour": "green" }, { "colour": "purple" }, { "colour": "orange" } ],
+            "options": [ { "colour": "orange" }, { "colour": "green" }, { "colour": "purple" } ],
+            "answer": 2,
+            "hint": "Not the first, not the last. The one between them."
+          },
+          {
+            "say": "Which colour is in the middle?",
+            "show": [ { "colour": "pink" }, { "colour": "blue" }, { "colour": "yellow" }, { "colour": "red" }, { "colour": "green" } ],
+            "options": [ { "colour": "blue" }, { "colour": "yellow" }, { "colour": "red" } ],
+            "answer": 1,
+            "hint": "The middle one has two colours on each side."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Look at the picture. Then answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What is above the house?",
+            "show": [ { "scene": { "thing": "sun", "where": "above", "place": "house" } } ],
+            "options": [ { "picture": "house" }, { "picture": "sun" }, { "picture": "fish" } ],
+            "answer": 1,
+            "hint": "Above means higher up. Look over the house."
+          },
+          {
+            "say": "What is below the tree?",
+            "show": [ { "scene": { "thing": "rabbit", "where": "below", "place": "tree" } } ],
+            "options": [ { "picture": "rabbit" }, { "picture": "bird" }, { "picture": "tree" } ],
+            "answer": 0,
+            "hint": "Below means lower down. Look under the tree."
+          },
+          {
+            "say": "What is on top of the box?",
+            "show": [ { "scene": { "thing": "parrot", "where": "on", "place": "box" } } ],
+            "options": [ { "picture": "box" }, { "picture": "duck" }, { "picture": "parrot" } ],
+            "answer": 2,
+            "hint": "On top means sitting on it. Look at the top of the box."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Look at our national flag together. Ask which colour is on top, in the middle and at the bottom."
+}

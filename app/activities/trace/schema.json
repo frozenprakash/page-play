@@ -1,0 +1,12 @@
+{
+  "title": "trace round",
+  "type": "object",
+  "required": ["glyph"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "glyph": { "enum": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"] },
+    "show": { "type": "array", "minItems": 1, "items": { "$ref": "item" } }
+  },
+  "additionalProperties": false
+}

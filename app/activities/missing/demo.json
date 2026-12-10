@@ -1,0 +1,13 @@
+{
+  "say": "Some numbers are missing.",
+  "data": {
+    "rounds": [
+      { "say": "Which number is missing?", "sequence": [1, 2, null, 4, 5] },
+      { "say": "Which numbers are missing?", "sequence": [null, 5, 6, null, 8], "tray": [3, 4, 7, 9] },
+      { "sequence": [4, null, 6, null, 8, null], "hint": "Count on from four: four, five, six. Which number comes here?" },
+      { "say": "Count backwards. Which numbers are missing?", "sequence": [10, 9, null, 7, null, 5], "tray": [8, 6, 4, 3] },
+      { "say": "Which number comes next?", "sequence": [16, 17, 18, 19, null] },
+      { "say": "Count in twos. Which numbers are missing?", "sequence": [2, 4, null, 8, null], "tray": [5, 6, 9, 10] }
+    ]
+  }
+}

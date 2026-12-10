@@ -1,0 +1,26 @@
+/* count: things to count on top, number tiles below. */
+
+.count-show {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  --pic-size: 56px;
+  --item-size: 120px;
+}
+.count-show .item { width: auto; max-width: 100%; }
+.count-show.is-line { flex-wrap: nowrap; gap: 2px; --item-size: 100%; }
+.count-show.is-line .item { flex: 1 1 0; min-width: 0; max-width: 84px; }
+.count-show .group { width: calc(var(--columns) * var(--pic-size)); max-width: 86vw; }
+
+.count-tile {
+  width: 84px;
+  height: 84px;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+}

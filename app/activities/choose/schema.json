@@ -1,0 +1,18 @@
+{
+  "title": "choose round",
+  "type": "object",
+  "required": ["options", "answer"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "show": { "type": "array", "minItems": 1, "items": { "$ref": "item" } },
+    "options": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "$ref": "item" } },
+    "answer": {
+      "anyOf": [
+        { "type": "integer", "minimum": 0, "maximum": 3 },
+        { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 0, "maximum": 3 } }
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,39 @@
+{
+  "say": "Look carefully.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Where is the cat on the chair?",
+        "options": [
+          { "scene": { "thing": "cat", "where": "on", "place": "chair" } },
+          { "scene": { "thing": "cat", "where": "under", "place": "chair" } }
+        ],
+        "answer": 0,
+        "hint": "On means on top. Look for the cat sitting on top."
+      },
+      {
+        "say": "Which group has more?",
+        "options": [ { "picture": "apple", "count": 4 }, { "picture": "banana", "count": 7 } ],
+        "answer": 1,
+        "hint": "Count each group. Seven is more than four."
+      },
+      {
+        "say": "Is the ball inside or outside the box?",
+        "show": [ { "scene": { "thing": "ball", "where": "inside", "place": "box" } } ],
+        "options": [ { "text": "inside" }, { "text": "outside" } ],
+        "answer": 0
+      },
+      {
+        "say": "Tap the two groups that make five.",
+        "options": [ { "picture": "mango", "count": 2 }, { "picture": "kite", "count": 4 }, { "picture": "star", "count": 3 } ],
+        "answer": [0, 2],
+        "hint": "Two and three make five."
+      },
+      {
+        "say": "Which number is the biggest?",
+        "options": [ { "number": 3 }, { "number": 9 }, { "number": 8 }, { "number": 4 } ],
+        "answer": 1
+      }
+    ]
+  }
+}

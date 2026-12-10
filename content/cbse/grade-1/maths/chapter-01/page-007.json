@@ -1,0 +1,81 @@
+{
+  "page": 7,
+  "kind": "activity",
+  "title": "Before and after",
+  "picture": "engine",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Here comes a train. The engine is in front.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many bogies come after the engine?",
+            "show": [ { "picture": "engine" }, { "picture": "bogie" }, { "picture": "bogie" }, { "picture": "bogie" }, { "picture": "bogie" } ],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "The engine is first. Count only the bogies behind it."
+          },
+          {
+            "say": "How many bogies are before the elephant?",
+            "show": [ { "picture": "engine" }, { "picture": "bogie" }, { "picture": "bogie" }, { "picture": "bogie" }, { "picture": "elephant" }, { "picture": "bogie" } ],
+            "answer": 3,
+            "choices": [1, 3, 4],
+            "hint": "Before means nearer the engine. Count the bogies between them."
+          },
+          {
+            "say": "How many bogies are after the tiger?",
+            "show": [ { "picture": "engine" }, { "picture": "bogie" }, { "picture": "tiger" }, { "picture": "bogie" }, { "picture": "bogie" } ],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "After means behind. Count the bogies behind the tiger."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now tap the ones before or after.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the bogies after the monkey.",
+            "items": [ { "picture": "engine" }, { "picture": "bogie" }, { "picture": "monkey" }, { "picture": "bogie" }, { "picture": "bogie" } ],
+            "answer": [3, 4],
+            "layout": "row",
+            "hint": "After means behind the monkey, away from the engine."
+          },
+          {
+            "say": "Tap the bogies before the monkey.",
+            "items": [ { "picture": "engine" }, { "picture": "bogie" }, { "picture": "bogie" }, { "picture": "monkey" }, { "picture": "bogie" } ],
+            "answer": [1, 2],
+            "layout": "row",
+            "hint": "Before means in front of the monkey, nearer the engine."
+          },
+          {
+            "say": "Tap the animals after the cow.",
+            "items": [ { "picture": "engine" }, { "picture": "hen" }, { "picture": "cow" }, { "picture": "goat" }, { "picture": "duck" } ],
+            "answer": [3, 4],
+            "layout": "row",
+            "hint": "The engine leads. After the cow means behind the cow."
+          },
+          {
+            "say": "Tap the animals before the horse.",
+            "items": [ { "picture": "engine" }, { "picture": "dog" }, { "picture": "sheep" }, { "picture": "horse" }, { "picture": "rabbit" } ],
+            "answer": [1, 2],
+            "layout": "row",
+            "hint": "Before the horse means between the engine and the horse."
+          },
+          {
+            "say": "Tap the animal just before the goat.",
+            "items": [ { "picture": "engine" }, { "picture": "cat" }, { "picture": "frog" }, { "picture": "goat" }, { "picture": "hen" } ],
+            "answer": [2],
+            "layout": "row",
+            "hint": "Just before means the very next one in front."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Line up toys behind a toy engine. Ask which toy comes before or after another."
+}

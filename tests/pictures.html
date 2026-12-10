@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pictures</title>
+<!-- Shows every shared picture with its name, to check that each name matches its drawing. -->
+<style>
+  body { margin: 12px; font: 13px system-ui, sans-serif; background: #fff; color: #222; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+  figure { margin: 0; text-align: center; }
+  img { width: 52px; height: 52px; display: block; margin: 0 auto; }
+</style>
+</head>
+<body>
+<div id="grid"></div>
+<script type="module">
+  const { names } = await (await fetch("../assets/shared/pictures/pictures.json")).json();
+  const grid = document.getElementById("grid");
+  for (const name of names) {
+    const figure = document.createElement("figure");
+    const image = document.createElement("img");
+    image.src = `../assets/shared/pictures/${name}.svg`;
+    image.alt = name;
+    figure.append(image, name);
+    grid.append(figure);
+  }
+</script>
+</body>
+</html>

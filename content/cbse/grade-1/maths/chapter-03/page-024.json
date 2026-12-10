@@ -1,0 +1,89 @@
+{
+  "page": 24,
+  "kind": "activity",
+  "title": "More or less?",
+  "picture": "sweet",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at two groups. Which has more?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group that has more.",
+            "options": [{ "picture": "coconut", "count": 2 }, { "picture": "mango", "count": 5 }],
+            "answer": 1,
+            "hint": "Count each group. Five is more than two."
+          },
+          {
+            "say": "Tap the group that has more.",
+            "options": [{ "picture": "sweet", "count": 7 }, { "picture": "biscuit", "count": 4 }],
+            "answer": 0,
+            "hint": "Count each group. Seven is more than four."
+          },
+          {
+            "say": "Tap the group that has more.",
+            "options": [{ "picture": "kite", "count": 6 }, { "picture": "yo-yo", "count": 8 }],
+            "answer": 1,
+            "hint": "Count slowly. Eight is more than six."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the group that has less.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group that has less.",
+            "options": [{ "picture": "carrot", "count": 6 }, { "picture": "tomato", "count": 3 }],
+            "answer": 1,
+            "hint": "Count each group. Three is less than six."
+          },
+          {
+            "say": "Tap the group that has less.",
+            "options": [{ "picture": "cup", "count": 4 }, { "picture": "bottle", "count": 5 }],
+            "answer": 0,
+            "hint": "Count each group. Four is less than five."
+          },
+          {
+            "say": "Tap the group that has less.",
+            "options": [{ "picture": "pencil", "count": 9 }, { "picture": "book", "count": 7 }],
+            "answer": 1,
+            "hint": "Touch each one as you count. Seven is less than nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now play the same game with fingers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the hands that show more fingers.",
+            "options": [{ "fingers": 3 }, { "fingers": 6 }],
+            "answer": 1,
+            "hint": "Count the fingers that are up. Six is more than three."
+          },
+          {
+            "say": "Look at the top hand. Tap the hand showing less.",
+            "show": [{ "fingers": 5 }],
+            "options": [{ "fingers": 7 }, { "fingers": 4 }],
+            "answer": 1,
+            "hint": "The top hand shows five. Four is less than five."
+          },
+          {
+            "say": "Look at the top hand. Tap the hands showing more.",
+            "show": [{ "fingers": 4 }],
+            "options": [{ "fingers": 2 }, { "fingers": 4 }, { "fingers": 8 }],
+            "answer": 2,
+            "hint": "Four is the same. Eight is more than four."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show some fingers. Ask your child to show more, then less, than you."
+}

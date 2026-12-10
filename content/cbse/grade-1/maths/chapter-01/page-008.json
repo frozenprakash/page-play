@@ -1,0 +1,15 @@
+{
+  "page": 8,
+  "kind": "together",
+  "title": "Make a people train",
+  "picture": "bogie",
+  "say": "Play this train game with your family or friends.",
+  "need": ["Three or more people", "Room to walk in a line"],
+  "do": [
+    "Stand in a line. Hold the shoulders of the person in front.",
+    "Walk around like a train and make train sounds.",
+    "Stop! Each one says who is before them and who is after them.",
+    "Change places and play again."
+  ],
+  "grownups": "Afterwards, mix spoons, pegs and bottle caps. Ask your child to put the same kind together."
+}

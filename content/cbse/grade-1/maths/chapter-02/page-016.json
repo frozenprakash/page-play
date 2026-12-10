@@ -1,0 +1,97 @@
+{
+  "page": 16,
+  "kind": "activity",
+  "title": "Roll or slide?",
+  "picture": "tennis-ball",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Give a thing a push. Some things roll. Some things slide.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one rolls?",
+            "options": [ { "picture": "soap" }, { "picture": "basketball" } ],
+            "answer": 1,
+            "hint": "Round things roll. A ball is round all over."
+          },
+          {
+            "say": "Which one slides?",
+            "options": [ { "picture": "shoe" }, { "picture": "orange" } ],
+            "answer": 0,
+            "hint": "A shoe has a flat bottom, so it slides."
+          },
+          {
+            "say": "Which one rolls?",
+            "options": [ { "picture": "gift" }, { "picture": "key" }, { "picture": "tennis-ball" } ],
+            "answer": 2,
+            "hint": "Flat things slide. Find the one that is round."
+          },
+          {
+            "say": "Which one slides?",
+            "options": [ { "picture": "tomato" }, { "picture": "basketball" }, { "picture": "school-bag" } ],
+            "answer": 2,
+            "hint": "Two of these are round and roll away. One has a flat side."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Push each thing down a slide. What will it do?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Does it roll or slide?",
+            "bins": [ { "label": "Rolls", "picture": "wheel" }, { "label": "Slides", "picture": "book" } ],
+            "items": [
+              { "item": { "picture": "orange" }, "bin": 0 },
+              { "item": { "picture": "soap" }, "bin": 1 },
+              { "item": { "picture": "shoe" }, "bin": 1 },
+              { "item": { "picture": "tennis-ball" }, "bin": 0 },
+              { "item": { "picture": "gift" }, "bin": 1 },
+              { "item": { "picture": "tomato" }, "bin": 0 }
+            ],
+            "hint": "Round things roll. Things with flat sides slide."
+          },
+          {
+            "say": "Does it roll or slide?",
+            "bins": [ { "label": "Rolls", "picture": "wheel" }, { "label": "Slides", "picture": "book" } ],
+            "items": [
+              { "item": { "picture": "basketball" }, "bin": 0 },
+              { "item": { "picture": "ruler" }, "bin": 1 },
+              { "item": { "picture": "school-bag" }, "bin": 1 },
+              { "item": { "picture": "tennis-ball" }, "bin": 0 },
+              { "item": { "picture": "key" }, "bin": 1 },
+              { "item": { "picture": "orange" }, "bin": 0 }
+            ],
+            "hint": "Think of pushing it on the floor. Does it turn over and over?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now find them all.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap all the things that roll.",
+            "items": [ { "picture": "soap" }, { "picture": "tennis-ball" }, { "picture": "orange" }, { "picture": "shoe" }, { "picture": "gift" }, { "picture": "basketball" } ],
+            "answer": [1, 2, 5],
+            "layout": "grid",
+            "hint": "Three things here are round. Round things roll."
+          },
+          {
+            "say": "Tap all the things that slide.",
+            "items": [ { "picture": "key" }, { "picture": "tomato" }, { "picture": "basketball" }, { "picture": "ruler" }, { "picture": "school-bag" }, { "picture": "orange" } ],
+            "answer": [0, 3, 4],
+            "layout": "grid",
+            "hint": "Three things here have flat sides. They slide."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a slope with a tray. Guess first, then test: does it roll or slide?"
+}

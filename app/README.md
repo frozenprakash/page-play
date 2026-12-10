@@ -2,9 +2,11 @@
 
 Code only. No lesson content lives here.
 
-- `core/` – finding and loading pages, saved progress, sound, settings
-- `book/` – the 3D book, page strip and page view
-- `activities/` – one folder per activity engine
-- `ui/` – shared parts: buttons, hints, stars, grown-ups card
+- `main.js` – starts the site and swaps screens
+- `core/` – loading pages, saved progress, sound, pictures, addresses
+- `views/` – the screens: shelf, book, page, finish
+- `book/` – the 3D book; it knows nothing about lessons
+- `activities/` – one folder per activity engine, plus `shared/`
+- `ui/` – style sheets shared by the screens
 
-These folders appear as the first chapter is built. See [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md).
+See [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md).

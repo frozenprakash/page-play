@@ -2,7 +2,7 @@
 
 PagePlay is a static website: HTML, CSS and JavaScript files served as they are. There is no server, database, login, framework or build step. It is hosted on GitHub Pages.
 
-Status: this is the design. The code does not exist yet.
+Status: the parts described here exist. Voice files and offline use are still to come.
 
 ## The main idea
 
@@ -17,11 +17,14 @@ This is what lets the project grow. A new grade is mostly new data files. A teac
 ```
 index.html                 the shelf of books
 app/                       code only, no lesson content
-  core/                    finding and loading pages, saved progress, sound, settings
-  book/                    the 3D book, page strip, page view
+  main.js                  starts the site, swaps screens
+  core/                    loading pages, saved progress, sound, pictures, addresses
+  views/                   the screens: shelf, book, page, finish
+  book/                    the 3D book (knows nothing about lessons)
   activities/              one folder per activity engine
-    <engine-name>/         index.js, view.js, style.css, schema.json, README.md
-  ui/                      shared parts: buttons, hints, stars, grown-ups card
+    <engine-name>/         index.js, style.css, schema.json, demo.json, README.md
+    shared/                the round runner and the items engines show
+  ui/                      style sheets shared by the screens
 content/                   data only, no code
   <board>/                 for example cbse
     grade-<n>/
@@ -39,46 +42,40 @@ docs/
 
 Each grade folder stands alone. If the site outgrows one repository, a grade can move out without changes to the code.
 
-## A page file (draft)
+## A page file
 
 ```json
 {
-  "page": 18,
+  "page": 20,
   "kind": "activity",
-  "title": "One more",
-  "engine": "count-and-choose",
-  "say": "How many birds can you see?",
-  "data": {
-    "rounds": [
-      { "picture": "bird", "count": 3, "choices": [2, 3, 4] }
-    ]
-  },
-  "grownups": "Count real things at home, adding one each time."
+  "title": "Birds and fingers",
+  "picture": "bird",
+  "steps": [
+    { "engine": "match", "say": "Match the birds to the fingers.", "data": { "rounds": [ ... ] } }
+  ],
+  "grownups": "Show a number with your fingers and ask your child to bring that many spoons."
 }
 ```
 
 - `page` is the page number in the printed book, so a child can find it.
-- `kind` is one of:
-  - `activity` – opens an engine.
-  - `listen` – a poem or story page: a short page in our own words, with a link to the official audio or video.
-  - `together` – a craft, game or project to do with a grown-up.
-- `say` is the line the voice speaks. Its sound file is made ahead of time.
-- `data` is checked against the engine's `schema.json` before a page can be merged.
+- `kind` is `activity` (opens one or more engines), `listen` (a poem or story page, in our own words) or `together` (something to do with a grown-up).
+- Each step names an engine and gives it data. The data is checked against the engine's `schema.json` by `node tools/check-content.mjs`.
 
-The format will settle while the first chapter is built.
+The full format is in [CONTENT-GUIDE.md](CONTENT-GUIDE.md); the engines are in [ACTIVITY-GUIDE.md](ACTIVITY-GUIDE.md).
 
 ## How the parts talk
 
 ```
-shelf  ->  book (3D pages)  ->  page view  ->  activity engine
-                                     |               |
-                                  page data      result (done, stars)
-                                     |               |
-                                   core: loader   core: progress
+shelf  ->  book view (3D book)  ->  play view  ->  activity engine
+               |                        |               |
+          paints faces              page data      result (mistakes)
+               |                        |               |
+          core: loader             core: loader    core: progress (stars)
 ```
 
 - `core` loads data and stores progress in the browser (`localStorage`). Nothing leaves the device.
-- `book` shows pages and knows nothing about what an activity does.
+- `book` turns pages. It is handed blank canvases and asks `views` to paint them; it knows nothing about lessons.
+- `views` are the screens. They join the book, the page data and the engines.
 - An engine gets a container, its data and a callback for the result. It knows nothing about books, grades or subjects.
 
 ## The 3D book
@@ -91,7 +88,7 @@ Activities are mostly flat 2D drawing, which is light on cheap phones. An activi
 
 1. One job per file. Aim under 200 lines; 300 is the limit (`node tools/check-file-length.mjs`).
 2. `app/` never contains lesson content. `content/` never contains code.
-3. Libraries are copied into the repository, not loaded from other sites, so the site works offline.
+3. Nothing is loaded from other websites, with one exception: three.js, which comes from the jsDelivr CDN at a fixed version through `app/book/three.js`.
 4. Sound is pre-made files, so every device speaks with the same voice.
 5. Instructions are in English for now. Text lives in data, not code, so other languages can be added later.
 

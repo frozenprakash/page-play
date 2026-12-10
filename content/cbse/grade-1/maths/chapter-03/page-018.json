@@ -1,0 +1,89 @@
+{
+  "page": 18,
+  "kind": "activity",
+  "title": "One more comes",
+  "picture": "kite",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count. Then see what happens when one more comes.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many kites are in the sky?",
+            "show": [{ "picture": "kite", "count": 1 }],
+            "answer": 1,
+            "choices": [1, 2, 3],
+            "hint": "Look closely. There is just one kite."
+          },
+          {
+            "say": "One kite. One more goes up. How many kites now?",
+            "show": [{ "picture": "kite", "count": 1 }, { "picture": "kite", "count": 1 }],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "One and one more make two."
+          },
+          {
+            "say": "Two frogs. One more hops in. How many frogs now?",
+            "show": [{ "picture": "frog", "count": 2 }, { "picture": "frog", "count": 1 }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Count them all. One, two, three."
+          },
+          {
+            "say": "Three boats. One more sails in. How many boats now?",
+            "show": [{ "picture": "boat", "count": 3 }, { "picture": "boat", "count": 1 }],
+            "answer": 4,
+            "choices": [3, 4, 5],
+            "hint": "Three and one more make four."
+          },
+          {
+            "say": "Four ducks. One more swims in. How many ducks now?",
+            "show": [{ "picture": "duck", "count": 4 }, { "picture": "duck", "count": 1 }],
+            "answer": 5,
+            "choices": [3, 4, 5],
+            "hint": "Touch each duck as you count. Four and one more make five."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the group that has one more.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two stars on top. Tap the group with one more.",
+            "show": [{ "picture": "star", "count": 2 }],
+            "options": [
+              { "picture": "star", "count": 1 },
+              { "picture": "star", "count": 3 },
+              { "picture": "star", "count": 5 }
+            ],
+            "answer": 1,
+            "hint": "The top group has two. One more than two is three."
+          },
+          {
+            "say": "Four fish on top. Tap the group with one more.",
+            "show": [{ "picture": "fish", "count": 4 }],
+            "options": [
+              { "picture": "fish", "count": 5 },
+              { "picture": "fish", "count": 3 },
+              { "picture": "fish", "count": 4 }
+            ],
+            "answer": 0,
+            "hint": "One more than four is five. Find five fish."
+          },
+          {
+            "say": "Which number is one more than three?",
+            "show": [{ "number": 3 }],
+            "options": [{ "number": 2 }, { "number": 4 }, { "number": 5 }],
+            "answer": 1,
+            "hint": "Count one, two, three. What comes next?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "When you serve food, add one more piece and ask, \"How many now?\""
+}

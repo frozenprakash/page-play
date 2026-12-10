@@ -1,0 +1,66 @@
+/* trace: a big numeral to trace with a finger, with small things to count above it. */
+
+.trace-show {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  --pic-size: 26px;
+  --item-size: 44px;
+}
+.trace-show .item { width: auto; max-width: 100%; }
+.trace-show .group { width: calc(var(--columns) * var(--pic-size)); }
+.trace-show .item-number { font-size: 34px; }
+.trace-show .hands svg { width: 76px; }
+.trace-show .dots svg { width: 52px; }
+
+/* The pad takes all the room that is left. */
+.trace-pad {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 250px;
+  width: 100%;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.trace-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.trace-svg path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trace-guide { stroke: color-mix(in srgb, var(--ink) 14%, var(--paper)); stroke-width: 3.4; }
+.trace-dash { stroke: var(--muted); stroke-width: 0.28; stroke-dasharray: 0.7 1; }
+.trace-ink { stroke: var(--accent); stroke-width: 3; transition: stroke 0.3s; }
+.trace-arrow { stroke: var(--good); stroke-width: 0.55; }
+.trace-dot { fill: var(--good); stroke: var(--paper); stroke-width: 0.35; }
+.trace-ring {
+  fill: var(--good);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: trace-ring 1.4s ease-out infinite;
+}
+
+@keyframes trace-ring {
+  from { transform: scale(1); opacity: 0.55; }
+  to { transform: scale(2.3); opacity: 0; }
+}
+
+/* The numeral is finished. */
+.trace-svg.is-done .trace-ink { stroke: var(--good); }
+.trace-svg.is-done .trace-here,
+.trace-svg.is-done .trace-dash { display: none; }

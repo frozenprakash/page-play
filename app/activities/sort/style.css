@@ -1,0 +1,117 @@
+/* sort: a tray of things on top, the bins they go into below. */
+
+.sort-tray {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 520px;
+  padding: 8px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 70%, transparent);
+}
+
+/* The place a thing sits in. It keeps its size after the thing has gone to a bin. */
+.sort-slot { display: grid; place-items: center; border-radius: var(--radius); }
+.sort-slot:empty { border: 3px dashed var(--line); }
+
+.sort-thing {
+  position: relative;
+  width: 68px;
+  min-height: 68px;
+  padding: 5px;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  --item-size: 52px;
+  --pic-size: 24px;
+}
+.sort-thing.is-wide { width: 112px; }
+.sort-thing.is-wordy { width: auto; padding: 5px 12px; }
+.sort-thing .item { gap: 0; }
+.sort-thing .item-number { font-size: 40px; }
+.sort-thing .item-text { font-size: 22px; white-space: nowrap; }
+.sort-thing .item-label { font-size: 14px; line-height: 1.2; }
+.sort-thing .item-colour { width: 50px; height: 50px; }
+.sort-thing.is-picked {
+  background: color-mix(in srgb, var(--accent) 18%, var(--paper));
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.25);
+  transform: scale(1.08);
+  z-index: 1;
+}
+.sort-thing.is-dragging { transition: none; z-index: 5; cursor: grabbing; }
+
+/* A thing that has reached its bin becomes a small picture there. */
+.sort-thing.is-placed {
+  width: 38px;
+  min-width: 0;
+  height: 38px;
+  min-height: 0;
+  padding: 2px;
+  border-width: 2px;
+  border-radius: 10px;
+  border-color: var(--good);
+  background: var(--good-bg);
+  pointer-events: none;
+  --item-size: 30px;
+  --pic-size: 10px;
+}
+.sort-thing.is-placed.is-wide { width: 60px; }
+.sort-thing.is-placed.is-wordy { width: auto; min-width: 38px; padding: 2px 5px; }
+.sort-thing.is-placed .item-label { display: none; }
+.sort-thing.is-placed .item-number { font-size: 22px; }
+.sort-thing.is-placed .item-text { font-size: 13px; }
+.sort-thing.is-placed .item-colour { width: 26px; height: 26px; border-radius: 7px; }
+
+.sort-bins {
+  flex: 0 1 auto;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: 520px;
+}
+.sort-bin {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  min-height: 150px;
+  padding: 6px;
+  border-style: dashed;
+  cursor: pointer;
+}
+.sort-bins.is-waiting .sort-bin { border-color: var(--accent); }
+.sort-bin.is-over { background: color-mix(in srgb, var(--accent) 18%, var(--paper)); }
+
+.sort-bin-head {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  --item-size: 52px;
+}
+.sort-bin-head .item { gap: 0; }
+.sort-bin-head .item-label,
+.sort-bin-head .item-text {
+  font-size: 17px;
+  line-height: 1.15;
+  color: var(--ink);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.sort-bin-head .item-text { padding: 8px 0; font-size: 20px; }
+
+.sort-shelf {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 4px;
+  min-height: 46px;
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 2px dashed var(--line);
+}

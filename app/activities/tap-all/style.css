@@ -1,0 +1,49 @@
+/* tap-all: tiles that switch on and off, and a big tick button to check. */
+
+/* The room at the sides is for the ticks that hang over the corners of picked tiles. */
+.tapall-board { max-width: 520px; padding: 8px 8px 0; }
+.tapall-board.tile-row { gap: 8px; }
+
+.tapall-tile {
+  position: relative;
+  width: var(--tile);
+  min-width: 0;
+  min-height: var(--tile);
+  padding: 5px;
+  --item-size: calc(var(--tile) - 22px);
+  --pic-size: calc(var(--tile) / 3);
+}
+.tapall-board.tile-grid .tapall-tile { width: 100%; }
+.tapall-tile.is-wordy { width: auto; min-width: var(--tile); padding: 5px 12px; }
+.tapall-tile .item { gap: 0; }
+.tapall-tile .item-number { font-size: calc(var(--tile) * 0.5); }
+.tapall-tile .item-text { font-size: 22px; white-space: nowrap; }
+.tapall-tile .item-label { font-size: 14px; line-height: 1.2; }
+.tapall-tile .item-colour { width: var(--item-size); height: var(--item-size); }
+
+/* A picked tile is filled in and wears a small tick, so it is clear at a glance. */
+.tapall-tile.is-picked {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 26%, var(--paper));
+}
+.tapall-tile.is-right { border-color: var(--good); background: var(--good-bg); }
+.tapall-tile.is-picked::after {
+  content: "✓";
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+}
+.tapall-tile.is-right::after { background: var(--good); color: var(--paper); }
+
+.tapall-done { flex: none; gap: 10px; grid-auto-flow: column; min-width: 150px; }
+.tapall-tick { font-size: 28px; line-height: 1; }

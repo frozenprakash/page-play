@@ -1,0 +1,101 @@
+{
+  "page": 23,
+  "kind": "activity",
+  "title": "One for each child",
+  "picture": "cap",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Each child needs one. Find the same number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Three children. Tap the group with the same number.",
+            "show": [{ "picture": "girl", "count": 3 }],
+            "options": [{ "picture": "cap", "count": 3 }, { "picture": "cap", "count": 5 }],
+            "answer": 0,
+            "hint": "Give one cap to each child. No cap should be left over."
+          },
+          {
+            "say": "Four children. Tap the group with the same number.",
+            "show": [{ "picture": "boy", "count": 4 }],
+            "options": [
+              { "picture": "plate", "count": 2 },
+              { "picture": "plate", "count": 6 },
+              { "picture": "plate", "count": 4 }
+            ],
+            "answer": 2,
+            "hint": "Count the children. Then find four plates."
+          },
+          {
+            "say": "Five children. Tap the group with the same number.",
+            "show": [{ "picture": "girl", "count": 5 }],
+            "options": [
+              { "picture": "school-bag", "count": 5 },
+              { "picture": "school-bag", "count": 4 },
+              { "picture": "school-bag", "count": 7 }
+            ],
+            "answer": 0,
+            "hint": "Every child gets one bag. Find five bags."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look for more, less and the same.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Three children. Tap the group with more than three.",
+            "show": [{ "picture": "boy", "count": 3 }],
+            "options": [{ "picture": "ball", "count": 2 }, { "picture": "ball", "count": 5 }],
+            "answer": 1,
+            "hint": "Give each child one ball. With five balls, two are left."
+          },
+          {
+            "say": "Five children. Tap the group with less than five.",
+            "show": [{ "picture": "girl", "count": 5 }],
+            "options": [{ "picture": "cycle", "count": 6 }, { "picture": "cycle", "count": 3 }],
+            "answer": 1,
+            "hint": "Three cycles are not enough for five children."
+          },
+          {
+            "say": "Six children. Tap the group with more than six.",
+            "show": [{ "picture": "boy", "count": 6 }],
+            "options": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "kite", "count": 8 },
+              { "picture": "kite", "count": 4 }
+            ],
+            "answer": 1,
+            "hint": "Six is the same. Eight is more than six."
+          },
+          {
+            "say": "Four children. Tap the group with less than four.",
+            "show": [{ "picture": "girl", "count": 4 }],
+            "options": [
+              { "picture": "umbrella", "count": 7 },
+              { "picture": "umbrella", "count": 4 },
+              { "picture": "umbrella", "count": 2 }
+            ],
+            "answer": 2,
+            "hint": "Count each group. Two is less than four."
+          },
+          {
+            "say": "Seven children. Tap the group with the same number.",
+            "show": [{ "picture": "boy", "count": 7 }],
+            "options": [
+              { "picture": "ice-cream", "count": 8 },
+              { "picture": "ice-cream", "count": 7 },
+              { "picture": "ice-cream", "count": 6 }
+            ],
+            "answer": 1,
+            "hint": "Match one ice cream to each child. Find seven."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Lay the table together. Ask if there are enough plates and spoons for everyone."
+}

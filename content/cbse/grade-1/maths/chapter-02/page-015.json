@@ -1,0 +1,13 @@
+{
+  "page": 15,
+  "kind": "listen",
+  "title": "Down the slope",
+  "picture": "orange",
+  "say": "An orange slips out of a basket on a hill. It rolls down the slope all by itself. A box on the same hill does not roll.",
+  "talk": [
+    "Where have you seen a slope?",
+    "Why does a round thing roll down so easily?",
+    "Which of your toys would roll down a slide?"
+  ],
+  "grownups": "After the story, tilt a tray and let your child roll different things down it."
+}

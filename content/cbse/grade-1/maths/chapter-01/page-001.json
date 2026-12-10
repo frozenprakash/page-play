@@ -1,0 +1,13 @@
+{
+  "page": 1,
+  "kind": "listen",
+  "title": "Where is the puppy?",
+  "picture": "dog",
+  "say": "A little puppy loves to hide. Is it on the sofa or under the table? Let us look inside and outside too.",
+  "talk": [
+    "What is on your bed right now?",
+    "What is under your chair?",
+    "What do you keep inside your school bag?"
+  ],
+  "grownups": "Read the poem in the book aloud. Then act out on, under, inside and outside with a toy."
+}

@@ -1,0 +1,125 @@
+{
+  "page": 28,
+  "kind": "activity",
+  "title": "Count and pick",
+  "picture": "gift",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "Count each group. Match it to its number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each group to its number.",
+            "pairs": [
+              { "left": { "picture": "gift", "count": 2 }, "right": { "number": 2 } },
+              { "left": { "picture": "cup", "count": 4 }, "right": { "number": 4 } },
+              { "left": { "picture": "rabbit", "count": 6 }, "right": { "number": 6 } }
+            ],
+            "hint": "Count one group. Then find that number."
+          },
+          {
+            "say": "Match each group to its number.",
+            "pairs": [
+              { "left": { "picture": "orange", "count": 5 }, "right": { "number": 5 } },
+              { "left": { "picture": "rocket", "count": 7 }, "right": { "number": 7 } },
+              { "left": { "picture": "sock", "count": 9 }, "right": { "number": 9 } }
+            ],
+            "hint": "Touch each thing as you count. Then find the number."
+          },
+          {
+            "say": "Match each group to its number.",
+            "pairs": [
+              { "left": { "picture": "pineapple", "count": 3 }, "right": { "number": 3 } },
+              { "left": { "picture": "tin", "count": 6 }, "right": { "number": 6 } },
+              { "left": { "picture": "ant", "count": 8 }, "right": { "number": 8 } },
+              { "left": { "picture": "comb", "count": 9 }, "right": { "number": 9 } }
+            ],
+            "hint": "Count slowly. Start with the smallest group."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Now pick as many as the number says.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap any three fish.",
+            "items": [
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" },
+              { "picture": "fish" }
+            ],
+            "count": 3,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at three."
+          },
+          {
+            "say": "Tap any four kites.",
+            "items": [
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" }
+            ],
+            "count": 4,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at four."
+          },
+          {
+            "say": "Tap any seven hearts.",
+            "items": [
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" },
+              { "picture": "heart" }
+            ],
+            "count": 7,
+            "layout": "grid",
+            "hint": "Count aloud as you tap. Stop at seven."
+          },
+          {
+            "say": "Tap any nine sweets.",
+            "items": [
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" },
+              { "picture": "sweet" }
+            ],
+            "count": 9,
+            "layout": "grid",
+            "hint": "Count as you tap. Only one sweet stays untapped."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put out ten buttons or seeds. Ask your child to give you six."
+}

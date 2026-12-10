@@ -1,0 +1,82 @@
+{
+  "page": 12,
+  "kind": "activity",
+  "title": "Shapes that match",
+  "picture": "dice",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "Some things have the same shape. Join them.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Join the things with the same shape.",
+            "pairs": [
+              { "left": { "picture": "orange" }, "right": { "picture": "tennis-ball" } },
+              { "left": { "picture": "book" }, "right": { "picture": "soap" } },
+              { "left": { "picture": "coin" }, "right": { "picture": "wheel" } }
+            ],
+            "hint": "Look at the shape, not the colour or the size."
+          },
+          {
+            "say": "Join the things with the same shape.",
+            "pairs": [
+              { "left": { "picture": "basketball" }, "right": { "picture": "tomato" } },
+              { "left": { "picture": "dice" }, "right": { "picture": "box" } },
+              { "left": { "picture": "tin" }, "right": { "picture": "paper-roll" } },
+              { "left": { "picture": "ice-cream" }, "right": { "picture": "carrot" } }
+            ],
+            "hint": "Is it like a ball, a box or a tin? Or is one end pointed?"
+          },
+          {
+            "say": "Join the things with the same shape.",
+            "pairs": [
+              { "left": { "picture": "drum" }, "right": { "picture": "tin" } },
+              { "left": { "picture": "biscuit" }, "right": { "picture": "coin" } },
+              { "left": { "picture": "gift" }, "right": { "picture": "dice" } },
+              { "left": { "picture": "basketball" }, "right": { "picture": "orange" } }
+            ],
+            "hint": "Think how each thing would feel in your hands."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Look at the thing on top. Find one shaped like it.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is shaped like the orange?",
+            "show": [ { "picture": "orange" } ],
+            "options": [ { "picture": "ruler" }, { "picture": "basketball" }, { "picture": "book" } ],
+            "answer": 1,
+            "hint": "An orange is round all over, like a ball."
+          },
+          {
+            "say": "Which one is shaped like the tennis ball?",
+            "show": [ { "picture": "tennis-ball" } ],
+            "options": [ { "picture": "tomato" }, { "picture": "tin" }, { "picture": "soap" }, { "picture": "carrot" } ],
+            "answer": 0,
+            "hint": "Find the one that is round all over."
+          },
+          {
+            "say": "Which one is shaped like the coin?",
+            "show": [ { "picture": "coin" } ],
+            "options": [ { "picture": "dice" }, { "picture": "pencil" }, { "picture": "biscuit" }, { "picture": "candle" } ],
+            "answer": 2,
+            "hint": "A coin is round and flat. Find another round, flat thing."
+          },
+          {
+            "say": "Which one is shaped like the wheel?",
+            "show": [ { "picture": "wheel" } ],
+            "options": [ { "picture": "roti" }, { "picture": "box" }, { "picture": "crayon" } ],
+            "answer": 0,
+            "hint": "A wheel is round and flat, like a roti."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put a ball, a box and a tin on the table. Ask your child to find things shaped like each."
+}

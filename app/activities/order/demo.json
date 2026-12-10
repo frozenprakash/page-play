@@ -1,0 +1,13 @@
+{
+  "say": "Put the numbers in order.",
+  "data": {
+    "rounds": [
+      { "say": "Tap the numbers from smallest to biggest.", "cards": [3, 1, 2] },
+      { "cards": [2, 8, 3, 5, 6], "direction": "up", "layout": "row", "hint": "Two is the smallest. Which number comes after it?" },
+      { "say": "Now tap from biggest to smallest.", "cards": [4, 9, 7, 1], "direction": "down" },
+      { "say": "Join the numbers. Start with the smallest.", "cards": [1, 2, 3, 4, 5], "layout": "scatter" },
+      { "say": "Join the numbers. Start with the biggest.", "cards": [6, 2, 9, 4, 7, 5, 1, 8, 3], "direction": "down", "layout": "scatter" },
+      { "say": "Tap the numbers from smallest to biggest.", "cards": [9, 4, 1, 7, 3, 8, 2, 6, 5], "layout": "row" }
+    ]
+  }
+}

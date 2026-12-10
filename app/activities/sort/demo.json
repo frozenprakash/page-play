@@ -1,0 +1,77 @@
+{
+  "say": "Let us sort things.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Does it roll or slide?",
+        "bins": [ { "label": "Rolls", "picture": "ball" }, { "label": "Slides", "picture": "book" } ],
+        "items": [
+          { "item": { "picture": "orange" }, "bin": 0 },
+          { "item": { "picture": "box" }, "bin": 1 },
+          { "item": { "picture": "wheel" }, "bin": 0 },
+          { "item": { "picture": "brick" }, "bin": 1 }
+        ],
+        "hint": "Round things roll. Flat things slide."
+      },
+      {
+        "say": "Is it a fruit, an animal or a thing that moves?",
+        "bins": [
+          { "label": "Fruit", "picture": "basket" },
+          { "label": "Animal", "picture": "tree" },
+          { "label": "Moves", "picture": "wheel" }
+        ],
+        "items": [
+          { "item": { "picture": "mango", "label": "mango" }, "bin": 0 },
+          { "item": { "picture": "cow", "label": "cow" }, "bin": 1 },
+          { "item": { "picture": "bus", "label": "bus" }, "bin": 2 },
+          { "item": { "picture": "banana", "label": "banana" }, "bin": 0 },
+          { "item": { "picture": "goat", "label": "goat" }, "bin": 1 },
+          { "item": { "picture": "cycle", "label": "cycle" }, "bin": 2 },
+          { "item": { "picture": "grapes", "label": "grapes" }, "bin": 0 },
+          { "item": { "picture": "frog", "label": "frog" }, "bin": 1 }
+        ]
+      },
+      {
+        "say": "Is the number small or big?",
+        "bins": [ { "label": "1 to 5" }, { "label": "6 to 10" } ],
+        "items": [
+          { "item": { "number": 2 }, "bin": 0 },
+          { "item": { "number": 9 }, "bin": 1 },
+          { "item": { "dots": 4 }, "bin": 0 },
+          { "item": { "fingers": 7 }, "bin": 1 },
+          { "item": { "picture": "star", "count": 3 }, "bin": 0 },
+          { "item": { "picture": "kite", "count": 8 }, "bin": 1 }
+        ],
+        "hint": "Count first. One to five goes in the first box."
+      },
+      {
+        "say": "Sort by colour.",
+        "bins": [
+          { "label": "Red", "picture": "red-circle" },
+          { "label": "Yellow", "picture": "yellow-circle" },
+          { "label": "Green", "picture": "green-circle" }
+        ],
+        "items": [
+          { "item": { "colour": "red" }, "bin": 0 },
+          { "item": { "picture": "banana" }, "bin": 1 },
+          { "item": { "picture": "leaf" }, "bin": 2 },
+          { "item": { "picture": "tomato" }, "bin": 0 },
+          { "item": { "colour": "yellow" }, "bin": 1 },
+          { "item": { "picture": "cucumber" }, "bin": 2 }
+        ]
+      },
+      {
+        "say": "Is it on or under?",
+        "bins": [ { "label": "On" }, { "label": "Under" } ],
+        "items": [
+          { "item": { "scene": { "thing": "cat", "where": "on", "place": "chair" } }, "bin": 0 },
+          { "item": { "scene": { "thing": "cat", "where": "under", "place": "chair" } }, "bin": 1 },
+          { "item": { "text": "on" }, "bin": 0 },
+          { "item": { "text": "under" }, "bin": 1 },
+          { "item": { "scene": { "thing": "ball", "where": "under", "place": "bed" } }, "bin": 1 }
+        ],
+        "hint": "On means on top. Under means below."
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "page": 2,
+  "kind": "listen",
+  "title": "Up high, down low",
+  "picture": "kite",
+  "say": "A kite flies high above the houses. A parrot sits on top of the tree. Down below, the puppy looks up at them.",
+  "talk": [
+    "What is above your head right now?",
+    "What is at the bottom of your school bag?",
+    "What sits on top of your cupboard?"
+  ],
+  "grownups": "Point up and down as you read. Ask what is above and below things at home."
+}

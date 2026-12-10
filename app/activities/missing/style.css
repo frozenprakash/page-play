@@ -1,0 +1,58 @@
+/* missing: a number line with empty boxes, and a tray of number tiles below. */
+
+.missing-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--cells), minmax(0, 68px));
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 0;
+}
+/* The line the numbers sit on. */
+.missing-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 2px);
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line);
+}
+
+.missing-cell {
+  position: relative;
+  container-type: inline-size;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 3px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  font-weight: 800;
+  line-height: 1;
+  font-size: 24px;
+  font-size: clamp(20px, 46cqw, 34px);
+}
+.missing-cell.is-gap { border-style: dashed; background: var(--bg); }
+.missing-cell.is-now {
+  border-style: solid;
+  border-color: var(--accent);
+  animation: missing-pulse 1.2s ease-in-out infinite;
+}
+.missing-cell.is-filled { border-style: solid; border-color: var(--good); background: var(--good-bg); }
+
+@keyframes missing-pulse {
+  50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 35%, transparent); }
+}
+
+.missing-tray { margin-top: 10px; }
+.missing-tile {
+  width: 76px;
+  height: 76px;
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1;
+}
+.missing-tile.is-used { visibility: hidden; }

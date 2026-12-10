@@ -1,0 +1,100 @@
+{
+  "page": 19,
+  "kind": "activity",
+  "title": "One more, up to nine",
+  "picture": "balloon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "More and more are coming. Count how many now.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Five cars. One more drives in. How many cars now?",
+            "show": [{ "picture": "car", "count": 5 }, { "picture": "car", "count": 1 }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Five and one more make six."
+          },
+          {
+            "say": "Six bees. One more flies in. How many bees now?",
+            "show": [{ "picture": "bee", "count": 6 }, { "picture": "bee", "count": 1 }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each bee as you count. Six and one more make seven."
+          },
+          {
+            "say": "Seven balloons. One more floats up. How many balloons now?",
+            "show": [{ "picture": "balloon", "count": 7 }, { "picture": "balloon", "count": 1 }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Seven and one more make eight."
+          },
+          {
+            "say": "Eight ants. One more walks in. How many ants now?",
+            "show": [{ "picture": "ant", "count": 8 }, { "picture": "ant", "count": 1 }],
+            "answer": 9,
+            "choices": [7, 8, 9],
+            "hint": "Count slowly. Eight and one more make nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now think about the numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is one more than five?",
+            "show": [{ "number": 5 }],
+            "options": [{ "number": 4 }, { "number": 6 }, { "number": 7 }],
+            "answer": 1,
+            "hint": "Count up to five. The next number is six."
+          },
+          {
+            "say": "Which number is one more than seven?",
+            "show": [{ "number": 7 }],
+            "options": [{ "number": 8 }, { "number": 6 }, { "number": 9 }],
+            "answer": 0,
+            "hint": "Count up to seven. What do you say next?"
+          },
+          {
+            "say": "Which number is one more than eight?",
+            "show": [{ "number": 8 }],
+            "options": [{ "number": 7 }, { "number": 6 }, { "number": 9 }],
+            "answer": 2,
+            "hint": "After eight comes nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Count up. Each number is one more.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count up. Which number comes next?",
+            "sequence": [4, 5, 6, null],
+            "tray": [7, 8, 9],
+            "hint": "Say the numbers aloud. After six comes seven."
+          },
+          {
+            "say": "Count up. Which number comes next?",
+            "sequence": [6, 7, 8, null],
+            "tray": [9, 5, 4],
+            "hint": "After eight comes nine."
+          },
+          {
+            "say": "Count up. Fill both gaps.",
+            "sequence": [5, null, 7, null, 9],
+            "tray": [6, 8, 4],
+            "hint": "One more than five is six. One more than seven is eight."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Climb nine steps together. Stop anywhere and ask what one more step makes."
+}

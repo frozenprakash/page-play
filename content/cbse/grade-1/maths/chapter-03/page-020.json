@@ -1,0 +1,81 @@
+{
+  "page": 20,
+  "kind": "activity",
+  "title": "Count on your fingers",
+  "picture": "sunflower",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Count the things. Find the hand with that many fingers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many mangoes? Tap the hand that shows it.",
+            "show": [{ "picture": "mango", "count": 3 }],
+            "options": [{ "fingers": 3 }, { "fingers": 5 }, { "fingers": 2 }],
+            "answer": 0,
+            "hint": "Count three mangoes. Now count the fingers that are up."
+          },
+          {
+            "say": "How many sunflowers? Tap the hand that shows it.",
+            "show": [{ "picture": "sunflower", "count": 5 }],
+            "options": [{ "fingers": 4 }, { "fingers": 5 }, { "fingers": 6 }],
+            "answer": 1,
+            "hint": "Five sunflowers. One full hand has five fingers."
+          },
+          {
+            "say": "How many fish? Tap the hands that show it.",
+            "show": [{ "picture": "fish", "count": 6 }],
+            "options": [{ "fingers": 8 }, { "fingers": 7 }, { "fingers": 6 }],
+            "answer": 2,
+            "hint": "Six fish. Six is one full hand and one more finger."
+          },
+          {
+            "say": "How many caps? Tap the hands that show it.",
+            "show": [{ "picture": "cap", "count": 8 }],
+            "options": [{ "fingers": 9 }, { "fingers": 8 }, { "fingers": 7 }],
+            "answer": 1,
+            "hint": "Count the caps slowly. Then count the fingers that are up."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Match each group to the right fingers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match the balls to the fingers.",
+            "pairs": [
+              { "left": { "picture": "ball", "count": 2 }, "right": { "fingers": 2 } },
+              { "left": { "picture": "ball", "count": 4 }, "right": { "fingers": 4 } },
+              { "left": { "picture": "ball", "count": 5 }, "right": { "fingers": 5 } }
+            ],
+            "hint": "Count the balls first. Then find that many fingers."
+          },
+          {
+            "say": "Match the leaves to the fingers.",
+            "pairs": [
+              { "left": { "picture": "leaf", "count": 3 }, "right": { "fingers": 3 } },
+              { "left": { "picture": "leaf", "count": 6 }, "right": { "fingers": 6 } },
+              { "left": { "picture": "leaf", "count": 7 }, "right": { "fingers": 7 } }
+            ],
+            "hint": "Count one group of leaves. Then look for the same fingers."
+          },
+          {
+            "say": "Match the shells to the fingers.",
+            "pairs": [
+              { "left": { "picture": "shell", "count": 4 }, "right": { "fingers": 4 } },
+              { "left": { "picture": "shell", "count": 6 }, "right": { "fingers": 6 } },
+              { "left": { "picture": "shell", "count": 8 }, "right": { "fingers": 8 } },
+              { "left": { "picture": "shell", "count": 9 }, "right": { "fingers": 9 } }
+            ],
+            "hint": "Touch each shell as you count. Then count the fingers."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At snack time, hold up some fingers and ask your child to take that many biscuits."
+}

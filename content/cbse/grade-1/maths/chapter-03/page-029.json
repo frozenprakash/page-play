@@ -1,0 +1,74 @@
+{
+  "page": 29,
+  "kind": "activity",
+  "title": "Numbers in order",
+  "picture": "ladder",
+  "steps": [
+    {
+      "engine": "order",
+      "say": "Join the numbers in order. Start at one.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers in order, from one to five.",
+            "cards": [3, 1, 5, 2, 4],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Find one first. Then two, then three."
+          },
+          {
+            "say": "Tap the numbers in order, from one to seven.",
+            "cards": [6, 2, 7, 4, 1, 5, 3],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Say the numbers aloud as you go."
+          },
+          {
+            "say": "Tap the numbers in order, from one to nine.",
+            "cards": [5, 9, 2, 7, 1, 8, 4, 6, 3],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Count from one. Look for the next number each time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "say": "These numbers are mixed up. Put them in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [4, 1, 3],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Which number is the smallest? Tap that first."
+          },
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [7, 2, 9, 5],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Count from one. Tap each number when you say it."
+          },
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [6, 3, 9, 1, 4],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Find the smallest number first. Then the next one."
+          },
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [8, 5, 2, 7, 3, 6],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Count from one. Tap each number when you say it."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write 1 to 9 on bits of paper. Mix them up and line them up together."
+}

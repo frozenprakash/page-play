@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Items</title>
+<!-- Shows the drawn items (hands, dots, scenes) at a readable size, to check how they look. -->
+<link rel="stylesheet" href="../app/ui/base.css">
+<link rel="stylesheet" href="../app/ui/activity.css">
+<style>
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; padding: 12px; }
+  .tile { min-height: 150px; }
+</style>
+</head>
+<body>
+<div id="grid"></div>
+<script type="module">
+  import { renderItem } from "../app/activities/shared/items.js";
+  const grid = document.getElementById("grid");
+  const items = [];
+  for (let n = 0; n <= 10; n += 1) items.push({ fingers: n, label: `${n} fingers` });
+  for (let n = 0; n <= 10; n += 1) items.push({ dots: n, label: `${n} dots` });
+  for (const where of ["on", "under", "inside", "outside", "above", "below", "beside"]) {
+    items.push({ scene: { thing: "cat", where, place: "box" }, label: where });
+  }
+  for (const item of items) {
+    const tile = document.createElement("div");
+    tile.className = "tile";
+    tile.append(renderItem(item));
+    grid.append(tile);
+  }
+</script>
+</body>
+</html>

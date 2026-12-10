@@ -1,0 +1,116 @@
+{
+  "page": 32,
+  "kind": "activity",
+  "title": "Make a number",
+  "picture": "watermelon",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Pick some food. Count as you pick.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap any five fruits for your plate.",
+            "items": [
+              { "picture": "mango" },
+              { "picture": "apple" },
+              { "picture": "banana" },
+              { "picture": "orange" },
+              { "picture": "grapes" },
+              { "picture": "pineapple" },
+              { "picture": "watermelon" },
+              { "picture": "strawberry" }
+            ],
+            "count": 5,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at five."
+          },
+          {
+            "say": "Tap any three vegetables for the basket.",
+            "items": [
+              { "picture": "carrot" },
+              { "picture": "brinjal" },
+              { "picture": "tomato" },
+              { "picture": "potato" },
+              { "picture": "onion" },
+              { "picture": "cucumber" },
+              { "picture": "corn" }
+            ],
+            "count": 3,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at three."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Two groups can join to make a number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap two groups that make five together.",
+            "options": [
+              { "picture": "kite", "count": 2 },
+              { "picture": "kite", "count": 3 },
+              { "picture": "kite", "count": 4 }
+            ],
+            "answer": [0, 1],
+            "hint": "Count two groups together. Two and three make five."
+          },
+          {
+            "say": "Tap two groups that make six together.",
+            "options": [
+              { "picture": "cup", "count": 5 },
+              { "picture": "cup", "count": 2 },
+              { "picture": "cup", "count": 4 }
+            ],
+            "answer": [1, 2],
+            "hint": "Count two groups together. Two and four make six."
+          },
+          {
+            "say": "Tap two groups that make eight together.",
+            "options": [
+              { "picture": "shell", "count": 5 },
+              { "picture": "shell", "count": 1 },
+              { "picture": "shell", "count": 3 }
+            ],
+            "answer": [0, 2],
+            "hint": "Count two groups together. Five and three make eight."
+          },
+          {
+            "say": "Tap two groups that make nine together.",
+            "options": [
+              { "picture": "fish", "count": 2 },
+              { "picture": "fish", "count": 6 },
+              { "picture": "fish", "count": 3 }
+            ],
+            "answer": [1, 2],
+            "hint": "Count two groups together. Six and three make nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "One last look at more and less.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group that has less.",
+            "options": [{ "picture": "shirt", "count": 8 }, { "picture": "cap", "count": 7 }],
+            "answer": 1,
+            "hint": "Count each group. Seven is less than eight."
+          },
+          {
+            "say": "Tap the group that has more.",
+            "options": [{ "picture": "sock", "count": 9 }, { "picture": "shoe", "count": 8 }],
+            "answer": 0,
+            "hint": "Count each group. Nine is more than eight."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make number cards from 1 to 9. Stick that many seeds or bindis on each card."
+}

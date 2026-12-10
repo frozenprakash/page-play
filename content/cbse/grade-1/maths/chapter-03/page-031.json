@@ -1,0 +1,84 @@
+{
+  "page": 31,
+  "kind": "activity",
+  "title": "Count and write",
+  "picture": "lemon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count carefully. Tap the right number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many red squares?",
+            "show": [
+              { "picture": "red-square", "count": 4 },
+              { "picture": "green-square", "count": 3 }
+            ],
+            "answer": 4,
+            "choices": [3, 4, 7],
+            "hint": "Count only the red squares. Leave out the green ones."
+          },
+          {
+            "say": "How many yellow circles?",
+            "show": [
+              { "picture": "green-circle", "count": 2 },
+              { "picture": "yellow-circle", "count": 6 }
+            ],
+            "answer": 6,
+            "choices": [2, 6, 8],
+            "hint": "Count only the yellow circles."
+          },
+          {
+            "say": "How many strawberries?",
+            "show": [{ "picture": "strawberry", "count": 7, "layout": "scatter" }],
+            "answer": 7,
+            "choices": [6, 7, 8],
+            "hint": "Touch each strawberry once as you count."
+          },
+          {
+            "say": "How many lemons?",
+            "show": [{ "picture": "lemon", "count": 8, "layout": "scatter" }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Count slowly. Do not count any lemon twice."
+          },
+          {
+            "say": "How many cows?",
+            "show": [{ "picture": "cow", "count": 9, "layout": "scatter" }],
+            "answer": 9,
+            "choices": [7, 8, 9],
+            "hint": "Start at one side. Count every cow once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Now write the numbers you counted.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Seven strawberries. Trace the number seven.",
+            "glyph": "7",
+            "show": [{ "picture": "strawberry", "count": 7 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Eight lemons. Trace the number eight.",
+            "glyph": "8",
+            "show": [{ "picture": "lemon", "count": 8 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Nine cows. Trace the number nine.",
+            "glyph": "9",
+            "show": [{ "picture": "cow", "count": 9 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On a walk, count steps or parked autos. Then write the number together."
+}

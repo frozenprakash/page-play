@@ -1,0 +1,60 @@
+/* The shelf: the first screen, with one cover per book. */
+
+.shelf {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 28px 16px 20px;
+  text-align: center;
+  overflow-y: auto;
+}
+.shelf-title { margin: 0; font-size: clamp(40px, 12vw, 64px); line-height: 1; }
+.shelf-tagline { margin: 0; font-size: 20px; color: var(--muted); max-width: 22em; }
+
+.shelf-books {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  padding: 18px 0 26px;
+  width: 100%;
+  border-bottom: 10px solid var(--line);
+  border-radius: 0 0 6px 6px;
+}
+
+.cover {
+  width: min(62vw, 220px);
+  aspect-ratio: 3 / 4;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px 16px 16px 8px;
+  border-left: 12px solid rgb(0 0 0 / 0.18);
+  background: var(--cover);
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgb(0 0 0 / 0.22);
+  transition: transform 0.15s;
+}
+.cover:hover, .cover:focus-visible { transform: translateY(-6px) rotate(-1deg); }
+.cover-title { font-size: 34px; font-weight: 800; line-height: 1.05; }
+.cover-grade { font-size: 18px; font-weight: 700; opacity: 0.92; }
+.cover-picture {
+  flex: 1;
+  min-height: 0;
+  width: 76%;
+  margin: 6px 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.92);
+  aspect-ratio: 1;
+}
+.cover-picture .pic { width: 68%; height: auto; }
+.cover-progress { font-size: 15px; font-weight: 700; opacity: 0.92; }
+
+.shelf-footer { margin-top: auto; font-size: 14px; color: var(--muted); max-width: 34em; }

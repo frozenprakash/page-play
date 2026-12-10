@@ -1,0 +1,125 @@
+/* Colours, type and the parts shared by every screen. */
+
+:root {
+  --bg: #fff6e6;
+  --paper: #ffffff;
+  --ink: #1d3557;
+  --muted: #5b6b82;
+  --line: #ecdcc0;
+  --accent: #e85d04;
+  --accent-ink: #ffffff;
+  --good: #2a9d8f;
+  --good-bg: #dff4f0;
+  --bad: #d1495b;
+  --bad-bg: #fde4e7;
+  --star: #ffb703;
+  --radius: 18px;
+  --font: "Baloo 2", "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141b27;
+    --paper: #1e2838;
+    --ink: #eaf0f8;
+    --muted: #a5b3c8;
+    --line: #2e3c53;
+    --accent: #ff9a4d;
+    --accent-ink: #1b1300;
+    --good: #4fd1bd;
+    --good-bg: #15393a;
+    --bad: #ff8fa0;
+    --bad-bg: #40202a;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 18px;
+  line-height: 1.4;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+#app {
+  min-height: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top, 0) env(safe-area-inset-right, 0) env(safe-area-inset-bottom, 0) env(safe-area-inset-left, 0);
+}
+
+button { font: inherit; color: inherit; cursor: pointer; }
+img { display: block; user-select: none; -webkit-user-drag: none; }
+a { color: var(--accent); }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* The bar at the top of the book and activity screens. */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  min-height: 60px;
+}
+.top-bar h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.15;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.round-button {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.big-button {
+  min-height: 56px;
+  padding: 10px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-grid;
+  place-items: center;
+}
+.big-button.is-quiet {
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--line);
+}
+
+.notice {
+  margin: auto;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

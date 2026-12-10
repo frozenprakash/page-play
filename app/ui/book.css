@@ -1,0 +1,81 @@
+/* The book screen: the book in the middle, arrows at the sides, page strip below. */
+
+.book-screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+}
+.book-stage {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  touch-action: none;
+}
+
+.turn-button {
+  flex: none;
+  width: 44px;
+  height: 72px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* On an upright phone the arrows sit over the book's lower corners to save width. */
+@media (max-width: 560px) {
+  .book-screen { position: relative; padding: 0; }
+  .turn-button {
+    position: absolute;
+    bottom: 6px;
+    z-index: 2;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    opacity: 0.92;
+  }
+  .turn-prev { left: 8px; }
+  .turn-next { right: 8px; }
+}
+
+.page-strip {
+  flex: none;
+  display: flex;
+  gap: 12px;
+  padding: 8px 12px 10px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  border-top: 2px solid var(--line);
+}
+.strip-chapter { flex: none; display: flex; flex-direction: column; gap: 4px; }
+.strip-chapter-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--chapter);
+  white-space: nowrap;
+  position: sticky;
+  left: 0;
+  align-self: flex-start;
+}
+.strip-pages { display: flex; gap: 6px; }
+.strip-page {
+  flex: none;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 6px;
+  border: 2px solid var(--line);
+  border-bottom: 5px solid var(--chapter);
+  border-radius: 10px;
+  background: var(--paper);
+  font-size: 18px;
+  font-weight: 800;
+}
+.strip-page.is-done { background: var(--good-bg); }
+.strip-page.is-done::after { content: "★"; color: var(--star); font-size: 12px; margin-left: 2px; vertical-align: top; }
+.strip-page.is-current { border-color: var(--accent); outline: 3px solid var(--accent); outline-offset: 1px; }
