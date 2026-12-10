@@ -4,6 +4,7 @@
 import { el } from "../core/dom.js";
 import { pictureEl } from "../core/pictures.js";
 import { say } from "../core/audio.js";
+import { cardSpeech } from "../core/spoken.js";
 
 function list(className, heading, lines) {
   if (!lines?.length) return null;
@@ -23,7 +24,7 @@ export function grownupsNote(text) {
 // Shows the card and calls onDone when the child taps the Done button.
 export function showCard(root, page, onDone) {
   const isListen = page.kind === "listen";
-  const speech = isListen ? [page.say, ...(page.talk || [])].join(" ") : page.say;
+  const speech = cardSpeech(page);
 
   root.replaceChildren(
     el(

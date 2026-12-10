@@ -2,6 +2,8 @@
 // The voice plays a ready-made sound file when one exists for the line,
 // and falls back to the device's own speech when it does not.
 
+import { playPageTurn } from "./paper-sound.js";
+
 const VOICE_ROOT = new URL("../../assets/shared/voice/", import.meta.url);
 let voiceIndex = null; // line of text -> file name
 let playing = null;
@@ -65,6 +67,7 @@ export function say(text) {
 }
 
 // Short sounds, made with tones so no sound files are needed.
+// "turn" is the page-turn sound, made in paper-sound.js.
 const TUNES = {
   tap: [[660, 0.05]],
   good: [[523, 0.09], [784, 0.14]],
@@ -76,8 +79,9 @@ let audioContext = null;
 export function sfx(name) {
   const tune = TUNES[name];
   const Context = window.AudioContext || window.webkitAudioContext;
-  if (!tune || !Context) return;
+  if (!Context || (!tune && name !== "turn")) return;
   audioContext ||= new Context();
+  if (name === "turn") return playPageTurn(audioContext);
   let time = audioContext.currentTime;
   for (const [frequency, length] of tune) {
     const tone = audioContext.createOscillator();

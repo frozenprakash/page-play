@@ -31,8 +31,7 @@ export async function showShelf(root) {
       el(
         "footer",
         { class: "shelf-footer" },
-        "Free and open source. An independent project, not affiliated with NCERT, CBSE or any school. ",
-        el("a", { href: "PLAN.html", text: "About the project" })
+        "Free to use. An independent project, not affiliated with NCERT, CBSE or any school."
       )
     )
   );

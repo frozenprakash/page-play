@@ -49,6 +49,7 @@ export async function showBook(root, bookId, startPage) {
       sfx("tap");
       go({ view: "play", bookId, page });
     },
+    onTurn: () => sfx("turn"),
     onChange(visible) {
       const pages = visiblePages(visible);
       strip.setCurrent(pages);

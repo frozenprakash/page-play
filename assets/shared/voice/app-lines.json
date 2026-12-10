@@ -1,0 +1,19 @@
+{
+  "note": "Fixed lines that the code speaks (not written in any page). Add a line here when an engine or screen speaks a new fixed line, then run: node tools/make-voice.mjs",
+  "lines": [
+    "Not quite. Try again.",
+    "Count again. Touch each one as you count.",
+    "Count along the line. Which number comes here?",
+    "Look for the smallest number that is left.",
+    "Look for the biggest number that is left.",
+    "Tap the ones that fit. Then tap the tick.",
+    "Some of these do not fit. Tap them again to take them off.",
+    "Good so far. There are more to find.",
+    "Tap the ones you need. Then tap the tick.",
+    "Count the ones you tapped. Is that the right number?",
+    "Well done!",
+    "Great work!",
+    "You did it!"
+  ],
+  "numbersUpTo": 20
+}

@@ -11,7 +11,7 @@ import { attachInput } from "./input.js";
 const FOV = 16; // a narrow lens: little distortion, but a lifted page still looms
 const SPREAD_MARGIN = 1.09; // air around the open book
 
-export function createBook3D({ root, state, faceSize, drawFace, onFaceTap }) {
+export function createBook3D({ root, state, faceSize, drawFace, onFaceTap, onTurn }) {
   const canvas = document.createElement("canvas");
   canvas.style.cssText = "position:absolute;inset:0;width:100%;height:100%;display:block";
   const pixelRatio = () => Math.min(window.devicePixelRatio || 1, 2);
@@ -46,7 +46,7 @@ export function createBook3D({ root, state, faceSize, drawFace, onFaceTap }) {
     if (!frame) frame = requestAnimationFrame(draw);
   }
 
-  const turner = createTurner({ state, getPagePx: () => pagePx, requestRender, onSettle });
+  const turner = createTurner({ state, getPagePx: () => pagePx, requestRender, onSettle, onTurn });
 
   function draw(now) {
     frame = 0;

@@ -9,7 +9,7 @@ const SWIPE = 40; // px of sideways drag that turns the page
 const FLING = 0.35; // px per ms
 const LEAVE_MS = 300; // matches the transition in style.css
 
-export function createBookFlat({ root, state, faceSize, drawFace, onFaceTap }) {
+export function createBookFlat({ root, state, faceSize, drawFace, onFaceTap, onTurn }) {
   const faces = createFaceCache({ size: faceSize, drawFace });
   const stage = document.createElement("div");
   stage.className = "pp-flat";
@@ -67,6 +67,7 @@ export function createBookFlat({ root, state, faceSize, drawFace, onFaceTap }) {
     const from = state.pos;
     if (target === from) return;
     state.setPos(target);
+    if (animated) onTurn();
     show(animated ? Math.sign(target - from) : 0);
   }
 

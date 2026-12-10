@@ -43,7 +43,7 @@ function webglWorks() {
 
 export function createBook(container, options = {}) {
   const { faceCount, startFace = 0, drawFace, mode = "auto" } = options;
-  const { onFaceTap = noop, onChange = noop } = options;
+  const { onFaceTap = noop, onChange = noop, onTurn = noop } = options;
   if (!(container instanceof Element)) throw new TypeError("createBook: container must be an element");
   if (!Number.isInteger(faceCount) || faceCount < 1) throw new TypeError("createBook: faceCount must be 1 or more");
   if (typeof drawFace !== "function") throw new TypeError("createBook: drawFace must be a function");
@@ -55,7 +55,7 @@ export function createBook(container, options = {}) {
   container.appendChild(root);
 
   const state = createState({ faceCount, startFace, onChange });
-  const parts = { root, state, drawFace, onFaceTap, faceSize: pickFaceSize() };
+  const parts = { root, state, drawFace, onFaceTap, onTurn, faceSize: pickFaceSize() };
 
   let view = null;
   const want3d = mode === "3d" || (mode !== "flat" && !prefersReducedMotion());

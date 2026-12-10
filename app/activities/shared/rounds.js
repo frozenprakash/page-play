@@ -1,6 +1,8 @@
 // Runs an activity round by round, so each engine only has to draw one round.
 // It speaks and shows the question, counts mistakes, moves on, and reports the result.
 
+import { openingLine } from "../../core/spoken.js";
+
 const NEXT_ROUND_DELAY = 900;
 const DEFAULT_HINT = "Not quite. Try again.";
 
@@ -42,9 +44,7 @@ export function runRounds(ctx, renderRound) {
   function showRound() {
     cleanup();
     const round = rounds[index];
-    const spoken = index === 0 && ctx.intro && round.say && round.say !== ctx.intro
-      ? `${ctx.intro} ${round.say}`
-      : round.say || question;
+    const spoken = index === 0 ? openingLine(ctx.intro, round.say) : round.say || question;
     question = round.say || question;
     promptText.textContent = question;
     hintLine.textContent = "";

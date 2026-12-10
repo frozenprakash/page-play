@@ -18,7 +18,7 @@ export const SINGLE_END = 0.62;
 const easeInOut = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
 const easeOut = (k) => 1 - Math.pow(1 - k, 3);
 
-export function createTurner({ state, getPagePx, requestRender, onSettle }) {
+export function createTurner({ state, getPagePx, requestRender, onSettle, onTurn }) {
   const view = { a: 0, b: 1, t: 0, grabV: -0.3 };
   let anim = null;
   let drag = null;
@@ -78,6 +78,7 @@ export function createTurner({ state, getPagePx, requestRender, onSettle }) {
       requestRender();
       return;
     }
+    onTurn();
     const forward = target > from;
     view.a = forward ? from : target;
     view.b = forward ? target : from;
@@ -156,6 +157,7 @@ export function createTurner({ state, getPagePx, requestRender, onSettle }) {
       if (!drag) return;
       const over = velocityX < -FLING || (velocityX <= FLING && drag.slide > 0.5);
       drag = null;
+      if ((over ? view.b : view.a) !== state.pos) onTurn(); // the page is going over, not back
       const to = over ? end() : 0;
       if (view.t === to) commit(over);
       else animate(to, Math.max(160, TURN_MS * 0.8 * Math.abs(to - view.t)), easeOut);

@@ -2,3 +2,11 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+_site/
+
+# Plans, guides and notes stay on the PC for now, not in git.
+# The two exceptions are licence notices that must travel with the files.
+*.md
+PLAN.html
+!LICENSE-CONTENT.md
+!assets/shared/pictures/CREDITS.md
