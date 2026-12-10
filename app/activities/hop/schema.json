@@ -1,0 +1,15 @@
+{
+  "title": "hop round",
+  "type": "object",
+  "required": ["from", "hops"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "from": { "type": "integer", "minimum": 1, "maximum": 20 },
+    "hops": { "type": "integer", "minimum": 1, "maximum": 19 },
+    "direction": { "enum": ["forward", "back"] },
+    "upTo": { "enum": [10, 20] },
+    "hopper": { "type": "string" }
+  },
+  "additionalProperties": false
+}

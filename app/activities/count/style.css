@@ -24,3 +24,12 @@
   font-weight: 800;
   line-height: 1;
 }
+
+/* When the things to count do not fit, they get smaller a step at a time (see shared/fit.js). */
+.stage.tight-1 .count-show { --pic-size: 42px; --item-size: 104px; gap: 12px; }
+.stage.tight-2 .count-show { --pic-size: 33px; --item-size: 92px; gap: 10px; }
+.stage.tight-3 .count-show { --pic-size: 26px; --item-size: 76px; gap: 6px; }
+.stage.tight-1 .count-show .hands svg { max-width: 104px; }
+.stage.tight-2 .count-show .hands svg { max-width: 92px; }
+.stage.tight-3 .count-show .hands svg { max-width: 76px; }
+.stage.tight-3 .count-tile { width: 72px; height: 72px; font-size: 38px; }

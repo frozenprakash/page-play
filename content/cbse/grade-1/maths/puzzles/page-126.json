@@ -1,0 +1,109 @@
+{
+  "page": 126,
+  "kind": "activity",
+  "title": "Pick, share and spot",
+  "picture": "sweet",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Pick numbers that add up just right.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap two numbers that make 13.",
+            "options": [{ "number": 6 }, { "number": 9 }, { "number": 4 }, { "number": 5 }],
+            "answer": [1, 2],
+            "hint": "Add two numbers. If it is not right, try another pair."
+          },
+          {
+            "say": "Tap two numbers that make 16.",
+            "options": [{ "number": 7 }, { "number": 8 }, { "number": 9 }, { "number": 5 }],
+            "answer": [0, 2],
+            "hint": "Add two numbers. If it is not right, try another pair."
+          },
+          {
+            "say": "Tap three numbers that make 12.",
+            "options": [{ "number": 5 }, { "number": 3 }, { "number": 6 }, { "number": 4 }],
+            "answer": [0, 1, 3],
+            "hint": "Add three numbers. If it is too much, swap one."
+          },
+          {
+            "say": "Tap three numbers that make 15.",
+            "options": [{ "number": 7 }, { "number": 9 }, { "number": 2 }, { "number": 6 }],
+            "answer": [0, 2, 3],
+            "hint": "Add three numbers. If it is too much, swap one."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now share things out in equal groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Share 12 sweets, 3 on each plate. How many plates do you need?",
+            "show": [{ "picture": "sweet", "count": 12 }],
+            "answer": 4,
+            "choices": [3, 4, 6],
+            "hint": "Count three at a time. How many threes did you count?"
+          },
+          {
+            "say": "Share 10 bananas, 2 for each monkey. How many monkeys get bananas?",
+            "show": [{ "picture": "banana", "count": 10 }],
+            "answer": 5,
+            "choices": [2, 5, 8],
+            "hint": "Count two at a time. How many twos did you count?"
+          },
+          {
+            "say": "Pack 15 eggs, 5 in each box. How many boxes do you need?",
+            "show": [{ "picture": "egg", "count": 15 }],
+            "answer": 3,
+            "choices": [3, 5, 10],
+            "hint": "Count five at a time. How many fives did you count?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "One of these is not like the others.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one does not belong?",
+            "options": [
+              { "picture": "mango" },
+              { "picture": "banana" },
+              { "picture": "bus" },
+              { "picture": "apple" }
+            ],
+            "answer": 2,
+            "hint": "Three of them are alike. Find the different one."
+          },
+          {
+            "options": [
+              { "picture": "boat" },
+              { "picture": "car" },
+              { "picture": "auto" },
+              { "picture": "bus" }
+            ],
+            "answer": 0,
+            "hint": "Three of them are alike. Find the different one."
+          },
+          {
+            "options": [
+              { "scene": { "thing": "cat", "where": "on", "place": "chair" } },
+              { "scene": { "thing": "cat", "where": "on", "place": "box" } },
+              { "scene": { "thing": "cat", "where": "on", "place": "bench" } },
+              { "scene": { "thing": "cat", "where": "under", "place": "bed" } }
+            ],
+            "answer": 3,
+            "hint": "Three of them are alike. Find the different one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Share out peanuts equally at snack time. Ask how many each person gets."
+}

@@ -1,0 +1,139 @@
+{
+  "page": 100,
+  "kind": "activity",
+  "title": "What comes next?",
+  "picture": "kite",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "Look for what repeats in each row.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [
+              { "picture": "kite" },
+              { "picture": "balloon" },
+              { "picture": "kite" },
+              { "picture": "balloon" },
+              { "picture": "kite" },
+              null
+            ],
+            "fill": [{ "picture": "balloon" }],
+            "tray": [{ "picture": "balloon" }, { "picture": "kite" }, { "picture": "bell" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "picture": "bell" },
+              { "picture": "lantern" },
+              { "picture": "bell" },
+              { "picture": "lantern" },
+              null
+            ],
+            "fill": [{ "picture": "bell" }],
+            "tray": [{ "picture": "lantern" }, { "picture": "flower" }, { "picture": "bell" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "picture": "shell" },
+              { "picture": "shell" },
+              { "picture": "feather" },
+              { "picture": "shell" },
+              { "picture": "shell" },
+              { "picture": "feather" },
+              { "picture": "shell" },
+              null
+            ],
+            "fill": [{ "picture": "shell" }],
+            "tray": [{ "picture": "feather" }, { "picture": "shell" }, { "picture": "leaf" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "picture": "drum" },
+              { "picture": "flag" },
+              { "picture": "flag" },
+              { "picture": "drum" },
+              { "picture": "flag" },
+              { "picture": "flag" },
+              { "picture": "drum" },
+              null
+            ],
+            "fill": [{ "picture": "flag" }],
+            "tray": [{ "picture": "flag" }, { "picture": "drum" }, { "picture": "star" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "picture": "candle" },
+              { "picture": "candle" },
+              { "picture": "gift" },
+              { "picture": "candle" },
+              { "picture": "candle" },
+              { "picture": "gift" },
+              null
+            ],
+            "fill": [{ "picture": "candle" }],
+            "tray": [{ "picture": "gift" }, { "picture": "candle" }, { "picture": "balloon" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "say": "Now two things are missing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fill both gaps.",
+            "row": [
+              { "picture": "balloon" },
+              { "picture": "gift" },
+              { "picture": "balloon" },
+              { "picture": "gift" },
+              null,
+              null
+            ],
+            "fill": [{ "picture": "balloon" }, { "picture": "gift" }],
+            "tray": [{ "picture": "gift" }, { "picture": "cake" }, { "picture": "balloon" }],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          },
+          {
+            "row": [
+              { "picture": "rose" },
+              { "picture": "rose" },
+              { "picture": "sunflower" },
+              { "picture": "rose" },
+              null,
+              null,
+              { "picture": "rose" },
+              { "picture": "rose" }
+            ],
+            "fill": [{ "picture": "rose" }, { "picture": "sunflower" }],
+            "tray": [{ "picture": "sunflower" }, { "picture": "rose" }, { "picture": "tulip" }],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          },
+          {
+            "row": [
+              { "picture": "lantern" },
+              { "picture": "kite" },
+              { "picture": "drum" },
+              { "picture": "lantern" },
+              { "picture": "kite" },
+              { "picture": "drum" },
+              null,
+              null
+            ],
+            "fill": [{ "picture": "lantern" }, { "picture": "kite" }],
+            "tray": [{ "picture": "kite" }, { "picture": "drum" }, { "picture": "lantern" }],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Line up spoons and cups in a pattern. Let your child add the next three."
+}

@@ -5,7 +5,7 @@
   "properties": {
     "say": { "type": "string" },
     "hint": { "type": "string" },
-    "cards": { "type": "array", "minItems": 3, "maxItems": 9, "uniqueItems": true, "items": { "type": "integer", "minimum": 0 } },
+    "cards": { "type": "array", "minItems": 3, "maxItems": 20, "uniqueItems": true, "items": { "type": "integer", "minimum": 0 } },
     "direction": { "enum": ["up", "down"] },
     "layout": { "enum": ["row", "scatter"] }
   },

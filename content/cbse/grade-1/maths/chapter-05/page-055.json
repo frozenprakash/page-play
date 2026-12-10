@@ -1,0 +1,92 @@
+{
+  "page": 55,
+  "kind": "activity",
+  "title": "Sums with numbers",
+  "picture": "notebook",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "These sums have only numbers. Add them your own way.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the two numbers.",
+            "a": 4,
+            "b": 2,
+            "op": "+",
+            "with": "numbers",
+            "choices": [5, 6, 7],
+            "hint": "Use your fingers, or count on from the bigger number."
+          },
+          {
+            "a": 1,
+            "b": 6,
+            "op": "+",
+            "with": "numbers",
+            "choices": [7, 8, 6],
+            "hint": "Use your fingers, or count on from the bigger number."
+          },
+          {
+            "a": 7,
+            "b": 3,
+            "op": "+",
+            "with": "numbers",
+            "choices": [9, 10, 8],
+            "hint": "Use your fingers, or count on from the bigger number."
+          },
+          {
+            "a": 0,
+            "b": 8,
+            "op": "+",
+            "with": "numbers",
+            "choices": [0, 9, 8],
+            "hint": "Adding zero changes nothing. The other number stays the same."
+          },
+          {
+            "a": 2,
+            "b": 2,
+            "op": "+",
+            "with": "numbers",
+            "choices": [3, 5, 4],
+            "hint": "Use your fingers, or count on from the bigger number."
+          },
+          {
+            "a": 6,
+            "b": 0,
+            "op": "+",
+            "with": "numbers",
+            "choices": [6, 0, 7],
+            "hint": "Adding zero changes nothing. The other number stays the same."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Now join each sum to its answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each sum to its number.",
+            "pairs": [
+              { "left": { "text": "3 + 1" }, "right": { "number": 4 } },
+              { "left": { "text": "2 + 4" }, "right": { "number": 6 } },
+              { "left": { "text": "8 + 1" }, "right": { "number": 9 } }
+            ],
+            "hint": "Work out one sum. Then find its number."
+          },
+          {
+            "pairs": [
+              { "left": { "text": "1 + 2" }, "right": { "number": 3 } },
+              { "left": { "text": "5 + 0" }, "right": { "number": 5 } },
+              { "left": { "text": "4 + 4" }, "right": { "number": 8 } },
+              { "left": { "text": "6 + 4" }, "right": { "number": 10 } }
+            ],
+            "hint": "Work out one sum. Then find its number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a sum across, then with one number under the other. Both mean the same."
+}

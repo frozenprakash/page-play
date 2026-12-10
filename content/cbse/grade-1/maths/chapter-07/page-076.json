@@ -1,0 +1,78 @@
+{
+  "page": 76,
+  "kind": "activity",
+  "title": "Measure with your hand",
+  "picture": "hand",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the one on top.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which bus is longer than the one on top?",
+            "show": [{ "picture": "bus", "stretch": 1.2 }],
+            "options": [{ "picture": "bus", "stretch": 0.6 }, { "picture": "bus", "stretch": 2.2 }],
+            "answer": 1,
+            "hint": "Look from end to end. Find one that stretches more."
+          },
+          {
+            "say": "Which fish is shorter than the one on top?",
+            "show": [{ "picture": "fish", "stretch": 1.2 }],
+            "options": [{ "picture": "fish", "stretch": 0.6 }, { "picture": "fish", "stretch": 2.2 }],
+            "answer": 0,
+            "hint": "Look from end to end. Find one that stretches less."
+          },
+          {
+            "say": "Which worm is longer than the one on top?",
+            "show": [{ "picture": "worm", "stretch": 1.2 }],
+            "options": [{ "picture": "worm", "stretch": 2.2 }, { "picture": "worm", "stretch": 0.6 }],
+            "answer": 0,
+            "hint": "Look from end to end. Find one that stretches more."
+          },
+          {
+            "say": "Which bed is shorter than the one on top?",
+            "show": [{ "picture": "bed", "stretch": 1.2 }],
+            "options": [{ "picture": "bed", "stretch": 2.2 }, { "picture": "bed", "stretch": 0.6 }],
+            "answer": 1,
+            "hint": "Look from end to end. Find one that stretches less."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Stretch your hand wide. That is one handspan.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many handspans long is it?",
+            "show": [{ "measure": { "thing": "paintbrush", "unit": "hand", "units": 3 } }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Touch each hand as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "guitar", "unit": "hand", "units": 6 } }],
+            "answer": 6,
+            "choices": [6, 7, 8],
+            "hint": "Touch each hand as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "trumpet", "unit": "hand", "units": 4 } }],
+            "answer": 4,
+            "choices": [2, 3, 4],
+            "hint": "Touch each hand as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "broom", "unit": "hand", "units": 8 } }],
+            "answer": 8,
+            "choices": [7, 8, 9],
+            "hint": "Touch each hand as you count."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show how to place one handspan after another with no gaps. Measure a shelf together."
+}

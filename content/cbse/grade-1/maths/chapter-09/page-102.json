@@ -1,0 +1,150 @@
+{
+  "page": 102,
+  "kind": "activity",
+  "title": "Grow and shrink",
+  "picture": "star",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "Colours and shapes make patterns too.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What comes next?",
+            "row": [
+              { "colour": "green" },
+              { "colour": "yellow" },
+              { "colour": "green" },
+              { "colour": "yellow" },
+              { "colour": "green" },
+              null
+            ],
+            "fill": [{ "colour": "yellow" }],
+            "tray": [{ "colour": "yellow" }, { "colour": "green" }, { "colour": "red" }],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "shape": "circle", "tint": "orange" },
+              { "shape": "diamond", "tint": "purple" },
+              { "shape": "circle", "tint": "orange" },
+              { "shape": "diamond", "tint": "purple" },
+              { "shape": "circle", "tint": "orange" },
+              null
+            ],
+            "fill": [{ "shape": "diamond", "tint": "purple" }],
+            "tray": [
+              { "shape": "circle", "tint": "orange" },
+              { "shape": "diamond", "tint": "orange" },
+              { "shape": "diamond", "tint": "purple" }
+            ],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "row": [
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "heart", "tint": "red" },
+              { "shape": "square", "tint": "green" },
+              { "shape": "star", "tint": "yellow" },
+              { "shape": "heart", "tint": "red" },
+              { "shape": "square", "tint": "green" },
+              { "shape": "star", "tint": "yellow" },
+              null
+            ],
+            "fill": [{ "shape": "heart", "tint": "red" }],
+            "tray": [
+              { "shape": "square", "tint": "green" },
+              { "shape": "heart", "tint": "red" },
+              { "shape": "star", "tint": "yellow" }
+            ],
+            "hint": "Say the pattern aloud from the start. What do you say next?"
+          },
+          {
+            "say": "Fill both gaps.",
+            "row": [
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "circle", "tint": "red" },
+              null,
+              null
+            ],
+            "fill": [{ "shape": "triangle", "tint": "blue" }, { "shape": "circle", "tint": "red" }],
+            "tray": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "triangle", "tint": "blue" },
+              { "shape": "circle", "tint": "blue" }
+            ],
+            "hint": "Say the pattern aloud. Stop at each gap and think."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "say": "Now the groups get bigger or smaller.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count each group. Which group is missing?",
+            "row": [{ "dots": 1 }, { "dots": 2 }, { "dots": 3 }, { "dots": 4 }, null],
+            "fill": [{ "dots": 5 }],
+            "tray": [{ "dots": 4 }, { "dots": 6 }, { "dots": 5 }],
+            "hint": "Count each group in order. Does it grow by one or shrink by one?"
+          },
+          {
+            "row": [
+              { "picture": "brick", "count": 1, "layout": "stack" },
+              { "picture": "brick", "count": 2, "layout": "stack" },
+              null,
+              { "picture": "brick", "count": 4, "layout": "stack" },
+              { "picture": "brick", "count": 5, "layout": "stack" }
+            ],
+            "fill": [{ "picture": "brick", "count": 3, "layout": "stack" }],
+            "tray": [
+              { "picture": "brick", "count": 6, "layout": "stack" },
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              { "picture": "brick", "count": 2, "layout": "stack" }
+            ],
+            "hint": "Count each group in order. Does it grow by one or shrink by one?"
+          },
+          {
+            "row": [
+              { "picture": "kite", "count": 5 },
+              { "picture": "kite", "count": 4 },
+              { "picture": "kite", "count": 3 },
+              null
+            ],
+            "fill": [{ "picture": "kite", "count": 2 }],
+            "tray": [
+              { "picture": "kite", "count": 2 },
+              { "picture": "kite", "count": 4 },
+              { "picture": "kite", "count": 1 }
+            ],
+            "hint": "Count each group in order. Does it grow by one or shrink by one?"
+          },
+          {
+            "say": "Count each group. Fill both gaps.",
+            "row": [
+              { "picture": "balloon", "count": 6 },
+              { "picture": "balloon", "count": 5 },
+              null,
+              { "picture": "balloon", "count": 3 },
+              null
+            ],
+            "fill": [{ "picture": "balloon", "count": 4 }, { "picture": "balloon", "count": 2 }],
+            "tray": [
+              { "picture": "balloon", "count": 2 },
+              { "picture": "balloon", "count": 7 },
+              { "picture": "balloon", "count": 4 }
+            ],
+            "hint": "Count each group in order. Does it grow by one or shrink by one?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Build towers of one, two and three blocks. Ask how tall the next tower should be."
+}

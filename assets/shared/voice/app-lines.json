@@ -11,9 +11,16 @@
     "Good so far. There are more to find.",
     "Tap the ones you need. Then tap the tick.",
     "Count the ones you tapped. Is that the right number?",
+    "That is not enough yet. Add some more.",
+    "That is more than we need. Tap one to take it back.",
+    "Hop forward one step at a time. Count the hops.",
+    "Hop back one step at a time. Count the hops.",
+    "Look at the row from the start. What comes here?",
+    "Which one comes first?",
+    "Which one comes next?",
     "Well done!",
     "Great work!",
     "You did it!"
   ],
-  "numbersUpTo": 20
+  "numbersUpTo": 100
 }

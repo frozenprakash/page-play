@@ -1,10 +1,12 @@
 // Checks every book and page file under content/ against the rules in
 // docs/CONTENT-GUIDE.md and each engine's schema.json.
 // Run from the repository root:  node tools/check-content.mjs
+// To check one chapter only:      node tools/check-content.mjs --only chapter-04
 
 import { readFileSync, existsSync } from "node:fs";
 import { check } from "./lib/schema.js";
-import { makeItemChecker, ROUND_RULES } from "./lib/items.js";
+import { makeItemChecker } from "./lib/items.js";
+import { ROUND_RULES } from "./lib/round-rules.js";
 
 const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 const pictures = new Set(readJson("assets/shared/pictures/pictures.json").names);
@@ -12,6 +14,8 @@ const checkItem = makeItemChecker(pictures);
 const schemas = new Map();
 const problems = [];
 let pageCount = 0;
+const onlyAt = process.argv.indexOf("--only");
+const only = onlyAt > 0 ? process.argv[onlyAt + 1] : null; // a chapter folder name
 
 function engineSchema(engine) {
   if (!schemas.has(engine)) {
@@ -78,6 +82,7 @@ function checkBook(bookId) {
     const [from, to] = chapter.pages;
     if (from !== expected) problems.push(`${folder}: ${chapter.folder} should start at page ${expected}`);
     expected = to + 1;
+    if (only && chapter.folder !== only) continue;
     for (let page = from; page <= Math.min(to, book.lastPage); page += 1) {
       checkPage(`${folder}/${chapter.folder}/page-${String(page).padStart(3, "0")}.json`, page);
     }

@@ -1,0 +1,82 @@
+{
+  "page": 117,
+  "kind": "activity",
+  "title": "Count the money",
+  "picture": "purse",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Find out how much money there is.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many rupees altogether?",
+            "show": [{ "coin": 5 }, { "coin": 2 }, { "coin": 1 }],
+            "answer": 8,
+            "choices": [3, 8, 9],
+            "hint": "Do not count the coins. Add the numbers on them."
+          },
+          {
+            "show": [{ "coin": 10 }, { "coin": 1, "count": 3 }],
+            "answer": 13,
+            "choices": [4, 13, 14],
+            "hint": "Start with the biggest amount. Then count on the rest."
+          },
+          {
+            "show": [{ "note": 10 }, { "coin": 5 }, { "coin": 2 }],
+            "answer": 17,
+            "choices": [15, 17, 18],
+            "hint": "Start with the biggest amount. Then count on the rest."
+          },
+          {
+            "show": [{ "coin": 5, "count": 2 }, { "coin": 2, "count": 2 }],
+            "answer": 14,
+            "choices": [4, 12, 14],
+            "hint": "Do not count the coins. Add the numbers on them."
+          },
+          {
+            "show": [{ "note": 10 }, { "coin": 5, "count": 2 }],
+            "answer": 20,
+            "choices": [15, 20, 25],
+            "hint": "Start with the biggest amount. Then count on the rest."
+          },
+          {
+            "show": [{ "note": 20 }, { "coin": 1, "count": 2 }],
+            "answer": 22,
+            "choices": [21, 22, 23],
+            "hint": "Start with the biggest amount. Then count on the rest."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "More coins do not always mean more money.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group with more rupees.",
+            "options": [{ "coin": 1, "count": 5 }, { "coin": 5, "count": 2 }],
+            "answer": 1,
+            "hint": "Add the numbers on the coins in each group."
+          },
+          {
+            "options": [{ "coin": 10 }, { "coin": 2, "count": 4 }],
+            "answer": 0,
+            "hint": "Add the numbers on the coins in each group."
+          },
+          {
+            "options": [
+              { "coin": 5, "count": 2 },
+              { "coin": 2, "count": 6 },
+              { "coin": 1, "count": 9 }
+            ],
+            "answer": 1,
+            "hint": "Add the numbers on the coins in each group."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make paper coins and notes. Play shop with things from the kitchen."
+}

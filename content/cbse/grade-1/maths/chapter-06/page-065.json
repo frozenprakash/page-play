@@ -1,0 +1,86 @@
+{
+  "page": 65,
+  "kind": "activity",
+  "title": "Add past ten",
+  "picture": "brinjal",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Buy vegetables from the cart. Add them up.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Eight potatoes and five more potatoes. How many altogether?",
+            "a": 8,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "potato" },
+            "choices": [12, 13, 14],
+            "hint": "Start at eight. Count on five more."
+          },
+          {
+            "say": "Nine capsicums and three more capsicums. How many altogether?",
+            "a": 9,
+            "b": 3,
+            "op": "+",
+            "with": { "picture": "capsicum" },
+            "choices": [10, 11, 12],
+            "hint": "Start at nine. Count on three more."
+          },
+          {
+            "say": "Seven brinjals and seven more brinjals. How many altogether?",
+            "a": 7,
+            "b": 7,
+            "op": "+",
+            "with": { "picture": "brinjal" },
+            "choices": [14, 15, 16],
+            "hint": "Start at seven. Count on seven more."
+          },
+          {
+            "say": "Six onions and nine more onions. How many altogether?",
+            "a": 6,
+            "b": 9,
+            "op": "+",
+            "with": { "picture": "onion" },
+            "choices": [14, 15, 16],
+            "hint": "Start at nine, the bigger number. Count on six more."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now fill a box of ten first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the two numbers. Tap the answer.",
+            "a": 9,
+            "b": 5,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [13, 14, 15],
+            "hint": "Nine and one make ten. Four more make fourteen."
+          },
+          {
+            "a": 8,
+            "b": 4,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [12, 13, 14],
+            "hint": "Eight and two make ten. Two more make twelve."
+          },
+          {
+            "a": 7,
+            "b": 9,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [14, 15, 16],
+            "hint": "Seven and three make ten. Six more make sixteen."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Sow a few methi or coriander seeds in a pot. Count the new leaves together each week."
+}

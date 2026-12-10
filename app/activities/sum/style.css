@@ -1,0 +1,101 @@
+/* sum: things to count on top, the number sentence under them, answer tiles at the bottom. */
+
+/* The model takes the room that is left. --u is the size of one unit (one picture, hand,
+   dice face, bead or ten-frame box): as big as --cap allows, but small enough for --units
+   across and --rows down. model.js sets --units, --rows, --lines, --sign, --ask and --cap. */
+.sum-model {
+  flex: 1 1 0;
+  min-height: 80px;
+  max-height: 330px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  --u: max(12px, min(var(--cap), (100vw - 60px) / var(--units), (100vh - 400px) / var(--rows)));
+}
+/* Better where it works: measure the model's own box, not the whole screen. */
+@supports (width: 1cqw) {
+  .sum-model {
+    container-type: size;
+    --u: max(12px, min(var(--cap), (100cqw - 28px) / var(--units), (100cqh - (var(--lines) - 1) * 8px) / var(--rows)));
+  }
+}
+
+.sum-line { display: flex; align-items: center; justify-content: center; gap: 4px; max-width: 100%; }
+.sum-line .sum-sign {
+  flex: none;
+  width: calc(var(--u) * var(--sign));
+  font-size: clamp(20px, calc(var(--u) * var(--sign) * 1.05), 44px);
+}
+
+/* A part is --n units wide. What is inside fills it. */
+.sum-part { position: relative; flex: none; width: calc(var(--u) * var(--n, 1)); }
+.sum-part .item > .pic { width: 100%; }
+.sum-part .item > span { display: block; width: 100%; max-width: none; }
+.sum-part .item svg { display: block; width: 100%; max-width: none; height: auto; }
+
+.sum-pics { display: grid; grid-template-columns: repeat(var(--n), 1fr); }
+.sum-cell { position: relative; padding: 4%; }
+.sum-none { height: var(--u); border: 3px dashed var(--line); border-radius: 12px; }
+
+/* Taken away: faded, with a red cross over it. */
+.sum-cell.is-gone > .item, .sum-part.is-taken > .item { opacity: 0.4; }
+.sum-cell.is-gone::after, .sum-part.is-taken::after {
+  content: "";
+  position: absolute;
+  inset: 6%;
+  pointer-events: none;
+  --stroke: transparent calc(50% - 2px), var(--bad) calc(50% - 2px), var(--bad) calc(50% + 2px), transparent calc(50% + 2px);
+  background: linear-gradient(to top right, var(--stroke)), linear-gradient(to top left, var(--stroke));
+}
+
+/* The number sentence. */
+.sum-sentence {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  direction: ltr;
+  font-size: clamp(30px, 6.25dvh, 40px);
+  font-weight: 800;
+  line-height: 1;
+}
+.sum-sentence.is-big { font-size: clamp(48px, 15vw, 72px); margin: auto 0; }
+.sum-sign { text-align: center; font-weight: 800; line-height: 1; color: var(--muted); }
+
+/* The question mark: in the sentence, and in the model when a part is hidden. */
+.sum-ask {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.45em;
+  height: 1.45em;
+  padding: 0 0.15em;
+  border: 3px dashed var(--accent);
+  border-radius: 12px;
+  color: var(--accent);
+  font-weight: 800;
+  line-height: 1;
+}
+.sum-ask.is-right { border-style: solid; border-color: var(--good); background: var(--good-bg); color: var(--ink); }
+.sum-part.sum-ask {
+  --box: min(64px, var(--u) * var(--ask) * 0.9);
+  width: var(--box);
+  min-width: 0;
+  height: var(--box);
+  margin: 0 calc((var(--u) * var(--ask) - var(--box)) / 2);
+  padding: 0;
+  font-size: calc(var(--box) * 0.65);
+}
+
+.sum-choices { flex: none; }
+.sum-tile {
+  width: min(84px, (100% - 30px) / 4);
+  height: clamp(60px, 13.2dvh, 84px);
+  padding: 4px;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+}

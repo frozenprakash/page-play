@@ -1,0 +1,110 @@
+{
+  "page": 67,
+  "kind": "activity",
+  "title": "Hop along the strip",
+  "picture": "frog",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Add on the bead string again.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count on to add. How many beads altogether?",
+            "a": 6,
+            "b": 7,
+            "op": "+",
+            "with": "beads",
+            "choices": [12, 13, 14],
+            "hint": "Start at six. Count on seven more."
+          },
+          {
+            "a": 8,
+            "b": 6,
+            "op": "+",
+            "with": "beads",
+            "choices": [14, 15, 16],
+            "hint": "Start at eight. Count on six more."
+          },
+          {
+            "a": 7,
+            "b": 8,
+            "op": "+",
+            "with": "beads",
+            "choices": [13, 14, 15],
+            "hint": "Start at seven. Count on eight more."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Now hop along the number strip.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Hop four steps forward. Where does the frog land?",
+            "from": 9,
+            "hops": 4,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start at nine. Count on four more."
+          },
+          {
+            "say": "Hop five steps forward. Where does the frog land?",
+            "from": 14,
+            "hops": 5,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start at fourteen. Count on five more."
+          },
+          {
+            "say": "Hop six steps forward. Where does the frog land?",
+            "from": 11,
+            "hops": 6,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start at eleven. Count on six more."
+          },
+          {
+            "say": "Hop twelve steps forward. Where does the frog land?",
+            "from": 3,
+            "hops": 12,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start at three. Count on twelve more, one hop each."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Two numbers can join to make one number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Use red and blue counters. Make twelve.",
+            "target": 12,
+            "tray": "tenframe",
+            "pieces": [
+              { "item": { "shape": "circle", "tint": "red" }, "value": 1 },
+              { "item": { "shape": "circle", "tint": "blue" }, "value": 1 }
+            ],
+            "hint": "Count all the counters. You need twelve altogether."
+          },
+          {
+            "say": "Use red and blue counters. Make sixteen.",
+            "target": 16,
+            "tray": "tenframe",
+            "pieces": [
+              { "item": { "shape": "circle", "tint": "red" }, "value": 1 },
+              { "item": { "shape": "circle", "tint": "blue" }, "value": 1 }
+            ],
+            "hint": "Count all the counters. You need sixteen altogether."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk a strip from 1 to 20 on the floor. Call out sums for your child to hop."
+}

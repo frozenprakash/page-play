@@ -1,0 +1,100 @@
+{
+  "page": 51,
+  "kind": "activity",
+  "title": "Add on your fingers",
+  "picture": "hand",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Two hands show some fingers. Add them.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many fingers altogether?",
+            "a": 2,
+            "b": 3,
+            "op": "+",
+            "with": "fingers",
+            "choices": [4, 5, 6],
+            "hint": "Count the fingers on one hand. Then count on with the other."
+          },
+          {
+            "a": 5,
+            "b": 2,
+            "op": "+",
+            "with": "fingers",
+            "choices": [7, 6, 8],
+            "hint": "Count the fingers on one hand. Then count on with the other."
+          },
+          {
+            "a": 3,
+            "b": 3,
+            "op": "+",
+            "with": "fingers",
+            "choices": [5, 7, 6],
+            "hint": "Count the fingers on one hand. Then count on with the other."
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "op": "+",
+            "with": "fingers",
+            "choices": [8, 10, 9],
+            "hint": "Count the fingers on one hand. Then count on with the other."
+          },
+          {
+            "say": "One hand is closed, so it shows zero. How many fingers altogether?",
+            "a": 5,
+            "b": 0,
+            "op": "+",
+            "with": "fingers",
+            "choices": [0, 5, 6],
+            "hint": "Zero adds nothing. Count the fingers on the open hand."
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "op": "+",
+            "with": "fingers",
+            "choices": [5, 0, 4],
+            "hint": "Zero adds nothing. Count the fingers on the open hand."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now add the dots on two dice.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many dots altogether?",
+            "a": 3,
+            "b": 3,
+            "op": "+",
+            "with": "dots",
+            "choices": [6, 5, 7],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 6,
+            "b": 2,
+            "op": "+",
+            "with": "dots",
+            "choices": [7, 8, 9],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "op": "+",
+            "with": "dots",
+            "choices": [10, 8, 9],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Roll two dice in turns. Add the dots aloud; the bigger total wins."
+}

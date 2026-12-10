@@ -1,0 +1,101 @@
+{
+  "page": 66,
+  "kind": "activity",
+  "title": "Count on the beads",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Look at the bead string. Ten beads are one colour.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many beads are on the string?",
+            "show": [{ "beads": 11 }],
+            "answer": 11,
+            "choices": [11, 12, 13],
+            "hint": "The first ten are one colour. Count on from ten."
+          },
+          {
+            "show": [{ "beads": 14 }],
+            "answer": 14,
+            "choices": [13, 14, 15],
+            "hint": "The first ten are one colour. Count on from ten."
+          },
+          {
+            "show": [{ "beads": 17 }],
+            "answer": 17,
+            "choices": [15, 16, 17],
+            "hint": "The first ten are one colour. Count on from ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now add more beads by counting on.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count on to add. How many beads altogether?",
+            "a": 12,
+            "b": 3,
+            "op": "+",
+            "with": "beads",
+            "choices": [14, 15, 16],
+            "hint": "Start at twelve. Count on three more."
+          },
+          {
+            "a": 11,
+            "b": 5,
+            "op": "+",
+            "with": "beads",
+            "choices": [16, 17, 18],
+            "hint": "Start at eleven. Count on five more."
+          },
+          {
+            "a": 14,
+            "b": 4,
+            "op": "+",
+            "with": "beads",
+            "choices": [16, 17, 18],
+            "hint": "Start at fourteen. Count on four more."
+          },
+          {
+            "a": 13,
+            "b": 6,
+            "op": "+",
+            "with": "beads",
+            "choices": [18, 19, 20],
+            "hint": "Start at thirteen. Count on six more."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now add the beads yourself.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Ten beads are in the frame. Add beads to make thirteen.",
+            "target": 13,
+            "start": 10,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }],
+            "hint": "Count on from ten as you add each bead."
+          },
+          {
+            "say": "Twelve beads are in the frame. Add beads to make sixteen.",
+            "target": 16,
+            "start": 12,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }],
+            "hint": "Count on from twelve as you add each bead."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Thread twenty beads or buttons, ten each of two colours. Add on it by counting on."
+}

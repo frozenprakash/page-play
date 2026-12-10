@@ -1,0 +1,103 @@
+{
+  "page": 122,
+  "kind": "activity",
+  "title": "Look and think",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "pattern",
+      "say": "These patterns grow. Find what comes next.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The towers grow taller. What comes next?",
+            "row": [
+              { "picture": "brick", "count": 1, "layout": "stack" },
+              { "picture": "brick", "count": 2, "layout": "stack" },
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              null
+            ],
+            "fill": [{ "picture": "brick", "count": 4, "layout": "stack" }],
+            "tray": [
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              { "picture": "brick", "count": 5, "layout": "stack" },
+              { "picture": "brick", "count": 4, "layout": "stack" }
+            ],
+            "hint": "Each tower has one more brick than the last."
+          },
+          {
+            "say": "The numbers grow. What comes next?",
+            "row": [{ "number": 1 }, { "number": 3 }, { "number": 5 }, { "number": 7 }, null],
+            "fill": [{ "number": 9 }],
+            "tray": [{ "number": 8 }, { "number": 9 }, { "number": 10 }],
+            "hint": "Each jump is two. Count on two from seven."
+          },
+          {
+            "row": [{ "number": 2 }, { "number": 3 }, { "number": 5 }, { "number": 8 }, null],
+            "fill": [{ "number": 12 }],
+            "tray": [{ "number": 12 }, { "number": 10 }, { "number": 11 }],
+            "hint": "The jumps grow: one, two, three. Now jump four."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Think first. Then count in your head.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two hens are walking. How many legs in all?",
+            "show": [{ "picture": "hen", "count": 2, "layout": "row" }],
+            "answer": 4,
+            "choices": [2, 4, 6],
+            "hint": "Each hen has two legs. Count two for each hen."
+          },
+          {
+            "say": "Three cycles stand in a row. How many wheels in all?",
+            "show": [{ "picture": "cycle", "count": 3, "layout": "row" }],
+            "answer": 6,
+            "choices": [3, 6, 9],
+            "hint": "Each cycle has two wheels. Count in twos."
+          },
+          {
+            "say": "Four cats sit on a wall. How many ears in all?",
+            "show": [{ "picture": "cat", "count": 4, "layout": "row" }],
+            "answer": 8,
+            "choices": [4, 8, 12],
+            "hint": "Each cat has two ears. Count in twos."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "say": "These numbers look alike. Read them with care.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [41, 14, 32, 23],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Look at the tens first. Fewer tens means a smaller number."
+          },
+          {
+            "cards": [65, 56, 60, 50, 66],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Look at the tens first. Fewer tens means a smaller number."
+          },
+          {
+            "say": "Tap the numbers from biggest to smallest.",
+            "cards": [18, 81, 80, 8],
+            "direction": "down",
+            "layout": "row",
+            "hint": "Look at the tens first. More tens means a bigger number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write a number on paper. Cover part of it and let your child guess."
+}

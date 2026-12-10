@@ -1,0 +1,93 @@
+{
+  "page": 91,
+  "kind": "activity",
+  "title": "Fifty and more",
+  "picture": "lamp",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Ten sticks make one bundle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 53 }],
+            "answer": 53,
+            "choices": [35, 53, 54],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 56 }],
+            "answer": 56,
+            "choices": [57, 65, 56],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 60 }],
+            "answer": 60,
+            "choices": [60, 50, 70],
+            "hint": "Count the bundles in tens. There are no loose sticks."
+          },
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 64 }],
+            "answer": 64,
+            "choices": [46, 54, 64],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 52 sticks.",
+            "target": 52,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          },
+          {
+            "say": "Make 57 sticks.",
+            "target": 57,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding. Put them back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [52, 53, null, 55],
+            "tray": [54, 56, 45],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [55, null, 57, null, 59],
+            "tray": [56, 58, 54, 60],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [57, null, null, 60],
+            "tray": [58, 59, 56, 61],
+            "hint": "Count along the line. Which number comes here?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count the lamps, tiles or flowers in a pattern at home, ten at a time."
+}

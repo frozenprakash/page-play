@@ -1,0 +1,77 @@
+{
+  "page": 48,
+  "kind": "activity",
+  "title": "More come along",
+  "picture": "bird",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Some are here, and more come along. Count how many altogether.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two birds sit on a wire, and one more comes. How many altogether?",
+            "a": 2,
+            "b": 1,
+            "op": "+",
+            "with": { "picture": "bird" },
+            "signs": false,
+            "choices": [2, 3, 4],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "Three cows drink water, and two more walk up. How many altogether?",
+            "a": 3,
+            "b": 2,
+            "op": "+",
+            "with": { "picture": "cow" },
+            "signs": false,
+            "choices": [5, 6, 4],
+            "hint": "Count the first group. Then count on with the new ones."
+          },
+          {
+            "say": "Five kites fly high, and two more go up. How many altogether?",
+            "a": 5,
+            "b": 2,
+            "op": "+",
+            "with": { "picture": "kite" },
+            "signs": false,
+            "choices": [6, 8, 7],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "One auto waits, and five more drive in. How many altogether?",
+            "a": 1,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "auto" },
+            "signs": false,
+            "choices": [6, 5, 7],
+            "hint": "Count the first group. Then count on with the new ones."
+          },
+          {
+            "say": "Six bees buzz, and three more fly in. How many altogether?",
+            "a": 6,
+            "b": 3,
+            "op": "+",
+            "with": { "picture": "bee" },
+            "signs": false,
+            "choices": [8, 9, 10],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "Four ducks swim, and four more jump in. How many altogether?",
+            "a": 4,
+            "b": 4,
+            "op": "+",
+            "with": { "picture": "duck" },
+            "signs": false,
+            "choices": [7, 9, 8],
+            "hint": "Count the first group. Then count on with the new ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At the window, count birds or autos. When more come, ask how many altogether."
+}

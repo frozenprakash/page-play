@@ -1,0 +1,95 @@
+{
+  "page": 114,
+  "kind": "activity",
+  "title": "Wheels and more wheels",
+  "picture": "cycle",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Cycles have two wheels. Autos have three.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two wheels on each cycle. How many wheels altogether?",
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 3, "holder": "cycle" } }],
+            "answer": 6,
+            "choices": [4, 5, 6],
+            "hint": "Two and two and two. Count them all."
+          },
+          {
+            "show": [{ "groups": { "of": "wheel", "each": 2, "times": 7, "holder": "cycle" } }],
+            "answer": 14,
+            "choices": [12, 14, 16],
+            "hint": "Count in twos. Say two, four, six, and go on."
+          },
+          {
+            "say": "Three wheels on each auto. How many wheels altogether?",
+            "show": [{ "groups": { "of": "wheel", "each": 3, "times": 5, "holder": "auto" } }],
+            "answer": 15,
+            "choices": [15, 16, 18],
+            "hint": "Count in threes. Three, six, nine, twelve, fifteen."
+          },
+          {
+            "show": [{ "groups": { "of": "wheel", "each": 3, "times": 6, "holder": "auto" } }],
+            "answer": 18,
+            "choices": [15, 17, 18],
+            "hint": "Count in threes. Three, six, nine, twelve, fifteen, eighteen."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Different groups can make the same number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every card that makes twelve.",
+            "items": [
+              { "text": "4 + 4 + 4" },
+              { "groups": { "of": "wheel", "each": 2, "times": 5, "holder": "cycle" } },
+              { "groups": { "of": "wheel", "each": 3, "times": 4, "holder": "auto" } },
+              { "text": "5 + 5" }
+            ],
+            "answer": [0, 2],
+            "layout": "grid",
+            "hint": "Work out each card. Two of them make twelve."
+          },
+          {
+            "say": "Tap every card that makes ten.",
+            "items": [
+              { "groups": { "of": "wheel", "each": 2, "times": 5, "holder": "cycle" } },
+              { "text": "3 + 3 + 3" },
+              { "groups": { "of": "wheel", "each": 3, "times": 2, "holder": "auto" } },
+              { "text": "5 + 5" }
+            ],
+            "answer": [0, 3],
+            "layout": "grid",
+            "hint": "Work out each card. Two of them make ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now build the wheels yourself.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make six times two. Add two wheels each time.",
+            "target": 12,
+            "pieces": [{ "item": { "picture": "wheel", "count": 2 }, "value": 2 }],
+            "hint": "Six times two means six groups of two."
+          },
+          {
+            "say": "Make six times three. Add three wheels each time.",
+            "target": 18,
+            "pieces": [{ "item": { "picture": "wheel", "count": 3 }, "value": 3 }],
+            "hint": "Six times three means six groups of three."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count the cycles near your home. Two wheels each: how many wheels altogether?"
+}

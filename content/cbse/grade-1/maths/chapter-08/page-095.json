@@ -1,0 +1,97 @@
+{
+  "page": 95,
+  "kind": "activity",
+  "title": "The hundred board",
+  "picture": "dice",
+  "steps": [
+    {
+      "engine": "count",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 58 }],
+            "answer": 58,
+            "choices": [58, 85, 57],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "say": "How many counters?",
+            "show": [{ "tenframe": 72 }],
+            "answer": 72,
+            "choices": [62, 27, 72],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 96 }],
+            "answer": 96,
+            "choices": [69, 96, 86],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding. Put them back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [11, 12, 13, 14, 15, null, 17, 18, 19, 20],
+            "tray": [16, 61, 26],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [41, null, 43, 44, null, 46, 47, null, 49, 50],
+            "tray": [42, 45, 48, 24],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [61, null, 63, 64, null, 66, 67, 68, null, 70],
+            "tray": [62, 65, 69, 96],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [80, null, 78, 77, null, 75, 74, 73, null, 71],
+            "tray": [79, 76, 72, 67],
+            "hint": "Count backwards slowly. Each number is one less."
+          },
+          {
+            "sequence": [91, null, 93, 94, null, 96, 97, null, 99, 100],
+            "tray": [92, 95, 98, 89],
+            "hint": "Count along the line. Which number comes here?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the number sixty-three.",
+            "options": [{ "number": 63 }, { "number": 36 }, { "number": 53 }],
+            "answer": 0,
+            "hint": "The tens are written first. The ones come after."
+          },
+          {
+            "say": "Tap the number eighty-one.",
+            "options": [{ "number": 18 }, { "number": 80 }, { "number": 81 }],
+            "answer": 2,
+            "hint": "The tens are written first. The ones come after."
+          },
+          {
+            "say": "Tap the number ninety-five.",
+            "options": [{ "number": 59 }, { "number": 95 }, { "number": 85 }],
+            "answer": 1,
+            "hint": "The tens are written first. The ones come after."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Play snakes and ladders. Let your child read aloud each number they land on."
+}

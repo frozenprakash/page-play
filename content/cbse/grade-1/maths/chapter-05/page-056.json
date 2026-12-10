@@ -1,0 +1,92 @@
+{
+  "page": 56,
+  "kind": "activity",
+  "title": "Ways to make a number",
+  "picture": "basket",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "Two parts make a number. Find the other part.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two mangoes are here. Add more to make five.",
+            "target": 5,
+            "start": 2,
+            "pieces": [{ "item": { "picture": "mango" }, "value": 1 }]          },
+          {
+            "say": "Four shells are here. Add more to make seven.",
+            "target": 7,
+            "start": 4,
+            "pieces": [{ "item": { "picture": "shell" }, "value": 1 }]          },
+          {
+            "say": "Three marbles are here. Add more to make eight.",
+            "target": 8,
+            "start": 3,
+            "pieces": [{ "item": { "picture": "marble" }, "value": 1 }]          },
+          {
+            "say": "Six lamps are here. Add more to make nine.",
+            "target": 9,
+            "start": 6,
+            "pieces": [{ "item": { "picture": "lamp" }, "value": 1 }]          },
+          {
+            "say": "Put seven fruits in the tray. Use mangoes and bananas.",
+            "target": 7,
+            "pieces": [
+              { "item": { "picture": "mango" }, "value": 1 },
+              { "item": { "picture": "banana" }, "value": 1 }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Different sums can make the same number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match the sums that make the same number.",
+            "pairs": [
+              { "left": { "text": "2 + 2" }, "right": { "text": "3 + 1" } },
+              { "left": { "text": "5 + 1" }, "right": { "text": "2 + 4" } },
+              { "left": { "text": "6 + 2" }, "right": { "text": "4 + 4" } }
+            ],
+            "hint": "Add each sum. Join the two with the same total."
+          },
+          {
+            "pairs": [
+              { "left": { "text": "0 + 5" }, "right": { "text": "2 + 3" } },
+              { "left": { "text": "6 + 1" }, "right": { "text": "4 + 3" } },
+              { "left": { "text": "7 + 3" }, "right": { "text": "5 + 5" } }
+            ],
+            "hint": "Add each sum. Join the two with the same total."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "Many pairs make nine. Find them all.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every pair that makes nine.",
+            "items": [
+              { "text": "8 + 1" },
+              { "text": "5 + 3" },
+              { "text": "4 + 5" },
+              { "text": "6 + 2" },
+              { "text": "9 + 0" },
+              { "text": "7 + 2" }
+            ],
+            "answer": [0, 2, 4, 5],
+            "layout": "grid",
+            "hint": "Add the two numbers on each card. Four cards make nine."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Take nine spoons. Split them into two heaps in different ways. Say each pair."
+}

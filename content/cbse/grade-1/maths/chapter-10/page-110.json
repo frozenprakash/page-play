@@ -1,0 +1,79 @@
+{
+  "page": 110,
+  "kind": "activity",
+  "title": "Dress for the weather",
+  "picture": "umbrella",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "We use different things in different seasons.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which season is it for?",
+            "bins": [
+              { "label": "Summer", "picture": "sun" },
+              { "label": "Monsoon", "picture": "rain-cloud" },
+              { "label": "Winter", "picture": "snowflake" }
+            ],
+            "items": [
+              { "item": { "picture": "shorts" }, "bin": 0 },
+              { "item": { "picture": "umbrella" }, "bin": 1 },
+              { "item": { "picture": "coat" }, "bin": 2 },
+              { "item": { "picture": "sunglasses" }, "bin": 0 },
+              { "item": { "picture": "gloves" }, "bin": 2 },
+              { "item": { "picture": "hat" }, "bin": 0 },
+              { "item": { "picture": "scarf" }, "bin": 2 }
+            ],
+            "hint": "Is it for hot days, rainy days or cold days?"
+          },
+          {
+            "say": "Is it for a hot day or a cold day?",
+            "bins": [{ "label": "Summer", "picture": "sun" }, { "label": "Winter", "picture": "snowflake" }],
+            "items": [
+              { "item": { "picture": "sandal" }, "bin": 0 },
+              { "item": { "picture": "wool", "label": "wool" }, "bin": 1 },
+              { "item": { "picture": "cap" }, "bin": 0 },
+              { "item": { "picture": "boots" }, "bin": 1 },
+              { "item": { "picture": "hand-fan" }, "bin": 0 }
+            ],
+            "hint": "Thick, warm things are for cold days. Light things are for hot days."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now choose what suits the weather.",
+      "data": {
+        "rounds": [
+          {
+            "say": "It is raining. What do we take with us?",
+            "options": [{ "picture": "sunglasses" }, { "picture": "umbrella" }, { "picture": "scarf" }],
+            "answer": 1,
+            "hint": "An umbrella keeps the rain off our heads."
+          },
+          {
+            "say": "It is a very hot day. What keeps us cool?",
+            "options": [{ "picture": "hand-fan" }, { "picture": "coat" }, { "picture": "gloves" }],
+            "answer": 0,
+            "hint": "A fan moves the air. That makes us feel cool."
+          },
+          {
+            "say": "It is very cold. What do we wear on our hands?",
+            "options": [{ "picture": "shorts" }, { "picture": "sandal" }, { "picture": "gloves" }],
+            "answer": 2,
+            "hint": "Gloves cover our fingers and keep them warm."
+          },
+          {
+            "say": "It is hot and sunny. Which food cools us down?",
+            "options": [{ "picture": "chilli" }, { "picture": "ice-cream" }, { "picture": "pot" }],
+            "answer": 1,
+            "hint": "Ice cream is cold. It cools us on a hot day."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a seasons chart together. Draw or stick the food and festivals of each season."
+}

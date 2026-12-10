@@ -1,0 +1,27 @@
+{
+  "title": "sum round",
+  "type": "object",
+  "required": ["a", "b", "op", "choices"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "a": { "type": "integer", "minimum": 0, "maximum": 20 },
+    "b": { "type": "integer", "minimum": 0, "maximum": 20 },
+    "op": { "enum": ["+", "-"] },
+    "with": {
+      "anyOf": [
+        { "enum": ["numbers", "fingers", "dots", "beads", "tenframe"] },
+        {
+          "type": "object",
+          "required": ["picture"],
+          "properties": { "picture": { "type": "string" } },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "find": { "enum": ["total", "part"] },
+    "signs": { "type": "boolean" },
+    "choices": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "integer", "minimum": 0, "maximum": 20 } }
+  },
+  "additionalProperties": false
+}

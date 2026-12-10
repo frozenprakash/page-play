@@ -1,0 +1,89 @@
+{
+  "page": 49,
+  "kind": "activity",
+  "title": "Put two groups together",
+  "picture": "mango",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Put two groups together. The plus sign means and.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two mangoes and two mangoes. How many altogether?",
+            "a": 2,
+            "b": 2,
+            "op": "+",
+            "with": { "picture": "mango" },
+            "choices": [3, 4, 5],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "Five kites and one kite. How many altogether?",
+            "a": 5,
+            "b": 1,
+            "op": "+",
+            "with": { "picture": "kite" },
+            "choices": [6, 7, 5],
+            "hint": "Count the first group. Then count on with the second."
+          },
+          {
+            "say": "Three shells and five shells. How many altogether?",
+            "a": 3,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "shell" },
+            "choices": [7, 9, 8],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "Seven lamps and two lamps. How many altogether?",
+            "a": 7,
+            "b": 2,
+            "op": "+",
+            "with": { "picture": "lamp" },
+            "choices": [9, 8, 10],
+            "hint": "Count the first group. Then count on with the second."
+          },
+          {
+            "say": "One roti and four rotis. How many altogether?",
+            "a": 1,
+            "b": 4,
+            "op": "+",
+            "with": { "picture": "roti" },
+            "choices": [4, 5, 6],
+            "hint": "Count all of them together."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the number card for each picture.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Look at the two groups. Tap the card that matches.",
+            "show": [{ "picture": "star", "count": 3 }, { "picture": "star", "count": 3 }],
+            "options": [{ "text": "3 + 2" }, { "text": "3 + 3" }, { "text": "2 + 3" }],
+            "answer": 1,
+            "hint": "Count the first group, then the second. Find those two numbers."
+          },
+          {
+            "show": [{ "picture": "ball", "count": 5 }, { "picture": "ball", "count": 2 }],
+            "options": [{ "text": "5 + 2" }, { "text": "5 + 3" }, { "text": "4 + 2" }],
+            "answer": 0,
+            "hint": "Count the first group, then the second. Find those two numbers."
+          },
+          {
+            "show": [{ "picture": "leaf", "count": 2 }, { "picture": "leaf", "count": 6 }],
+            "options": [{ "text": "6 + 1" }, { "text": "2 + 5" }, { "text": "2 + 6" }],
+            "answer": 2,
+            "hint": "Count the first group, then the second. Find those two numbers."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put two small heaps of beans together. Say, \"Three and two make five.\""
+}

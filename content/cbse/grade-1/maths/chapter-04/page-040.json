@@ -1,0 +1,90 @@
+{
+  "page": 40,
+  "kind": "activity",
+  "title": "Pairs that make ten",
+  "picture": "gloves",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Two hands have ten fingers altogether.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count the fingers that are up. How many more make ten?",
+            "show": [{ "fingers": 9 }],
+            "answer": 1,
+            "choices": [1, 2, 3],
+            "hint": "Show the same fingers yourself. Then count your folded fingers."
+          },
+          {
+            "show": [{ "fingers": 7 }],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Show the same fingers yourself. Then count your folded fingers."
+          },
+          {
+            "show": [{ "fingers": 6 }],
+            "answer": 4,
+            "choices": [2, 3, 4],
+            "hint": "Show the same fingers yourself. Then count your folded fingers."
+          },
+          {
+            "show": [{ "fingers": 8 }],
+            "answer": 2,
+            "choices": [2, 3, 4],
+            "hint": "Show the same fingers yourself. Then count your folded fingers."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "data": {
+        "rounds": [
+          {
+            "say": "Join two dot cards that make ten together.",
+            "pairs": [
+              { "left": { "dots": 5 }, "right": { "dots": 5 } },
+              { "left": { "dots": 2 }, "right": { "dots": 8 } },
+              { "left": { "dots": 4 }, "right": { "dots": 6 } }
+            ],
+            "hint": "Count the dots on both cards. Together they must be ten."
+          },
+          {
+            "pairs": [
+              { "left": { "dots": 1 }, "right": { "dots": 9 } },
+              { "left": { "dots": 7 }, "right": { "dots": 3 } },
+              { "left": { "dots": 6 }, "right": { "dots": 4 } }
+            ],
+            "hint": "Count the dots on both cards. Together they must be ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now try it with numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two numbers that make ten.",
+            "options": [{ "number": 3 }, { "number": 6 }, { "number": 7 }],
+            "answer": [0, 2],
+            "hint": "Use your fingers. Three and seven make ten."
+          },
+          {
+            "options": [{ "number": 1 }, { "number": 8 }, { "number": 2 }, { "number": 5 }],
+            "answer": [1, 2],
+            "hint": "Use your fingers. Eight and two make ten."
+          },
+          {
+            "options": [{ "number": 5 }, { "number": 5 }, { "number": 4 }],
+            "answer": [0, 1],
+            "hint": "Use your fingers. Five and five make ten."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hold up some fingers on two hands. Ask how many more make ten."
+}

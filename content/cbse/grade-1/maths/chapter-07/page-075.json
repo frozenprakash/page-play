@@ -1,0 +1,131 @@
+{
+  "page": 75,
+  "kind": "activity",
+  "title": "Long, short, thick, thin",
+  "picture": "bus",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at each one from end to end.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which bus is the longest?",
+            "options": [
+              { "picture": "bus", "stretch": 1.6 },
+              { "picture": "bus", "stretch": 2.4 },
+              { "picture": "bus", "stretch": 0.9 }
+            ],
+            "answer": 1,
+            "hint": "Look from end to end. Which one stretches the most?"
+          },
+          {
+            "say": "Which fish is the shortest?",
+            "options": [
+              { "picture": "fish", "stretch": 0.9 },
+              { "picture": "fish", "stretch": 2.4 },
+              { "picture": "fish", "stretch": 1.6 }
+            ],
+            "answer": 0,
+            "hint": "Look from end to end. Which one stretches the least?"
+          },
+          {
+            "say": "Which worm is the longest?",
+            "options": [
+              { "picture": "worm", "stretch": 0.9 },
+              { "picture": "worm", "stretch": 1.6 },
+              { "picture": "worm", "stretch": 2.4 }
+            ],
+            "answer": 2,
+            "hint": "Look from end to end. Which one stretches the most?"
+          },
+          {
+            "say": "Which train coach is the shortest?",
+            "options": [
+              { "picture": "bogie", "stretch": 1.6 },
+              { "picture": "bogie", "stretch": 0.9 },
+              { "picture": "bogie", "stretch": 2.4 }
+            ],
+            "answer": 1,
+            "hint": "Look from end to end. Which one stretches the least?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at how fat or thin each one is.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which log is the thickest?",
+            "options": [
+              { "picture": "log", "stretch": 1.6 },
+              { "picture": "log", "stretch": 0.9 },
+              { "picture": "log", "stretch": 2.4 }
+            ],
+            "answer": 2,
+            "hint": "Thick means fat. Which one is the widest?"
+          },
+          {
+            "say": "Which battery is the thinnest?",
+            "options": [
+              { "picture": "battery", "stretch": 2.4 },
+              { "picture": "battery", "stretch": 0.9 },
+              { "picture": "battery", "stretch": 1.6 }
+            ],
+            "answer": 1,
+            "hint": "Thin means narrow. Which one is the slimmest?"
+          },
+          {
+            "say": "Which candle is the thickest?",
+            "options": [
+              { "picture": "candle", "stretch": 2.4 },
+              { "picture": "candle", "stretch": 1.6 },
+              { "picture": "candle", "stretch": 0.9 }
+            ],
+            "answer": 0,
+            "hint": "Thick means fat. Which one is the widest?"
+          },
+          {
+            "say": "Which bottle is the thinnest?",
+            "options": [
+              { "picture": "bottle", "stretch": 1.6 },
+              { "picture": "bottle", "stretch": 2.4 },
+              { "picture": "bottle", "stretch": 0.9 }
+            ],
+            "answer": 2,
+            "hint": "Thin means narrow. Which one is the slimmest?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Now put them in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them from shortest to longest.",
+            "things": [
+              { "picture": "bus", "stretch": 0.9 },
+              { "picture": "bus", "stretch": 1.6 },
+              { "picture": "bus", "stretch": 2.4 }
+            ],
+            "hint": "Start with the shortest one. Then find the next longer one."
+          },
+          {
+            "say": "Tap them from thinnest to thickest.",
+            "things": [
+              { "picture": "log", "stretch": 0.9 },
+              { "picture": "log", "stretch": 1.6 },
+              { "picture": "log", "stretch": 2.4 }
+            ],
+            "hint": "Start with the thinnest one. Then find the next fatter one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put three spoons or sticks side by side, ends level. Ask for the longest and the thickest."
+}

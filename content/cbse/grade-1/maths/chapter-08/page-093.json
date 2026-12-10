@@ -1,0 +1,103 @@
+{
+  "page": 93,
+  "kind": "activity",
+  "title": "Up to one hundred",
+  "picture": "trophy",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Ten sticks make one bundle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 82 }],
+            "answer": 82,
+            "choices": [83, 28, 82],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 87 }],
+            "answer": 87,
+            "choices": [87, 78, 88],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 94 }],
+            "answer": 94,
+            "choices": [93, 94, 49],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 100 }],
+            "answer": 100,
+            "choices": [90, 100, 10],
+            "hint": "Ten bundles of ten make one hundred."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "data": {
+        "rounds": [
+          {
+            "say": "Count in tens. Which number comes here?",
+            "row": [{ "number": 10 }, { "number": 20 }, { "number": 30 }, null, { "number": 50 }],
+            "fill": [{ "number": 40 }],
+            "tray": [{ "number": 31 }, { "number": 40 }, { "number": 60 }],
+            "hint": "Count in tens. Each number is ten more than the last."
+          },
+          {
+            "say": "Count in tens. Which numbers are missing?",
+            "row": [{ "number": 50 }, null, { "number": 70 }, null, { "number": 90 }],
+            "fill": [{ "number": 60 }, { "number": 80 }],
+            "tray": [{ "number": 80 }, { "number": 51 }, { "number": 60 }, { "number": 100 }],
+            "hint": "Count in tens. Each number is ten more than the last."
+          },
+          {
+            "row": [{ "number": 60 }, { "number": 70 }, { "number": 80 }, null, null],
+            "fill": [{ "number": 90 }, { "number": 100 }],
+            "tray": [{ "number": 100 }, { "number": 81 }, { "number": 90 }, { "number": 82 }],
+            "hint": "Count in tens. Each number is ten more than the last."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 81 sticks.",
+            "target": 81,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          },
+          {
+            "say": "Make 92 sticks.",
+            "target": 92,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          },
+          {
+            "say": "Make 100 sticks.",
+            "target": 100,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Ten bundles of ten make one hundred."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make ten bundles of ten sticks. Count them in tens up to one hundred."
+}

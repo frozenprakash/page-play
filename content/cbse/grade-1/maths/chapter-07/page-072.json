@@ -1,0 +1,79 @@
+{
+  "page": 72,
+  "kind": "activity",
+  "title": "Tall and short",
+  "picture": "giraffe",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Some things are tall. Some things are short.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which tree is taller?",
+            "options": [{ "picture": "tree", "scale": 1 }, { "picture": "tree", "scale": 2 }],
+            "answer": 1,
+            "hint": "Look at the tops. Which one reaches higher?"
+          },
+          {
+            "say": "Which ladder is shorter?",
+            "options": [{ "picture": "ladder", "scale": 0.9 }, { "picture": "ladder", "scale": 2 }],
+            "answer": 0,
+            "hint": "Look at the tops. Which one stays lower?"
+          },
+          {
+            "say": "Which animal is taller?",
+            "options": [{ "picture": "giraffe", "scale": 2.2 }, { "picture": "hen", "scale": 0.9 }],
+            "answer": 0,
+            "hint": "Look at the tops. Which one reaches higher?"
+          },
+          {
+            "say": "Which flower is shorter?",
+            "options": [{ "picture": "sunflower", "scale": 2 }, { "picture": "sunflower", "scale": 1 }],
+            "answer": 1,
+            "hint": "Look at the tops. Which one stays lower?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at three. One is the tallest of all.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which building is the tallest?",
+            "options": [
+              { "picture": "building", "scale": 1.6 },
+              { "picture": "building", "scale": 0.9 },
+              { "picture": "building", "scale": 2.4 }
+            ],
+            "answer": 2,
+            "hint": "Look at the tops. Which one reaches the highest?"
+          },
+          {
+            "say": "Who is the tallest?",
+            "options": [
+              { "picture": "person", "scale": 2.4 },
+              { "picture": "person", "scale": 0.9 },
+              { "picture": "person", "scale": 1.6 }
+            ],
+            "answer": 0,
+            "hint": "Look at the tops. Which one reaches the highest?"
+          },
+          {
+            "say": "Which candle is the tallest?",
+            "options": [
+              { "picture": "candle", "scale": 0.9 },
+              { "picture": "candle", "scale": 2.4 },
+              { "picture": "candle", "scale": 1.6 }
+            ],
+            "answer": 1,
+            "hint": "Look at the tops. Which one reaches the highest?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Compare heights with both standing on the same floor. Ask who is taller, and by how much."
+}

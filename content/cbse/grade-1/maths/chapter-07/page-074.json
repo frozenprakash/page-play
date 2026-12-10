@@ -1,0 +1,73 @@
+{
+  "page": 74,
+  "kind": "activity",
+  "title": "Near and far",
+  "picture": "hut",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the row. Some things are near and some are far.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is nearest to the hut?",
+            "options": [{ "picture": "hut" }, { "picture": "tree" }, { "picture": "temple" }],
+            "answer": 1,
+            "hint": "Nearest means closest. Find the one right next to it."
+          },
+          {
+            "say": "Which one is farthest from the hut?",
+            "options": [{ "picture": "hut" }, { "picture": "tree" }, { "picture": "temple" }],
+            "answer": 2,
+            "hint": "Farthest means the longest way off. Look at the other end."
+          },
+          {
+            "say": "Which one is farthest from the tent?",
+            "options": [{ "picture": "car" }, { "picture": "giant-wheel" }, { "picture": "tent" }],
+            "answer": 0,
+            "hint": "Farthest means the longest way off. Look at the other end."
+          },
+          {
+            "say": "Which one is nearest to the tent?",
+            "options": [{ "picture": "car" }, { "picture": "giant-wheel" }, { "picture": "tent" }],
+            "answer": 1,
+            "hint": "Nearest means closest. Find the one right next to it."
+          },
+          {
+            "say": "Which one is farthest from the cat?",
+            "options": [{ "picture": "milk" }, { "picture": "ball" }, { "picture": "cat" }],
+            "answer": 0,
+            "hint": "Farthest means the longest way off. Look at the other end."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now four things sit in a square.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is farthest from the frog?",
+            "options": [{ "picture": "frog" }, { "picture": "leaf" }, { "picture": "stone" }, { "picture": "lotus" }],
+            "answer": 3,
+            "hint": "Farthest means the longest way off. Go from corner to corner."
+          },
+          {
+            "say": "Which one is farthest from the bird?",
+            "options": [{ "picture": "tree" }, { "picture": "bird" }, { "picture": "nest" }, { "picture": "cloud" }],
+            "answer": 2,
+            "hint": "Farthest means the longest way off. Go from corner to corner."
+          },
+          {
+            "say": "Which one is farthest from the boat?",
+            "options": [{ "picture": "fish" }, { "picture": "shell" }, { "picture": "boat" }, { "picture": "ship" }],
+            "answer": 1,
+            "hint": "Farthest means the longest way off. Go from corner to corner."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Stand at your door together. Ask which tree, gate or house is nearest and which is farthest."
+}

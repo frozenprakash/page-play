@@ -1,0 +1,108 @@
+{
+  "page": 118,
+  "kind": "activity",
+  "title": "Many ways to pay",
+  "picture": "price-tag",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "You can pay the same price in different ways.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The juice costs 10 rupees. Pay with this money.",
+            "target": 10,
+            "pieces": [{ "item": { "coin": 5 }, "value": 5 }],
+            "hint": "Count in fives as you add each coin."
+          },
+          {
+            "say": "Pay 10 rupees again. The money is different now.",
+            "target": 10,
+            "pieces": [{ "item": { "coin": 2 }, "value": 2 }],
+            "hint": "Count in twos as you add each coin."
+          },
+          {
+            "target": 10,
+            "pieces": [
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 2 }, "value": 2 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now a new price.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The ice cream costs 14 rupees. Pay with this money.",
+            "target": 14,
+            "pieces": [
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 2 }, "value": 2 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "say": "Pay 14 rupees again. The money is different now.",
+            "target": 14,
+            "pieces": [
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 2 }, "value": 2 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "target": 14,
+            "pieces": [
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "One more price to pay.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The cake costs 18 rupees. Pay with this money.",
+            "target": 18,
+            "pieces": [
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "say": "Pay 18 rupees again. The money is different now.",
+            "target": 18,
+            "pieces": [
+              { "item": { "note": 10 }, "value": 10 },
+              { "item": { "coin": 2 }, "value": 2 }
+            ],
+            "hint": "Start with the biggest one. Count on as you add."
+          },
+          {
+            "target": 18,
+            "pieces": [
+              { "item": { "coin": 5 }, "value": 5 },
+              { "item": { "coin": 2 }, "value": 2 },
+              { "item": { "coin": 1 }, "value": 1 }
+            ],
+            "hint": "Too much money? Tap one in the tray to take it back."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Lay out real coins. Ask your child to make ten rupees in three ways."
+}

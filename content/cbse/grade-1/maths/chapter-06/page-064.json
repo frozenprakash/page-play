@@ -1,0 +1,13 @@
+{
+  "page": 64,
+  "kind": "listen",
+  "title": "The vegetable cart",
+  "picture": "tomato",
+  "say": "A cart full of vegetables rolls down the lane. Red tomatoes, purple brinjals and long carrots sit in heaps. Let us count them and add them up.",
+  "talk": [
+    "Which vegetables are in your kitchen today?",
+    "Do you have more potatoes or more onions at home?",
+    "Count the potatoes and the onions. How many altogether?"
+  ],
+  "grownups": "Talk about the big picture in the book. At home, count two kinds of vegetables and add them."
+}

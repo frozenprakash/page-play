@@ -1,0 +1,90 @@
+{
+  "page": 81,
+  "kind": "activity",
+  "title": "Which holds more?",
+  "picture": "bucket",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Some things hold a lot of water. Some hold only a little.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one holds more water?",
+            "options": [{ "picture": "tea-cup" }, { "picture": "bathtub" }],
+            "answer": 1,
+            "hint": "Think of filling both. Which one needs more water?"
+          },
+          {
+            "options": [{ "picture": "jar", "scale": 2 }, { "picture": "jar", "scale": 1 }],
+            "answer": 0,
+            "hint": "Think of filling both. Which one needs more water?"
+          },
+          {
+            "say": "Which one holds less water?",
+            "options": [{ "picture": "spoon" }, { "picture": "glass" }],
+            "answer": 0,
+            "hint": "Think of filling both. Which one fills up first?"
+          },
+          {
+            "options": [{ "picture": "bucket", "scale": 2 }, { "picture": "bucket", "scale": 0.9 }],
+            "answer": 1,
+            "hint": "Think of filling both. Which one fills up first?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "We pour water in, one by one, until it is full.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many buckets filled the tub?",
+            "show": [{ "picture": "bucket", "count": 6 }, { "picture": "bathtub" }],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count the small ones. Touch each one as you count."
+          },
+          {
+            "say": "How many cups filled the jar?",
+            "show": [{ "picture": "tea-cup", "count": 4 }, { "picture": "jar" }],
+            "answer": 4,
+            "choices": [4, 5, 6],
+            "hint": "Count the small ones. Touch each one as you count."
+          },
+          {
+            "say": "How many spoons filled the cup?",
+            "show": [{ "picture": "spoon", "count": 8 }, { "picture": "tea-cup" }],
+            "answer": 8,
+            "choices": [6, 7, 8],
+            "hint": "Count the small ones. Touch each one as you count."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now we fill two things with cups of water.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The tin took two cups and the bottle took five. Which one holds more?",
+            "show": [{ "picture": "tea-cup", "count": 2 }, { "picture": "tea-cup", "count": 5 }],
+            "options": [{ "picture": "tin" }, { "picture": "bottle" }],
+            "answer": 1,
+            "hint": "More cups of water means it holds more."
+          },
+          {
+            "say": "The box took four cups and the pot took nine. Which one holds less?",
+            "show": [{ "picture": "tea-cup", "count": 4 }, { "picture": "tea-cup", "count": 9 }],
+            "options": [{ "picture": "lunch-box" }, { "picture": "big-pot" }],
+            "answer": 0,
+            "hint": "Fewer cups of water means it holds less."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At bath time, fill a mug with a small cup. Count the cups together."
+}

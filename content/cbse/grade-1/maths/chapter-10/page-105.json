@@ -1,0 +1,83 @@
+{
+  "page": 105,
+  "kind": "activity",
+  "title": "My morning",
+  "picture": "toothbrush",
+  "steps": [
+    {
+      "engine": "arrange",
+      "say": "The sun is up. A new day begins.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What happens first? Tap them in order.",
+            "things": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "toothbrush", "label": "brush" },
+              { "picture": "school", "label": "school" }
+            ],
+            "hint": "Think of your morning. What do you do first, and then?"
+          },
+          {
+            "things": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "shower", "label": "bath" },
+              { "picture": "shirt", "label": "get dressed" },
+              { "picture": "school", "label": "school" }
+            ],
+            "hint": "Think of your morning. What do you do first, and then?"
+          },
+          {
+            "things": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "toothbrush", "label": "brush" },
+              { "picture": "shower", "label": "bath" },
+              { "picture": "shirt", "label": "get dressed" },
+              { "picture": "school", "label": "school" }
+            ],
+            "hint": "Think of your morning. What do you do first, and then?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now think about before and after.",
+      "data": {
+        "rounds": [
+          {
+            "say": "What do we do after a bath?",
+            "options": [
+              { "picture": "sleeping", "label": "sleep" },
+              { "picture": "shirt", "label": "get dressed" },
+              { "picture": "sunrise", "label": "wake up" }
+            ],
+            "answer": 1,
+            "hint": "After a bath we dry ourselves. Then we put on clothes."
+          },
+          {
+            "say": "Which one do we do first in the morning?",
+            "options": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "school", "label": "school" },
+              { "picture": "shower", "label": "bath" }
+            ],
+            "answer": 0,
+            "hint": "We must get up before we do anything else."
+          },
+          {
+            "say": "Which one comes last in the morning?",
+            "options": [
+              { "picture": "toothbrush", "label": "brush" },
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "school", "label": "school" }
+            ],
+            "answer": 2,
+            "hint": "We get ready first. Then we go to school."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At bedtime, ask your child to tell their morning in order: first, then, after that."
+}

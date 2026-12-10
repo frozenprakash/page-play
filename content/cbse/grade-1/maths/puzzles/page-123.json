@@ -1,0 +1,103 @@
+{
+  "page": 123,
+  "kind": "activity",
+  "title": "Names and totals",
+  "picture": "notebook",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Listen to the number name. Find the number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the number fourteen.",
+            "options": [{ "number": 40 }, { "number": 14 }, { "number": 41 }],
+            "answer": 1,
+            "hint": "Fourteen is one ten and four ones."
+          },
+          {
+            "say": "Tap the number thirty-two.",
+            "options": [{ "number": 32 }, { "number": 23 }, { "number": 30 }],
+            "answer": 0,
+            "hint": "Thirty-two has three tens and two ones."
+          },
+          {
+            "say": "Tap the number sixty.",
+            "options": [{ "number": 16 }, { "number": 6 }, { "number": 60 }],
+            "answer": 2,
+            "hint": "Sixty is six tens and no ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "My secret number is 9. Make it in many ways.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 9 with these number cards.",
+            "target": 9,
+            "pieces": [
+              { "item": { "number": 5 }, "value": 5 },
+              { "item": { "number": 4 }, "value": 4 }
+            ],
+            "hint": "Add the cards as you go. Stop at nine."
+          },
+          {
+            "target": 9,
+            "pieces": [
+              { "item": { "number": 6 }, "value": 6 },
+              { "item": { "number": 3 }, "value": 3 }
+            ],
+            "hint": "Add the cards as you go. Stop at nine."
+          },
+          {
+            "target": 9,
+            "pieces": [
+              { "item": { "number": 7 }, "value": 7 },
+              { "item": { "number": 2 }, "value": 2 },
+              { "item": { "number": 1 }, "value": 1 }
+            ],
+            "hint": "Add the cards as you go. Stop at nine."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Some cards add up to the same total.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two cards with the same total.",
+            "options": [{ "tenframe": [4, 3] }, { "tenframe": [5, 1] }, { "tenframe": [2, 5] }],
+            "answer": [0, 2],
+            "hint": "Count all the counters on each card."
+          },
+          {
+            "options": [
+              { "tenframe": [6, 2] },
+              { "tenframe": [3, 5] },
+              { "tenframe": [4, 5] },
+              { "tenframe": [7, 3] }
+            ],
+            "answer": [0, 1],
+            "hint": "Count all the counters on each card."
+          },
+          {
+            "options": [
+              { "tenframe": [5, 4] },
+              { "tenframe": [1, 5] },
+              { "tenframe": [2, 5] },
+              { "tenframe": [3, 3] }
+            ],
+            "answer": [1, 3],
+            "hint": "Count all the counters on each card."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Say a number name. Ask your child to write that number in the air."
+}

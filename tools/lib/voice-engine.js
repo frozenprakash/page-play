@@ -27,11 +27,17 @@ function run(command, args) {
   }
 }
 
+// How a line should be read aloud. A sum card such as "9 - 2" is shown with
+// signs but must be spoken with words, or the voice may skip the sign.
+export function readAloud(text) {
+  return text.replace(/(\d)\s*\+\s*(?=\d)/g, "$1 plus ").replace(/(\d)\s*-\s*(?=\d)/g, "$1 minus ");
+}
+
 // Speaks each { text, file } job and saves it as an MP3 at job.file.
 export function speakLines(jobs, settings) {
   const work = mkdtempSync(join(tmpdir(), "pageplay-voice-"));
   try {
-    const items = jobs.map((job, i) => ({ text: job.text, out: join(work, `line-${i}.wav`) }));
+    const items = jobs.map((job, i) => ({ text: readAloud(job.text), out: join(work, `line-${i}.wav`) }));
     const jobsPath = join(work, "jobs.json");
     writeFileSync(jobsPath, JSON.stringify({ voice: settings.voice, speed: settings.speed, lang: settings.lang, items }));
     run(PATHS.python, ["tools/voice/synth.py", PATHS.model, PATHS.voices, jobsPath]);

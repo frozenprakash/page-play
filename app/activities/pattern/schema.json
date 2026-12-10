@@ -1,0 +1,18 @@
+{
+  "title": "pattern round",
+  "type": "object",
+  "required": ["row", "fill", "tray"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "row": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 10,
+      "items": { "anyOf": [{ "type": "null" }, { "$ref": "item" }] }
+    },
+    "fill": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "item" } },
+    "tray": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "$ref": "item" } }
+  },
+  "additionalProperties": false
+}

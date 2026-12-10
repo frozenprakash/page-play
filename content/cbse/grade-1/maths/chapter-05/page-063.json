@@ -1,0 +1,101 @@
+{
+  "page": 63,
+  "kind": "activity",
+  "title": "Hop back",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Hop back to take away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The rabbit is on eight and hops three steps back. Where does it land?",
+            "from": 8,
+            "hops": 3,
+            "direction": "back",
+            "upTo": 10,
+            "hopper": "rabbit"          },
+          {
+            "say": "The rabbit is on six and hops two steps back. Where does it land?",
+            "from": 6,
+            "hops": 2,
+            "direction": "back",
+            "upTo": 10,
+            "hopper": "rabbit"          },
+          {
+            "say": "The rabbit is on nine and hops seven steps back. Where does it land?",
+            "from": 9,
+            "hops": 7,
+            "direction": "back",
+            "upTo": 10,
+            "hopper": "rabbit"          },
+          {
+            "say": "The rabbit is on five and hops four steps back. Where does it land?",
+            "from": 5,
+            "hops": 4,
+            "direction": "back",
+            "upTo": 10,
+            "hopper": "rabbit"          },
+          {
+            "say": "The rabbit is on seven and hops one step back. Where does it land?",
+            "from": 7,
+            "hops": 1,
+            "direction": "back",
+            "upTo": 10,
+            "hopper": "rabbit"          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now take away without the number strip.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away. How many are left?",
+            "a": 7,
+            "b": 5,
+            "op": "-",
+            "with": "numbers",
+            "choices": [3, 2, 1],
+            "hint": "Use your fingers, or hop back in your head."
+          },
+          {
+            "a": 9,
+            "b": 1,
+            "op": "-",
+            "with": "numbers",
+            "choices": [7, 9, 8],
+            "hint": "Use your fingers, or hop back in your head."
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "op": "-",
+            "with": "numbers",
+            "choices": [1, 2, 0],
+            "hint": "Use your fingers, or hop back in your head."
+          },
+          {
+            "a": 6,
+            "b": 6,
+            "op": "-",
+            "with": "numbers",
+            "choices": [6, 1, 0],
+            "hint": "Taking away all of them leaves zero."
+          },
+          {
+            "a": 8,
+            "b": 0,
+            "op": "-",
+            "with": "numbers",
+            "choices": [0, 8, 7],
+            "hint": "Taking away zero changes nothing. The number stays the same."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "On the stairs, start on step nine. Call a number and hop down that many."
+}

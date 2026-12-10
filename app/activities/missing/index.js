@@ -18,11 +18,19 @@ function drawRound(round, api) {
   const cells = round.sequence.map((value) =>
     el("span", { class: value == null ? "missing-cell is-gap" : "missing-cell", text: value == null ? "" : String(value) })
   );
-  const line = el("div", { class: "missing-line", style: `--cells:${Math.min(cells.length, 6)}` }, cells);
   cells[gaps[0]]?.classList.add("is-now");
+  // Up to six boxes sit in one line; more are split over two even lines, so they stay big on a phone.
+  const perLine = cells.length <= 6 ? cells.length : Math.ceil(cells.length / 2);
+  const lines = el("div", { class: full.some((number) => number > 99) ? "missing-lines is-long" : "missing-lines" });
+  for (let at = 0; at < cells.length; at += perLine) {
+    lines.append(el("div", { class: "missing-line", style: `--cells:${perLine}` }, cells.slice(at, at + perLine)));
+  }
 
-  const tray = el("div", { class: "tile-row missing-tray" });
-  for (const number of mixedUp(round.tray || makeTray(round.sequence, full))) {
+  // A tray that was given must still hold every missing number, or the round could not be finished.
+  const wanted = gaps.map((at) => full[at]);
+  const offered = round.tray ? [...new Set([...round.tray, ...wanted])] : makeTray(round.sequence, full);
+  const tray = el("div", { class: offered.some((number) => number > 99) ? "tile-row missing-tray is-long" : "tile-row missing-tray" });
+  for (const number of mixedUp(offered)) {
     const tile = el("button", { class: "tile missing-tile", type: "button", text: String(number) });
     tile.addEventListener("click", () => {
       const cell = cells[gaps[filled]];
@@ -43,7 +51,7 @@ function drawRound(round, api) {
     });
     tray.append(tile);
   }
-  api.stage.append(line, tray);
+  api.stage.append(lines, tray);
 }
 
 export default {

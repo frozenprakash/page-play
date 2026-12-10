@@ -1,0 +1,157 @@
+{
+  "page": 120,
+  "kind": "activity",
+  "title": "Toys on the shelf",
+  "picture": "teddy",
+  "steps": [
+    {
+      "engine": "sort",
+      "say": "The toys are all mixed up.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Sort the toys. Balls, toys with wheels, and toys that fly.",
+            "bins": [
+              { "label": "Balls", "picture": "plain-ball" },
+              { "label": "Wheels", "picture": "wheel" },
+              { "label": "Flying toys", "picture": "kite" }
+            ],
+            "items": [
+              { "item": { "picture": "football" }, "bin": 0 },
+              { "item": { "picture": "car" }, "bin": 1 },
+              { "item": { "picture": "balloon" }, "bin": 2 },
+              { "item": { "picture": "basketball" }, "bin": 0 },
+              { "item": { "picture": "bus" }, "bin": 1 },
+              { "item": { "picture": "rocket" }, "bin": 2 },
+              { "item": { "picture": "tennis-ball" }, "bin": 0 },
+              { "item": { "picture": "cycle" }, "bin": 1 }
+            ],
+            "hint": "Look for wheels first. Then ask if it can fly."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Here is a shelf of toys. Count each kind.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many kites?",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "answer": 6,
+            "choices": [5, 6, 7],
+            "hint": "Count only that kind of toy. Touch each one once."
+          },
+          {
+            "say": "How many drums?",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "answer": 3,
+            "choices": [2, 3, 4],
+            "hint": "Count only that kind of toy. Touch each one once."
+          },
+          {
+            "say": "How many robots?",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "answer": 4,
+            "choices": [3, 4, 6],
+            "hint": "Count only that kind of toy. Touch each one once."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now compare the toys.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Are there more kites or more robots?",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "options": [{ "picture": "robot" }, { "picture": "kite" }],
+            "answer": 1,
+            "hint": "Count both kinds. Then compare the two numbers."
+          },
+          {
+            "say": "Tap the toy with the fewest.",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "options": [{ "picture": "kite" }, { "picture": "drum" }, { "picture": "robot" }],
+            "answer": 1,
+            "hint": "Count each kind. The smallest number is the fewest."
+          },
+          {
+            "say": "Tap the toy with the most.",
+            "show": [
+              { "picture": "kite", "count": 6 },
+              { "picture": "drum", "count": 3 },
+              { "picture": "robot", "count": 4 }
+            ],
+            "options": [{ "picture": "drum" }, { "picture": "robot" }, { "picture": "kite" }],
+            "answer": 2,
+            "hint": "Count each kind. The biggest number is the most."
+          },
+          {
+            "say": "Which two toys have the same number?",
+            "show": [
+              { "picture": "ball", "count": 5 },
+              { "picture": "car", "count": 2 },
+              { "picture": "doll", "count": 5 }
+            ],
+            "options": [{ "picture": "ball" }, { "picture": "car" }, { "picture": "doll" }],
+            "answer": [0, 2],
+            "hint": "Count each kind. Two kinds have five each."
+          },
+          {
+            "say": "There are fewer cars than dolls. True or false?",
+            "show": [
+              { "picture": "ball", "count": 5 },
+              { "picture": "car", "count": 2 },
+              { "picture": "doll", "count": 5 }
+            ],
+            "options": [
+              { "picture": "tick", "label": "true" },
+              { "picture": "cross", "label": "false" }
+            ],
+            "answer": 0,
+            "hint": "Count both kinds. Then compare the two numbers."
+          },
+          {
+            "say": "There are more balls than dolls. True or false?",
+            "show": [
+              { "picture": "ball", "count": 5 },
+              { "picture": "car", "count": 2 },
+              { "picture": "doll", "count": 5 }
+            ],
+            "options": [
+              { "picture": "tick", "label": "true" },
+              { "picture": "cross", "label": "false" }
+            ],
+            "answer": 1,
+            "hint": "Count both kinds. Then compare the two numbers."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Tip out the toy box. Sort the toys together and count each kind."
+}

@@ -1,0 +1,18 @@
+{
+  "page": 83,
+  "kind": "together",
+  "title": "Pour and count",
+  "picture": "jar",
+  "say": "Let us find out how much each pot holds.",
+  "need": ["A small cup", "Three bottles, bowls or pots", "Water, and a tray or a spot outside"],
+  "do": [
+    "Pick one pot. Guess how many cups of water will fill it.",
+    "Fill the cup and pour it in. Count each cup.",
+    "Stop when the pot is full. Was your guess close?",
+    "Do the same with the other pots.",
+    "Which pot holds the most? Which holds the least?",
+    "Lift each full pot. Which one is the hardest to carry?",
+    "Give the water to the plants when you finish."
+  ],
+  "grownups": "Use the same cup every time. Later, sort spoons and pencils into shorter and longer."
+}

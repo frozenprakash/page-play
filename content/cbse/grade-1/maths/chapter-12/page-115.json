@@ -1,0 +1,103 @@
+{
+  "page": 115,
+  "kind": "activity",
+  "title": "Coins and notes",
+  "picture": "coin",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "These are our coins and notes. Look at the numbers on them.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the five rupee coin.",
+            "options": [{ "coin": 1 }, { "coin": 5 }, { "coin": 10 }, { "coin": 2 }],
+            "answer": 1,
+            "hint": "Look at the number on each coin."
+          },
+          {
+            "say": "Tap the two rupee coin.",
+            "options": [{ "coin": 2 }, { "coin": 10 }, { "coin": 1 }, { "coin": 5 }],
+            "answer": 0,
+            "hint": "Look at the number on each coin."
+          },
+          {
+            "say": "Tap the one rupee coin.",
+            "options": [{ "coin": 10 }, { "coin": 5 }, { "coin": 1 }, { "coin": 2 }],
+            "answer": 2,
+            "hint": "Look at the number on each coin."
+          },
+          {
+            "say": "Tap the twenty rupee note.",
+            "options": [{ "note": 10 }, { "note": 50 }, { "note": 20 }, { "note": 100 }],
+            "answer": 2,
+            "hint": "Look at the number on each note."
+          },
+          {
+            "say": "Tap the hundred rupee note.",
+            "options": [{ "note": 100 }, { "note": 20 }, { "note": 50 }, { "note": 10 }],
+            "answer": 0,
+            "hint": "Look at the number on each note."
+          },
+          {
+            "say": "Tap the fifty rupee note.",
+            "options": [{ "note": 20 }, { "note": 50 }, { "note": 10 }, { "note": 100 }],
+            "answer": 1,
+            "hint": "Look at the number on each note."
+          },
+          {
+            "say": "Tap the coin and the note worth ten rupees.",
+            "options": [{ "coin": 10 }, { "note": 20 }, { "coin": 1 }, { "note": 10 }],
+            "answer": [0, 3],
+            "hint": "Look for the number ten on a coin and a note."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Now sort the money.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Coins go in the jar. Notes go in the purse.",
+            "bins": [
+              { "label": "Coins", "picture": "jar" },
+              { "label": "Notes", "picture": "purse" }
+            ],
+            "items": [
+              { "item": { "coin": 5 }, "bin": 0 },
+              { "item": { "note": 20 }, "bin": 1 },
+              { "item": { "coin": 1 }, "bin": 0 },
+              { "item": { "note": 100 }, "bin": 1 },
+              { "item": { "coin": 10 }, "bin": 0 },
+              { "item": { "note": 10 }, "bin": 1 },
+              { "item": { "coin": 2 }, "bin": 0 },
+              { "item": { "note": 50 }, "bin": 1 }
+            ],
+            "hint": "Coins are round and made of metal. Notes are made of paper."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Some money is worth more.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the coins from the smallest amount to the biggest.",
+            "things": [{ "coin": 1 }, { "coin": 2 }, { "coin": 5 }, { "coin": 10 }],
+            "hint": "Look at the numbers. Start with the smallest number."
+          },
+          {
+            "say": "Tap the notes from the smallest amount to the biggest.",
+            "things": [{ "note": 10 }, { "note": 20 }, { "note": 50 }, { "note": 100 }],
+            "hint": "Look at the numbers. Start with the smallest number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Empty your purse together. Let your child name each coin and note."
+}

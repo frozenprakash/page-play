@@ -1,0 +1,85 @@
+{
+  "page": 50,
+  "kind": "activity",
+  "title": "Add some more",
+  "picture": "marble",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "Some things are here. You add more.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Four buttons are here. Add two more buttons.",
+            "target": 6,
+            "start": 4,
+            "pieces": [{ "item": { "picture": "button" }, "value": 1 }]          },
+          {
+            "say": "Six leaves are here. Add one more leaf.",
+            "target": 7,
+            "start": 6,
+            "pieces": [{ "item": { "picture": "leaf" }, "value": 1 }]          },
+          {
+            "say": "Three marbles are here. Add five more marbles.",
+            "target": 8,
+            "start": 3,
+            "pieces": [{ "item": { "picture": "marble" }, "value": 1 }]          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now tell how many.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Eight stars shine, and one more comes out. How many now?",
+            "a": 8,
+            "b": 1,
+            "op": "+",
+            "with": { "picture": "star" },
+            "choices": [8, 9, 10],
+            "hint": "Count the first group. Then count on."
+          },
+          {
+            "say": "Five sweets are in a box, and three more go in. How many now?",
+            "a": 5,
+            "b": 3,
+            "op": "+",
+            "with": { "picture": "sweet" },
+            "choices": [7, 9, 8],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "Two cups are on a tray, and five more come. How many now?",
+            "a": 2,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "cup" },
+            "choices": [7, 6, 8],
+            "hint": "Count the first group. Then count on."
+          },
+          {
+            "say": "A cycle has two wheels and an auto has three. How many wheels altogether?",
+            "a": 2,
+            "b": 3,
+            "op": "+",
+            "with": { "picture": "wheel" },
+            "choices": [4, 6, 5],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "A hen has two legs and a goat has four. How many legs altogether?",
+            "a": 2,
+            "b": 4,
+            "op": "+",
+            "with": { "picture": "foot" },
+            "choices": [6, 5, 7],
+            "hint": "Count all of them together."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Ask your child to draw five circles, then two more, and count them all."
+}

@@ -1,0 +1,107 @@
+{
+  "page": 70,
+  "kind": "activity",
+  "title": "Meet on the strip",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "A frog hops forward and a rabbit hops back. Will they meet?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Hop four steps forward. Where does the frog land?",
+            "from": 7,
+            "hops": 4,
+            "direction": "forward",
+            "upTo": 20,
+            "hopper": "frog",
+            "hint": "Start at seven. Count on four more."
+          },
+          {
+            "say": "Hop five steps back. Where does the rabbit land?",
+            "from": 16,
+            "hops": 5,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "rabbit",
+            "hint": "Start at sixteen. Count back five."
+          },
+          {
+            "say": "Hop six steps forward. Where does the frog land?",
+            "from": 9,
+            "hops": 6,
+            "direction": "forward",
+            "upTo": 20,
+            "hopper": "frog",
+            "hint": "Start at nine. Count on six more."
+          },
+          {
+            "say": "Hop three steps back. Where does the rabbit land?",
+            "from": 18,
+            "hops": 3,
+            "direction": "back",
+            "upTo": 20,
+            "hopper": "rabbit",
+            "hint": "Start at eighteen. Count back three."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Adding and taking away can reach the same number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each sum to its number.",
+            "pairs": [
+              { "left": { "text": "9 + 4" }, "right": { "number": 13 } },
+              { "left": { "text": "8 + 6" }, "right": { "number": 14 } },
+              { "left": { "text": "6 + 5" }, "right": { "number": 11 } },
+              { "left": { "text": "10 + 7" }, "right": { "number": 17 } }
+            ],
+            "hint": "Work out one sum. Then find its number."
+          },
+          {
+            "say": "Match each take-away to its number.",
+            "pairs": [
+              { "left": { "text": "16 - 3" }, "right": { "number": 13 } },
+              { "left": { "text": "20 - 6" }, "right": { "number": 14 } },
+              { "left": { "text": "11 - 0" }, "right": { "number": 11 } },
+              { "left": { "text": "19 - 2" }, "right": { "number": 17 } }
+            ],
+            "hint": "Work out one take-away. Then find its number."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find two cards with the same answer.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two cards that make thirteen.",
+            "options": [{ "text": "9 + 4" }, { "text": "8 + 6" }, { "text": "19 - 2" }, { "text": "16 - 3" }],
+            "answer": [0, 3],
+            "hint": "Work out each card. Two of them make thirteen."
+          },
+          {
+            "say": "Tap the two cards that make seventeen.",
+            "options": [{ "text": "20 - 6" }, { "text": "19 - 2" }, { "text": "10 + 7" }, { "text": "6 + 5" }],
+            "answer": [1, 2],
+            "hint": "Work out each card. Two of them make seventeen."
+          },
+          {
+            "say": "Tap the two cards that make fourteen.",
+            "options": [{ "text": "8 + 6" }, { "text": "9 + 4" }, { "text": "20 - 6" }, { "text": "11 - 0" }],
+            "answer": [0, 2],
+            "hint": "Work out each card. Two of them make fourteen."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk a strip from 1 to 20. Find two different hops that land on the same number."
+}

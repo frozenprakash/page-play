@@ -76,3 +76,12 @@
   font-weight: 800;
   line-height: 1;
 }
+/* Seventeen to twenty numbers: smaller circles, sized by the square so they never touch. */
+.order-area.is-crowded .order-dot {
+  width: 13.5%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: -6.75% 0 0 -6.75%;
+  border-width: 2px;
+  font-size: clamp(18px, 6.2vw, 24px);
+}

@@ -1,0 +1,105 @@
+{
+  "page": 80,
+  "kind": "activity",
+  "title": "Heavy or light?",
+  "picture": "elephant",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Think of lifting each thing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is heavier?",
+            "options": [{ "picture": "mouse" }, { "picture": "elephant" }],
+            "answer": 1,
+            "hint": "Think of lifting both. Which one is harder to pick up?"
+          },
+          {
+            "options": [{ "picture": "pineapple" }, { "picture": "strawberry" }],
+            "answer": 0,
+            "hint": "Think of lifting both. Which one is harder to pick up?"
+          },
+          {
+            "options": [{ "picture": "feather" }, { "picture": "brick" }],
+            "answer": 1,
+            "hint": "Think of lifting both. Which one is harder to pick up?"
+          },
+          {
+            "say": "Which one is lighter?",
+            "options": [{ "picture": "truck" }, { "picture": "cycle" }],
+            "answer": 1,
+            "hint": "Think of lifting both. Which one is easier to pick up?"
+          },
+          {
+            "options": [{ "picture": "leaf" }, { "picture": "stone" }],
+            "answer": 0,
+            "hint": "Think of lifting both. Which one is easier to pick up?"
+          },
+          {
+            "options": [{ "picture": "stone", "scale": 0.9 }, { "picture": "balloon", "scale": 2 }],
+            "answer": 1,
+            "hint": "Big is not always heavy. A balloon is full of air."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Light things go with the feather. Heavy things go with the elephant.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Is it light or heavy?",
+            "bins": [{ "label": "Light", "picture": "feather" }, { "label": "Heavy", "picture": "elephant" }],
+            "items": [
+              { "item": { "picture": "kite" }, "bin": 0 },
+              { "item": { "picture": "cupboard" }, "bin": 1 },
+              { "item": { "picture": "tractor" }, "bin": 1 },
+              { "item": { "picture": "sock" }, "bin": 0 },
+              { "item": { "picture": "bed" }, "bin": 1 },
+              { "item": { "picture": "button" }, "bin": 0 }
+            ],
+            "hint": "Could you lift it with one hand? Then it is light."
+          },
+          {
+            "bins": [{ "label": "Light", "picture": "feather" }, { "label": "Heavy", "picture": "elephant" }],
+            "items": [
+              { "item": { "picture": "bus" }, "bin": 1 },
+              { "item": { "picture": "pencil" }, "bin": 0 },
+              { "item": { "picture": "biscuit" }, "bin": 0 },
+              { "item": { "picture": "camel" }, "bin": 1 },
+              { "item": { "picture": "rose" }, "bin": 0 },
+              { "item": { "picture": "car" }, "bin": 1 }
+            ],
+            "hint": "Could you lift it with one hand? Then it is light."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Putting things inside makes it heavier.",
+      "data": {
+        "rounds": [
+          {
+            "say": "One bag has a book inside. Which bag is heavier?",
+            "options": [
+              { "picture": "school-bag" },
+              { "scene": { "thing": "book", "where": "inside", "place": "school-bag" } }
+            ],
+            "answer": 1,
+            "hint": "An empty one is lighter. A full one is heavier."
+          },
+          {
+            "say": "One plate has a mango on it. Which plate is lighter?",
+            "options": [{ "picture": "plate" }, { "scene": { "thing": "mango", "where": "on", "place": "plate" } }],
+            "answer": 0,
+            "hint": "An empty one is lighter. A full one is heavier."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Give your child one thing for each hand. Ask which feels heavier."
+}

@@ -1,0 +1,109 @@
+{
+  "page": 127,
+  "kind": "activity",
+  "title": "Many names, one number",
+  "picture": "star",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Every sum here must make 12.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "a": 5,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "choices": [6, 7, 8],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "a": 9,
+            "b": 3,
+            "op": "+",
+            "find": "part",
+            "choices": [3, 4, 5],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "a": 20,
+            "b": 8,
+            "op": "-",
+            "find": "part",
+            "choices": [7, 8, 10],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "a": 14,
+            "b": 2,
+            "op": "-",
+            "find": "part",
+            "choices": [1, 2, 4],
+            "hint": "Count the steps between the two numbers you see."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "say": "One number can have many names.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap every card that makes 7.",
+            "items": [
+              { "text": "4 + 3" },
+              { "text": "9 - 2" },
+              { "text": "5 + 3" },
+              { "text": "6 + 1" }
+            ],
+            "answer": [0, 1, 3],
+            "layout": "grid",
+            "hint": "Work out each card. Keep the ones that make seven."
+          },
+          {
+            "say": "Tap every card that makes 10.",
+            "items": [
+              { "text": "8 + 3" },
+              { "text": "5 + 5" },
+              { "text": "12 - 2" },
+              { "text": "6 + 3" }
+            ],
+            "answer": [1, 2],
+            "layout": "grid",
+            "hint": "Work out each card. Keep the ones that make ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Two pairs can have the same total.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the top two numbers. Tap two more that make the same.",
+            "show": [{ "number": 2 }, { "number": 8 }],
+            "options": [{ "number": 3 }, { "number": 4 }, { "number": 6 }, { "number": 9 }],
+            "answer": [1, 2],
+            "hint": "Find the top total first. Then try pairs below."
+          },
+          {
+            "show": [{ "number": 3 }, { "number": 9 }],
+            "options": [{ "number": 5 }, { "number": 6 }, { "number": 7 }, { "number": 8 }],
+            "answer": [0, 2],
+            "hint": "Find the top total first. Then try pairs below."
+          },
+          {
+            "show": [{ "number": 6 }, { "number": 9 }],
+            "options": [{ "number": 7 }, { "number": 5 }, { "number": 4 }, { "number": 8 }],
+            "answer": [0, 3],
+            "hint": "Find the top total first. Then try pairs below."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Pick a number like 12. Take turns to say sums that make it."
+}

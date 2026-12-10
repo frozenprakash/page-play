@@ -1,0 +1,79 @@
+{
+  "page": 61,
+  "kind": "activity",
+  "title": "Show what is left",
+  "picture": "sweet",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Listen to each story. Then take away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Four glasses stood on a tray, and one fell off. How many are left?",
+            "a": 4,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "glass" },
+            "choices": [3, 2, 4],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Eight biscuits were in a tin, and six got eaten. How many are left?",
+            "a": 8,
+            "b": 6,
+            "op": "-",
+            "with": { "picture": "biscuit" },
+            "choices": [3, 2, 1],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Nine balloons hung on a string, and four burst. How many are left?",
+            "a": 9,
+            "b": 4,
+            "op": "-",
+            "with": { "picture": "balloon" },
+            "choices": [4, 6, 5],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Six sheep were in a field, and none went away. How many are left?",
+            "a": 6,
+            "b": 0,
+            "op": "-",
+            "with": { "picture": "sheep" },
+            "choices": [5, 0, 6],
+            "hint": "None went away. So all six are still there."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now you put out what is left.",
+      "data": {
+        "rounds": [
+          {
+            "say": "There were five sweets, and two got eaten. Put out the sweets left.",
+            "target": 3,
+            "pieces": [{ "item": { "picture": "sweet" }, "value": 1 }],
+            "hint": "Hold up five fingers and fold two down. Count the fingers still up."
+          },
+          {
+            "say": "There were seven marbles, and three rolled away. Put out the marbles left.",
+            "target": 4,
+            "pieces": [{ "item": { "picture": "marble" }, "value": 1 }],
+            "hint": "Hold up seven fingers and fold three down. Count the fingers still up."
+          },
+          {
+            "say": "There were nine flowers, and seven were picked. Put out the flowers left.",
+            "target": 2,
+            "pieces": [{ "item": { "picture": "flower" }, "value": 1 }],
+            "hint": "Hold up nine fingers and fold seven down. Count the fingers still up."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw seven circles. Cross out some together and count the ones left."
+}

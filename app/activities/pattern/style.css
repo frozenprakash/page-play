@@ -1,0 +1,58 @@
+/* pattern: a row of things with empty boxes, and a tray of things to put in them. */
+
+.pattern-row {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 64px));
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 4px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 70%, transparent);
+}
+/* On a wide screen the whole row fits in one line. */
+@media (min-width: 700px) {
+  .pattern-row { grid-template-columns: repeat(var(--count), minmax(0, 64px)); }
+}
+
+.pattern-cell {
+  container-type: inline-size;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 3px solid transparent;
+  border-radius: 14px;
+}
+.pattern-cell.is-gap { border: 3px dashed var(--line); background: var(--bg); }
+.pattern-cell.is-now {
+  border-style: solid;
+  border-color: var(--accent);
+  animation: pattern-pulse 1.2s ease-in-out infinite;
+}
+.pattern-cell.is-filled { border-style: solid; border-color: var(--good); background: var(--good-bg); }
+
+@keyframes pattern-pulse {
+  50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 35%, transparent); }
+}
+
+/* Things are sized by the box they sit in, in the row and in the tray alike. */
+.pattern-cell .item > *,
+.pattern-tile .item > * { max-width: 100%; }
+.pattern-cell .item-number,
+.pattern-tile .item-number { font-size: clamp(16px, 50cqw, 46px); }
+.pattern-cell .item-text,
+.pattern-tile .item-text { font-size: clamp(11px, 26cqw, 24px); overflow-wrap: anywhere; }
+.pattern-cell .item-colour,
+.pattern-tile .item-colour { width: 78%; height: auto; aspect-ratio: 1; border-radius: 22%; }
+/* The row has no room for words; the tray shows them small. */
+.pattern-cell .item-label { display: none; }
+.pattern-tile .item-label { font-size: clamp(10px, 19cqw, 15px); line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+
+.pattern-tray { margin-top: 6px; }
+.pattern-tile {
+  container-type: inline-size;
+  width: clamp(72px, 21vw, 104px);
+  min-width: 0;
+  min-height: clamp(72px, 21vw, 104px);
+  padding: 6px;
+}

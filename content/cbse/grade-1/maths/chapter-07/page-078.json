@@ -1,0 +1,105 @@
+{
+  "page": 78,
+  "kind": "activity",
+  "title": "Handspan or fingers?",
+  "picture": "crayon",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Stretch your hand wide. Think how long your handspan is.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the things shorter than your handspan.",
+            "items": [
+              { "picture": "key" },
+              { "picture": "broom" },
+              { "picture": "coin" },
+              { "picture": "ladder" },
+              { "picture": "crayon" },
+              { "picture": "button" }
+            ],
+            "answer": [0, 2, 4, 5],
+            "layout": "grid",
+            "hint": "Would it fit inside your stretched hand? Tap only those."
+          },
+          {
+            "say": "Tap the things longer than your handspan.",
+            "items": [
+              { "picture": "guitar" },
+              { "picture": "sweet" },
+              { "picture": "umbrella" },
+              { "picture": "peanuts" },
+              { "picture": "bed" },
+              { "picture": "egg" }
+            ],
+            "answer": [0, 2, 4],
+            "layout": "grid",
+            "hint": "Would it stick out past your stretched hand? Tap only those."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Use fingers for small things. Use handspans for big things.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Handspan or fingers? Which is better for this?",
+            "show": [{ "picture": "coin" }],
+            "options": [{ "picture": "hand", "label": "handspan" }, { "fingers": 2, "label": "fingers" }],
+            "answer": 1,
+            "hint": "Is it smaller than your hand? Then use fingers."
+          },
+          {
+            "show": [{ "picture": "bed" }],
+            "options": [{ "picture": "hand", "label": "handspan" }, { "fingers": 2, "label": "fingers" }],
+            "answer": 0,
+            "hint": "Is it smaller than your hand? Then use fingers."
+          },
+          {
+            "show": [{ "picture": "cycle" }],
+            "options": [{ "picture": "hand", "label": "handspan" }, { "fingers": 2, "label": "fingers" }],
+            "answer": 0,
+            "hint": "Is it smaller than your hand? Then use fingers."
+          },
+          {
+            "show": [{ "picture": "biscuit" }],
+            "options": [{ "picture": "hand", "label": "handspan" }, { "fingers": 2, "label": "fingers" }],
+            "answer": 1,
+            "hint": "Is it smaller than your hand? Then use fingers."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Guess the number first. Then count to check.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many handspans long is it?",
+            "show": [{ "measure": { "thing": "feather", "unit": "hand", "units": 2 } }],
+            "answer": 2,
+            "choices": [1, 2, 3],
+            "hint": "Touch each hand as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "engine", "unit": "hand", "units": 4 } }],
+            "answer": 4,
+            "choices": [4, 5, 6],
+            "hint": "Touch each hand as you count."
+          },
+          {
+            "show": [{ "measure": { "thing": "bed", "unit": "hand", "units": 10 } }],
+            "answer": 10,
+            "choices": [8, 9, 10],
+            "hint": "Touch each hand as you count."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Measure a spoon two ways, in handspans and in fingers. Ask which was easier to count."
+}

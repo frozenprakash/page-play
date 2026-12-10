@@ -1,0 +1,87 @@
+{
+  "page": 52,
+  "kind": "activity",
+  "title": "Who rolled more?",
+  "picture": "dice",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Two dice are rolled. Add the dots.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many dots altogether?",
+            "a": 6,
+            "b": 1,
+            "op": "+",
+            "with": "dots",
+            "choices": [6, 7, 8],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 3,
+            "b": 2,
+            "op": "+",
+            "with": "dots",
+            "choices": [5, 4, 6],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 6,
+            "b": 4,
+            "op": "+",
+            "with": "dots",
+            "choices": [9, 8, 10],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 1,
+            "b": 3,
+            "op": "+",
+            "with": "dots",
+            "choices": [4, 5, 3],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          },
+          {
+            "a": 5,
+            "b": 3,
+            "op": "+",
+            "with": "dots",
+            "choices": [7, 9, 8],
+            "hint": "Count the dots on one dice. Then count on with the other."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Two friends roll two dice each. Who gets more?",
+      "data": {
+        "rounds": [
+          {
+            "say": "Each card shows one friend's two dice. Tap the bigger total.",
+            "options": [{ "text": "6 + 2" }, { "text": "3 + 3" }],
+            "answer": 0,
+            "hint": "Add the two numbers on each card. Then pick the bigger total."
+          },
+          {
+            "options": [{ "text": "2 + 1" }, { "text": "5 + 1" }],
+            "answer": 1,
+            "hint": "Add the two numbers on each card. Then pick the bigger total."
+          },
+          {
+            "options": [{ "text": "6 + 3" }, { "text": "3 + 4" }],
+            "answer": 0,
+            "hint": "Add the two numbers on each card. Then pick the bigger total."
+          },
+          {
+            "options": [{ "text": "4 + 5" }, { "text": "5 + 5" }],
+            "answer": 1,
+            "hint": "Add the two numbers on each card. Then pick the bigger total."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Play five rounds with two dice. The bigger total wins each round."
+}

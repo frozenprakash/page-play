@@ -1,0 +1,101 @@
+{
+  "page": 37,
+  "kind": "activity",
+  "title": "Nine and one more",
+  "picture": "balloon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "After nine comes a new number, ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Nine marbles and one more. How many marbles now?",
+            "show": [{ "picture": "marble", "count": 9 }, { "picture": "marble", "count": 1 }],
+            "answer": 10,
+            "choices": [8, 9, 10],
+            "hint": "Nine and one more make ten."
+          },
+          {
+            "say": "How many rotis?",
+            "show": [{ "picture": "roti", "count": 10, "layout": "row" }],
+            "answer": 10,
+            "choices": [10, 8, 9]
+          },
+          {
+            "say": "How many spoons?",
+            "show": [{ "picture": "spoon", "count": 9 }],
+            "answer": 9,
+            "choices": [8, 9, 10]
+          },
+          {
+            "say": "How many shells?",
+            "show": [{ "picture": "shell", "count": 10, "layout": "scatter" }],
+            "answer": 10,
+            "choices": [9, 10, 7]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group that has ten.",
+            "options": [
+              { "picture": "star", "count": 9 },
+              { "picture": "star", "count": 8 },
+              { "picture": "star", "count": 10 }
+            ],
+            "answer": 2,
+            "hint": "Count each group. Ten is one more than nine."
+          },
+          {
+            "options": [
+              { "picture": "cup", "count": 10 },
+              { "picture": "cup", "count": 7 },
+              { "picture": "cup", "count": 9 }
+            ],
+            "answer": 0,
+            "hint": "Count each group. Ten is one more than nine."
+          },
+          {
+            "say": "Tap the hands that show ten fingers.",
+            "options": [{ "fingers": 9 }, { "fingers": 10 }, { "fingers": 8 }],
+            "answer": 1,
+            "hint": "Ten fingers means every finger is up."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap any ten balloons.",
+            "items": [
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" },
+              { "picture": "balloon" }
+            ],
+            "count": 10,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at ten."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count ten things at home together, like ten spoons or ten steps."
+}

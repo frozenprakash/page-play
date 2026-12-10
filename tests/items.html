@@ -4,30 +4,93 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Items</title>
-<!-- Shows the drawn items (hands, dots, scenes) at a readable size, to check how they look. -->
+<!-- Shows every kind of drawn item, to check how each looks. The last part shows them in narrow tiles. -->
 <link rel="stylesheet" href="../app/ui/base.css">
 <link rel="stylesheet" href="../app/ui/activity.css">
 <style>
-  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; padding: 12px; }
-  .tile { min-height: 150px; }
+  body { padding: 12px; height: auto; }
+  h2 { margin: 18px 0 6px; font-size: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .grid .tile { min-height: 150px; }
+  .narrow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+  .narrow .tile { flex: none; max-width: 100%; }
 </style>
 </head>
 <body>
-<div id="grid"></div>
+<div id="page"></div>
 <script type="module">
   import { renderItem } from "../app/activities/shared/items.js";
-  const grid = document.getElementById("grid");
-  const items = [];
-  for (let n = 0; n <= 10; n += 1) items.push({ fingers: n, label: `${n} fingers` });
-  for (let n = 0; n <= 10; n += 1) items.push({ dots: n, label: `${n} dots` });
-  for (const where of ["on", "under", "inside", "outside", "above", "below", "beside"]) {
-    items.push({ scene: { thing: "cat", where, place: "box" }, label: where });
-  }
-  for (const item of items) {
+
+  const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  const named = (item, label) => ({ ...item, label: label ?? JSON.stringify(Object.values(item)[0]) });
+  const shapes = ["circle", "square", "triangle", "star", "hexagon", "diamond", "arrow", "heart"];
+  const tints = ["blue", "red", "orange", "yellow", "green", "purple", "pink", "brown", "black", "white"];
+
+  const parts = {
+    "Fingers": range(0, 10).map((n) => named({ fingers: n })),
+    "Dots": range(0, 10).map((n) => named({ dots: n })),
+    "Scenes": ["on", "under", "inside", "outside", "above", "below", "beside"].map((where) =>
+      named({ scene: { thing: "cat", where, place: "box" } }, where)),
+    "Ten-frames": [0, 3, 7, 10, 14, 20, 27, 38, 56, 100, [6, 4], [8, 7], [9, 0]].map((n) => named({ tenframe: n }))
+      .concat(named({ tenframe: 6, of: 20 }, "6 of 20")),
+    "Beads": [0, 1, 5, 10, 14, 20, 37, 100, [6, 3], [8, 7]].map((n) => named({ beads: n }))
+      .concat(named({ beads: 6, of: 10 }, "6 of 10"), named({ beads: 0, of: 10 }, "0 of 10"), named({ beads: 13, of: 20 }, "13 of 20")),
+    "Bundles": [0, 1, 7, 10, 12, 34, 49, 60, 99, 100].map((n) => named({ bundles: n })),
+    "Coins": [1, 2, 5, 10].map((n) => named({ coin: n }))
+      .concat([2, 3, 7, 10, 20].map((count) => named({ coin: 5, count }, `5 × ${count}`))),
+    "Notes": [10, 20, 50, 100].map((n) => named({ note: n }))
+      .concat([2, 3, 5, 10, 20].map((count) => named({ note: 20, count }, `20 × ${count}`))),
+    "Shapes": shapes.map((shape) => named({ shape }))
+      .concat(tints.map((tint, i) => named({ shape: shapes[i % shapes.length], tint }, tint))),
+    "Equal groups": [
+      { of: "jalebi", each: 3, times: 6, holder: "plate" }, { of: "apple", each: 2, times: 3, holder: "basket" },
+      { of: "marble", each: 5, times: 2 }, { of: "star", each: 10, times: 10 }, { of: "flower", each: 4, times: 5 },
+      { of: "egg", each: 1, times: 4, holder: "nest" }, { of: "ball", each: 7, times: 7 }, { of: "mango", each: 10, times: 1, holder: "box" },
+    ].map((groups) => named({ groups }, `${groups.times} × ${groups.each}`)),
+    "Measure": [
+      { thing: "pencil", unit: "hand", units: 3 }, { thing: "bench", unit: "hand", units: 6 },
+      { thing: "book", unit: "button", units: 1 }, { thing: "rope", unit: "foot", units: 12 },
+    ].map((measure) => named({ measure }, `${measure.units} long`)),
+    "Bigger, smaller, longer": [
+      named({ picture: "tree", scale: 0.4 }, "scale 0.4"), named({ picture: "tree", scale: 1 }, "scale 1"),
+      named({ picture: "tree", scale: 1.6 }, "scale 1.6"), named({ picture: "tree", scale: 2.5 }, "scale 2.5"),
+      named({ picture: "snake", stretch: 0.4 }, "stretch 0.4"), named({ picture: "snake", stretch: 1.5 }, "stretch 1.5"),
+      named({ picture: "snake", stretch: 2.5 }, "stretch 2.5"), named({ picture: "snake", scale: 0.6, stretch: 2 }, "both"),
+    ],
+    "Stacks": [1, 2, 3, 5, 8, 10, 14, 20].map((count) => named({ picture: "box", count, layout: "stack" }, `stack of ${count}`)),
+  };
+
+  // The same items again in narrow tiles, as small as a four-option row on a phone.
+  const tight = [
+    { tenframe: 7 }, { tenframe: [8, 7] }, { tenframe: 100 }, { beads: 14 }, { beads: 100 }, { beads: 6, of: 10 },
+    { bundles: 34 }, { bundles: 99 }, { coin: 5 }, { coin: 2, count: 7 }, { note: 100 }, { note: 20, count: 4 },
+    { shape: "star", tint: "yellow" }, { groups: { of: "jalebi", each: 3, times: 6, holder: "plate" } },
+    { groups: { of: "marble", each: 5, times: 2 } }, { measure: { thing: "pencil", unit: "hand", units: 3 } },
+    { picture: "tree", scale: 2.5 }, { picture: "snake", stretch: 2.5 }, { picture: "box", count: 7, layout: "stack" }, { picture: "box", count: 20, layout: "stack" },
+  ];
+
+  const page = document.getElementById("page");
+  const tileOf = (item) => {
     const tile = document.createElement("div");
     tile.className = "tile";
     tile.append(renderItem(item));
-    grid.append(tile);
+    return tile;
+  };
+  const section = (title, className, tiles) => {
+    const heading = document.createElement("h2");
+    heading.textContent = title;
+    const box = document.createElement("div");
+    box.className = className;
+    box.append(...tiles);
+    page.append(heading, box);
+  };
+  for (const [title, items] of Object.entries(parts)) section(title, "grid", items.map(tileOf));
+  for (const width of [70, 150, 320]) {
+    section(`In tiles ${width} px wide`, "narrow", tight.map((item) => {
+      const tile = tileOf(item);
+      tile.style.width = `${width}px`;
+      return tile;
+    }));
   }
 </script>
 </body>

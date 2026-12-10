@@ -20,3 +20,19 @@
 .choose-options .tile { min-height: clamp(92px, 19dvh, 150px); }
 .choose-options .scene { width: min(100%, 150px); }
 .choose-options .item > .pic { max-height: clamp(70px, 16dvh, 124px); width: auto; max-width: 100%; }
+
+/* When the round does not fit, things get smaller a step at a time (see shared/fit.js). */
+.stage[class*="tight-"] .choose-show { gap: 8px; padding: 6px; --item-size: 84px; --pic-size: 30px; }
+.stage[class*="tight-"] .choose-show .item { min-width: 0; }
+.stage[class*="tight-"] .choose-show .item > .pic { width: clamp(44px, 9dvh, 72px); }
+.stage[class*="tight-"] .choose-show .dots svg { max-width: 84px; }
+.stage.tight-2 .choose-options .tile, .stage.tight-3 .choose-options .tile { min-height: 80px; }
+.stage.tight-2 .choose-options, .stage.tight-3 .choose-options { --item-size: 96px; --pic-size: 36px; }
+.stage.tight-3 .choose-show .item > .pic { width: 40px; }
+.stage.tight-3 .choose-show { --item-size: 64px; --pic-size: 24px; }
+.stage.tight-3 .choose-options .item > .pic { max-height: 60px; }
+
+/* Wide drawings: one option to a row, each row short. */
+.choose-options.is-wide .tile { min-height: clamp(72px, 13dvh, 110px); }
+.choose-options.is-wide { --fit: clamp(60px, 11dvh, 96px); }
+.stage[class*="tight-"] .choose-options.is-wide .tile { min-height: 64px; }

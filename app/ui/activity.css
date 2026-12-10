@@ -112,6 +112,35 @@
 .hands svg { display: block; width: 100%; max-width: 170px; height: auto; margin: 0 auto; }
 .dots svg { display: block; width: 100%; max-width: 120px; height: auto; margin: 0 auto; }
 
+/* Drawn items: ten-frames, beads, bundles, money, shapes, equal groups, measures.
+   Each drawing sets --w, the widest it should grow. It shrinks to fit a smaller box.
+   An engine whose tiles have a fixed height says how much room there is with --fit (as match does). */
+.drawn svg {
+  display: block;
+  width: 100%;
+  max-width: var(--w, 120px);
+  height: auto;
+  max-height: min(46dvh, var(--fit, 46dvh));
+  margin: 0 auto;
+}
+.shape svg { max-width: var(--item-size, 92px); }
+
+/* A stack: one picture on top of another. --stack-height is how tall a stack of ten may grow. */
+.group.layout-stack {
+  --stack-pic: min(var(--pic-size, 42px), calc(min(var(--stack-height, 220px), 34dvh, var(--fit, 220px)) / var(--stack-rows)));
+  gap: 0;
+  justify-items: center;
+}
+.group.layout-stack .pic { width: min(100%, var(--stack-pic)); }
+.group.layout-stack .pic + .pic { margin-top: calc(var(--stack-pic) * -0.12); }
+
+/* One picture made bigger, smaller or longer. The unit is a share of the box it sits in,
+   so in tiles of the same size two such pictures can be compared fairly. */
+.sized svg {
+  width: calc(min(var(--item-size, 92px), 14dvh, 40%) * var(--scale) * var(--stretch));
+  max-width: 100%;
+}
+
 /* A thing placed on, under, inside or beside a place. */
 .scene { position: relative; display: block; width: min(100%, 132px); aspect-ratio: 1; }
 .scene .pic { position: absolute; height: auto; aspect-ratio: 1; }

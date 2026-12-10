@@ -1,0 +1,112 @@
+{
+  "page": 68,
+  "kind": "activity",
+  "title": "Ten and some more",
+  "picture": "lunch-box",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "A teen number is ten and some more.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each sum to its number.",
+            "pairs": [
+              { "left": { "text": "10 + 3" }, "right": { "number": 13 } },
+              { "left": { "text": "10 + 6" }, "right": { "number": 16 } },
+              { "left": { "text": "10 + 9" }, "right": { "number": 19 } }
+            ],
+            "hint": "Say ten. Then count on the small number."
+          },
+          {
+            "say": "Match the sums that make the same number.",
+            "pairs": [
+              { "left": { "text": "13 + 5" }, "right": { "text": "10 + 8" } },
+              { "left": { "text": "11 + 4" }, "right": { "text": "10 + 5" } },
+              { "left": { "text": "14 + 3" }, "right": { "text": "10 + 7" } }
+            ],
+            "hint": "Keep the ten. Add the two small numbers together."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Keep the ten. Add the small numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add the two numbers. Tap the answer.",
+            "a": 12,
+            "b": 7,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [17, 18, 19],
+            "hint": "Two and seven make nine. Ten and nine make nineteen."
+          },
+          {
+            "a": 15,
+            "b": 3,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [18, 19, 20],
+            "hint": "Five and three make eight. Ten and eight make eighteen."
+          },
+          {
+            "a": 11,
+            "b": 6,
+            "op": "+",
+            "with": "tenframe",
+            "choices": [16, 17, 18],
+            "hint": "One and six make seven. Ten and seven make seventeen."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now pack food for a picnic.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Seven bananas and six more bananas. How many altogether?",
+            "a": 7,
+            "b": 6,
+            "op": "+",
+            "with": { "picture": "banana" },
+            "choices": [12, 13, 14],
+            "hint": "Start at seven. Count on six more."
+          },
+          {
+            "say": "Eleven biscuits and eight more biscuits. How many altogether?",
+            "a": 11,
+            "b": 8,
+            "op": "+",
+            "with": { "picture": "biscuit" },
+            "choices": [17, 18, 19],
+            "hint": "Start at eleven. Count on eight more."
+          },
+          {
+            "say": "Nine sandwiches and eight more sandwiches. How many altogether?",
+            "a": 9,
+            "b": 8,
+            "op": "+",
+            "with": { "picture": "sandwich" },
+            "choices": [16, 17, 18],
+            "hint": "Start at nine. Count on eight more."
+          },
+          {
+            "say": "Five rotis and thirteen more rotis. How many altogether?",
+            "a": 5,
+            "b": 13,
+            "op": "+",
+            "with": { "picture": "roti" },
+            "choices": [18, 19, 20],
+            "hint": "Start at thirteen, the bigger number. Count on five more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Plan a picnic snack together. Count each kind of food, then add them up."
+}

@@ -1,0 +1,82 @@
+{
+  "page": 54,
+  "kind": "activity",
+  "title": "Hop and land",
+  "picture": "frog",
+  "steps": [
+    {
+      "engine": "hop",
+      "say": "Hop forward to add.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The frog is on two and hops three steps forward. Where does it land?",
+            "from": 2,
+            "hops": 3,
+            "direction": "forward",
+            "upTo": 10          },
+          {
+            "say": "The frog is on five and hops two steps forward. Where does it land?",
+            "from": 5,
+            "hops": 2,
+            "direction": "forward",
+            "upTo": 10          },
+          {
+            "say": "The frog is on four and hops four steps forward. Where does it land?",
+            "from": 4,
+            "hops": 4,
+            "direction": "forward",
+            "upTo": 10          },
+          {
+            "say": "The frog is on seven and hops three steps forward. Where does it land?",
+            "from": 7,
+            "hops": 3,
+            "direction": "forward",
+            "upTo": 10          },
+          {
+            "say": "The frog is on one and hops five steps forward. Where does it land?",
+            "from": 1,
+            "hops": 5,
+            "direction": "forward",
+            "upTo": 10          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now hop in your head.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Start on three and count on four more. Which number is it?",
+            "a": 3,
+            "b": 4,
+            "op": "+",
+            "with": "numbers",
+            "choices": [6, 7, 8],
+            "hint": "Say the first number. Then count on with your fingers."
+          },
+          {
+            "say": "Start on six and count on two more. Which number is it?",
+            "a": 6,
+            "b": 2,
+            "op": "+",
+            "with": "numbers",
+            "choices": [8, 7, 9],
+            "hint": "Say the first number. Then count on with your fingers."
+          },
+          {
+            "say": "Start on five and count on five more. Which number is it?",
+            "a": 5,
+            "b": 5,
+            "op": "+",
+            "with": "numbers",
+            "choices": [9, 8, 10],
+            "hint": "Say the first number. Then count on with your fingers."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chalk the numbers 1 to 10 on the floor. Let your child hop the sums."
+}

@@ -1,0 +1,131 @@
+/* make: a tray that fills up, a row of pieces to tap, and a tick to check. */
+
+/* One piece. Its holder sets --piece, the size of the square it is drawn in. */
+.make-piece {
+  flex: none;
+  width: var(--piece);
+  height: var(--piece);
+  display: grid;
+  place-items: center;
+  --item-size: var(--piece);
+  --pic-size: calc(var(--piece) / 3);
+}
+.make-piece .item { gap: 0; height: 100%; }
+.make-piece .item > * { max-width: 100%; max-height: 100%; }
+.make-piece svg { display: block; max-width: 100%; max-height: var(--piece); }
+.make-piece .item-number { font-size: calc(var(--piece) * 0.56); }
+.make-piece .item-text { font-size: calc(var(--piece) * 0.3); }
+.make-piece .item-colour { width: 86%; height: 86%; border-radius: 22%; }
+.make-piece .item-label { display: none; }
+.make-piece.is-card {
+  border: 2px solid var(--line);
+  border-radius: 18%;
+  background: var(--paper);
+  transform: scale(0.92);
+}
+.make-piece.is-new { animation: make-pop 0.25s ease-out; }
+@keyframes make-pop {
+  from { transform: scale(0.3); opacity: 0.3; }
+}
+
+/* The plain tray: an empty mat that the pieces land on. It keeps its size as it fills. */
+.make-tray {
+  flex: 1 1 0;
+  min-height: 96px;
+  max-height: 260px;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  overflow: hidden;
+  --piece: 60px;
+}
+.make-tray.is-right { border-style: solid; border-color: var(--good); background: var(--good-bg); }
+
+.make-groups {
+  flex: none;
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+}
+/* All the pieces of one kind. The whole group is the button: a tap takes one back. */
+.make-group {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--columns, 5), var(--piece));
+  place-content: center;
+  gap: 3px;
+  min-width: 56px;
+  min-height: 56px;
+  padding: 4px;
+  border: 2px solid color-mix(in srgb, var(--accent) 55%, var(--paper));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 8%, var(--paper));
+  touch-action: manipulation;
+}
+/* The pieces that were there from the start: grey, with a small lock, and they do not come out. */
+.make-group.is-fixed { border-color: var(--muted); background: var(--line); }
+.make-group.is-fixed::after {
+  content: "🔒";
+  position: absolute;
+  top: -9px;
+  right: -9px;
+  font-size: 15px;
+  line-height: 1;
+}
+.is-nudged { animation: shake 0.35s; }
+
+/* The ten-frame tray. Two frames sit side by side when there is room, else one above the other. */
+.make-frames {
+  flex: 1 1 0;
+  min-height: 96px;
+  max-height: 260px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --box: 56px;
+}
+.make-frame-set {
+  flex: none;
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.make-frame {
+  display: grid;
+  grid-template-columns: repeat(5, var(--box));
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.make-box {
+  width: var(--box);
+  height: var(--box);
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--ink);
+  background: none;
+  touch-action: manipulation;
+  --piece: calc(var(--box) * 0.76);
+}
+.make-box.is-fixed { background: var(--line); }
+.make-frames.is-right .make-frame { border-color: var(--good); background: var(--good-bg); }
+
+/* The pieces to pick from, and the tick. */
+.make-palette { flex: none; gap: 8px; }
+.make-add { width: 68px; height: 68px; min-width: 0; min-height: 0; padding: 4px; --piece: 54px; }
+.make-add .make-piece.is-card { border: 0; background: none; transform: none; }
+.make-check { flex: none; min-width: 130px; font-size: 32px; line-height: 1; }

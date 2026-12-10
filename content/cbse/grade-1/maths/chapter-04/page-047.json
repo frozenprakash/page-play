@@ -1,0 +1,93 @@
+{
+  "page": 47,
+  "kind": "activity",
+  "title": "Count and join",
+  "picture": "rocket",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count carefully. These groups are big.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many boxes?",
+            "show": [
+              { "picture": "box", "count": 10, "layout": "row" },
+              { "picture": "box", "count": 3, "layout": "row" }
+            ],
+            "answer": 13,
+            "choices": [12, 13, 14]
+          },
+          {
+            "say": "How many stars?",
+            "show": [{ "picture": "star", "count": 16 }],
+            "answer": 16,
+            "choices": [14, 15, 16]
+          },
+          {
+            "say": "How many marbles?",
+            "show": [{ "picture": "marble", "count": 14 }],
+            "answer": 14,
+            "choices": [14, 15, 16]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "say": "Join the numbers to draw a path.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers in order, from one to ten.",
+            "cards": [4, 9, 1, 6, 3, 10, 7, 2, 8, 5],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Count from one. Look for the next number each time."
+          },
+          {
+            "say": "Tap the numbers in order, from one to twenty.",
+            "cards": [12, 3, 17, 8, 1, 20, 14, 6, 10, 19, 2, 15, 5, 11, 18, 7, 13, 4, 16, 9],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Count from one. Look for the next number each time."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "tap-all",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap any fifteen kites.",
+            "items": [
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" },
+              { "picture": "kite" }
+            ],
+            "count": 15,
+            "layout": "grid",
+            "hint": "Count as you tap. Stop at fifteen."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hunt for things sold in tens. Make number cards from 10 to 20 out of old cardboard."
+}

@@ -1,0 +1,88 @@
+{
+  "page": 57,
+  "kind": "activity",
+  "title": "Sum stories",
+  "picture": "roti",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Listen to each little story. Then add.",
+      "data": {
+        "rounds": [
+          {
+            "say": "You have two pencils and your friend has five. How many pencils in all?",
+            "a": 2,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "pencil" },
+            "choices": [6, 7, 8],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "One tree has six parrots and another has two. How many parrots in total?",
+            "a": 6,
+            "b": 2,
+            "op": "+",
+            "with": { "picture": "parrot" },
+            "choices": [8, 7, 9],
+            "hint": "Start with the bigger number. Then count on."
+          },
+          {
+            "say": "Grandmother made five rotis in the morning and five at night. How many rotis altogether?",
+            "a": 5,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "roti" },
+            "choices": [9, 8, 10],
+            "hint": "Count all of them together."
+          },
+          {
+            "say": "A shop has two red kites and seven blue kites. How many kites in all?",
+            "a": 2,
+            "b": 7,
+            "op": "+",
+            "with": { "picture": "kite" },
+            "choices": [9, 10, 8],
+            "hint": "Start with the bigger number. Then count on."
+          },
+          {
+            "say": "One plate has six jalebis and the other plate has none. How many jalebis in total?",
+            "a": 6,
+            "b": 0,
+            "op": "+",
+            "with": { "picture": "jalebi" },
+            "choices": [0, 6, 7],
+            "hint": "None means zero. Adding zero changes nothing."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now a puzzle with number cards.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap number cards to make six.",
+            "target": 6,
+            "pieces": [
+              { "item": { "number": 1 }, "value": 1 },
+              { "item": { "number": 2 }, "value": 2 },
+              { "item": { "number": 3 }, "value": 3 }
+            ]
+          },
+          {
+            "say": "Tap number cards to make eight.",
+            "target": 8,
+            "pieces": [
+              { "item": { "number": 1 }, "value": 1 },
+              { "item": { "number": 2 }, "value": 2 },
+              { "item": { "number": 3 }, "value": 3 }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make up small sums in the kitchen. Let your child make one for you too."
+}

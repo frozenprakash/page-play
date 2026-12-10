@@ -1,0 +1,107 @@
+{
+  "page": 107,
+  "kind": "activity",
+  "title": "Morning, day or night?",
+  "picture": "sun",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "Some things belong to the day, some to the night.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap all that we do in the morning.",
+            "items": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "moon" },
+              { "picture": "toothbrush", "label": "brush" },
+              { "picture": "bread", "label": "breakfast" }
+            ],
+            "answer": [0, 2, 3],
+            "layout": "grid",
+            "hint": "Think of when you get up. What do you do then?"
+          },
+          {
+            "say": "Tap all that we do in the day.",
+            "items": [
+              { "picture": "sleeping", "label": "sleep" },
+              { "picture": "school", "label": "school" },
+              { "picture": "moon" },
+              { "picture": "football", "label": "play" }
+            ],
+            "answer": [1, 3],
+            "layout": "grid",
+            "hint": "In the day the sun is out. We study and play."
+          },
+          {
+            "say": "Tap all that we do or see at night.",
+            "items": [
+              { "picture": "moon" },
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "sleeping", "label": "sleep" },
+              { "picture": "sun" }
+            ],
+            "answer": [0, 2],
+            "layout": "grid",
+            "hint": "At night it is dark. The moon is out and we sleep."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Now put each one in its place.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Is it for the day or for the night?",
+            "bins": [{ "label": "Day", "picture": "sun" }, { "label": "Night", "picture": "night" }],
+            "items": [
+              { "item": { "picture": "school", "label": "school" }, "bin": 0 },
+              { "item": { "picture": "owl" }, "bin": 1 },
+              { "item": { "picture": "football", "label": "play" }, "bin": 0 },
+              { "item": { "picture": "star" }, "bin": 1 },
+              { "item": { "picture": "sleeping", "label": "sleep" }, "bin": 1 },
+              { "item": { "picture": "lunch-box", "label": "lunch" }, "bin": 0 }
+            ],
+            "hint": "Day is bright. Night is dark, with the moon and stars."
+          },
+          {
+            "say": "When do we do it?",
+            "bins": [
+              { "label": "Morning", "picture": "sunrise" },
+              { "label": "Afternoon", "picture": "sun" },
+              { "label": "Night", "picture": "night" }
+            ],
+            "items": [
+              { "item": { "picture": "bread", "label": "breakfast" }, "bin": 0 },
+              { "item": { "picture": "plate", "label": "dinner" }, "bin": 2 },
+              { "item": { "picture": "lunch-box", "label": "lunch" }, "bin": 1 },
+              { "item": { "picture": "sleeping", "label": "sleep" }, "bin": 2 },
+              { "item": { "picture": "sunrise", "label": "wake up" }, "bin": 0 }
+            ],
+            "hint": "Morning comes first, then afternoon. Night comes at the end."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "We eat three meals in a day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which meal comes first? Tap them in order.",
+            "things": [
+              { "picture": "bread", "label": "breakfast" },
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "plate", "label": "dinner" }
+            ],
+            "hint": "Breakfast is in the morning. Dinner is at night."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Chat about your child's day. Ask when they bathe, eat and play."
+}

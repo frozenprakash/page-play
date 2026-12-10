@@ -1,0 +1,87 @@
+{
+  "page": 43,
+  "kind": "activity",
+  "title": "Write eleven to twenty",
+  "picture": "pencil",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "These numbers come after ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the number twelve.",
+            "options": [{ "number": 2 }, { "number": 20 }, { "number": 12 }],
+            "answer": 2,
+            "hint": "Twelve is written with a one, then a two."
+          },
+          {
+            "say": "Tap the number fifteen.",
+            "options": [{ "number": 15 }, { "number": 5 }, { "number": 13 }],
+            "answer": 0,
+            "hint": "Fifteen is written with a one, then a five."
+          },
+          {
+            "say": "Tap the number nineteen.",
+            "options": [{ "number": 16 }, { "number": 19 }, { "number": 9 }],
+            "answer": 1,
+            "hint": "Nineteen is written with a one, then a nine."
+          },
+          {
+            "say": "Tap the number twenty.",
+            "options": [{ "number": 12 }, { "number": 10 }, { "number": 20 }],
+            "answer": 2,
+            "hint": "Twenty is written with a two, then a zero."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "trace",
+      "say": "Now write the numbers with your finger.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Look at the number. Trace its first part.",
+            "glyph": "1",
+            "show": [{ "number": 13 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Now trace its second part.",
+            "glyph": "3",
+            "show": [{ "number": 13 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Look at the number. Trace its first part.",
+            "glyph": "2",
+            "show": [{ "number": 20 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          },
+          {
+            "say": "Now trace its second part.",
+            "glyph": "0",
+            "show": [{ "number": 20 }],
+            "hint": "Go slowly. Keep your finger on the number."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers in order, from eleven to twenty.",
+            "cards": [14, 11, 19, 16, 12, 20, 17, 13, 18, 15],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Find eleven first. Then say the next number each time."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write 11 to 20 in big numbers. Let your child trace each one with a crayon."
+}

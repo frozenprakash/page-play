@@ -1,0 +1,103 @@
+{
+  "page": 69,
+  "kind": "activity",
+  "title": "Take away from teens",
+  "picture": "candle",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Some go away. Find how many are left.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fourteen mangoes, and six are eaten. How many are left?",
+            "a": 14,
+            "b": 6,
+            "op": "-",
+            "with": { "picture": "mango" },
+            "choices": [7, 8, 9],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Thirteen butterflies, and four fly away. How many are left?",
+            "a": 13,
+            "b": 4,
+            "op": "-",
+            "with": { "picture": "butterfly" },
+            "choices": [9, 10, 11],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Seventeen candles, and seven go out. How many still burn?",
+            "a": 17,
+            "b": 7,
+            "op": "-",
+            "with": { "picture": "candle" },
+            "choices": [8, 9, 10],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Fifteen biscuits, and eight are eaten. How many are left?",
+            "a": 15,
+            "b": 8,
+            "op": "-",
+            "with": { "picture": "biscuit" },
+            "choices": [6, 7, 8],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Twelve kites, and none fly away. How many are left?",
+            "a": 12,
+            "b": 0,
+            "op": "-",
+            "with": { "picture": "kite" },
+            "choices": [0, 11, 12],
+            "hint": "Taking away nothing leaves the same number."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now take away with beads and with numbers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Take away. Tap the answer.",
+            "a": 16,
+            "b": 7,
+            "op": "-",
+            "with": "beads",
+            "choices": [8, 9, 10],
+            "hint": "Start at sixteen. Count back seven."
+          },
+          {
+            "a": 12,
+            "b": 4,
+            "op": "-",
+            "with": "beads",
+            "choices": [6, 7, 8],
+            "hint": "Start at twelve. Count back four."
+          },
+          {
+            "a": 19,
+            "b": 9,
+            "op": "-",
+            "with": "numbers",
+            "choices": [9, 10, 11],
+            "hint": "Nineteen is ten and nine. Take the nine away."
+          },
+          {
+            "a": 13,
+            "b": 0,
+            "op": "-",
+            "with": "numbers",
+            "choices": [0, 3, 13],
+            "hint": "Taking away nothing leaves the same number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put out up to eighteen peanuts. Eat a few and ask how many are left."
+}

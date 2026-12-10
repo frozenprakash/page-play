@@ -1,0 +1,85 @@
+{
+  "page": 44,
+  "kind": "activity",
+  "title": "Count with a ten",
+  "picture": "stick",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "One bundle has ten sticks.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks altogether?",
+            "show": [{ "bundles": 13 }],
+            "answer": 13,
+            "choices": [4, 13, 14],
+            "hint": "The bundle is ten. Then count on the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 17 }],
+            "answer": 17,
+            "choices": [8, 16, 17],
+            "hint": "The bundle is ten. Then count on the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 11 }],
+            "answer": 11,
+            "choices": [11, 2, 12],
+            "hint": "The bundle is ten. Then count on the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now show a number on the frames.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Ten are here. Add more to show fifteen.",
+            "target": 15,
+            "start": 10,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "say": "Ten are here. Add more to show eighteen.",
+            "target": 18,
+            "start": 10,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "say": "Now show twelve. Fill one whole frame first.",
+            "target": 12,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Numbers go on after ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [8, null, 10, 11, null],
+            "tray": [7, 9, 12, 13]
+          },
+          {
+            "sequence": [null, 12, 13, null, 15],
+            "tray": [10, 11, 14, 16]
+          },
+          {
+            "sequence": [16, null, 18, null, 20],
+            "tray": [15, 17, 19]
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Tie ten sticks or straws into a bundle. Add loose ones and count on from ten."
+}

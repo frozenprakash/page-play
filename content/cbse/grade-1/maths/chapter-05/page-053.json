@@ -1,0 +1,84 @@
+{
+  "page": 53,
+  "kind": "activity",
+  "title": "Add with beads",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Beads of two colours sit on a string.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many beads altogether?",
+            "a": 2,
+            "b": 5,
+            "op": "+",
+            "with": "beads",
+            "choices": [6, 7, 8],
+            "hint": "Count the first colour. Then count on with the second."
+          },
+          {
+            "a": 6,
+            "b": 2,
+            "op": "+",
+            "with": "beads",
+            "choices": [8, 9, 7],
+            "hint": "Count the first colour. Then count on with the second."
+          },
+          {
+            "a": 1,
+            "b": 8,
+            "op": "+",
+            "with": "beads",
+            "choices": [10, 9, 8],
+            "hint": "Count the first colour. Then count on with the second."
+          },
+          {
+            "a": 3,
+            "b": 3,
+            "op": "+",
+            "with": "beads",
+            "choices": [5, 7, 6],
+            "hint": "Count the first colour. Then count on with the second."
+          },
+          {
+            "a": 8,
+            "b": 2,
+            "op": "+",
+            "with": "beads",
+            "choices": [10, 9, 8],
+            "hint": "Count the first colour. Then count on with the second."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the right string.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the string with four beads and three beads.",
+            "options": [{ "beads": [3, 3] }, { "beads": [4, 3] }, { "beads": [4, 2] }],
+            "answer": 1,
+            "hint": "Count the beads of each colour on every string."
+          },
+          {
+            "say": "Tap the string with two beads and six beads.",
+            "options": [{ "beads": [2, 6] }, { "beads": [2, 5] }, { "beads": [3, 6] }],
+            "answer": 0,
+            "hint": "Count the beads of each colour on every string."
+          },
+          {
+            "say": "Tap the string with five beads and five beads.",
+            "options": [{ "beads": [5, 4] }, { "beads": [4, 5] }, { "beads": [5, 5] }],
+            "answer": 2,
+            "hint": "Count the beads of each colour on every string."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Thread ten beads or buttons in two colours. Ask how many of each, and altogether."
+}

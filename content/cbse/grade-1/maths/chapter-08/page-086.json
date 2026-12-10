@@ -1,0 +1,75 @@
+{
+  "page": 86,
+  "kind": "activity",
+  "title": "Count up to thirty",
+  "picture": "caterpillar",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Each full frame holds ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many counters?",
+            "show": [{ "tenframe": 28 }],
+            "answer": 28,
+            "choices": [82, 28, 27],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 29 }],
+            "answer": 29,
+            "choices": [30, 92, 29],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 30 }],
+            "answer": 30,
+            "choices": [30, 20, 13],
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding. Put them back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [21, 22, null, 24],
+            "tray": [23, 25, 32],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [24, null, 26, null, 28],
+            "tray": [25, 27, 23, 29],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [null, 28, 29, null],
+            "tray": [27, 30, 26, 20],
+            "hint": "Count along the line. Which number comes here?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers in order, from twenty-one to thirty.",
+            "cards": [26, 22, 29, 24, 21, 30, 27, 23, 28, 25],
+            "direction": "up",
+            "layout": "scatter",
+            "hint": "Say the numbers aloud as you go."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count aloud from 21 to 30 together, one number for each stair or clap."
+}

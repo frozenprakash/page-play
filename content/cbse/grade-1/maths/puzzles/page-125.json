@@ -1,0 +1,108 @@
+{
+  "page": 125,
+  "kind": "activity",
+  "title": "Who am I?",
+  "picture": "question",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "A number is hiding. Listen to the clue.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I come just before 60. Who am I?",
+            "options": [{ "number": 59 }, { "number": 61 }, { "number": 50 }],
+            "answer": 0,
+            "hint": "Count back one step from sixty."
+          },
+          {
+            "say": "I come just after 47. Who am I?",
+            "options": [{ "number": 46 }, { "number": 57 }, { "number": 48 }],
+            "answer": 2,
+            "hint": "Count on one step from forty-seven."
+          },
+          {
+            "say": "I am between 18 and 20. Who am I?",
+            "options": [{ "number": 21 }, { "number": 19 }, { "number": 17 }],
+            "answer": 1,
+            "hint": "Say eighteen, then the next number, then twenty."
+          },
+          {
+            "say": "I have 3 tens and 4 ones. Who am I?",
+            "options": [{ "number": 43 }, { "number": 34 }, { "number": 7 }],
+            "answer": 1,
+            "hint": "Three tens make thirty. Then add four ones."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "hop",
+      "say": "Hop along the numbers to find me.",
+      "data": {
+        "rounds": [
+          {
+            "say": "I am 5 more than 8. Who am I?",
+            "from": 8,
+            "hops": 5,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start on eight. Hop five steps forward."
+          },
+          {
+            "say": "I am 3 less than 15. Who am I?",
+            "from": 15,
+            "hops": 3,
+            "direction": "back",
+            "upTo": 20,
+            "hint": "Start on fifteen. Hop three steps back."
+          },
+          {
+            "say": "I am 6 more than 9. Who am I?",
+            "from": 9,
+            "hops": 6,
+            "direction": "forward",
+            "upTo": 20,
+            "hint": "Start on nine. Hop six steps forward."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now find me inside a sum.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add me to 5 and you get 12. Who am I?",
+            "a": 5,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "choices": [6, 7, 8],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "say": "Take me away from 13 and 9 is left. Who am I?",
+            "a": 13,
+            "b": 4,
+            "op": "-",
+            "find": "part",
+            "choices": [3, 4, 5],
+            "hint": "Count the steps between the two numbers you see."
+          },
+          {
+            "say": "Add me to 6 and you get 15. Who am I?",
+            "a": 6,
+            "b": 9,
+            "op": "+",
+            "find": "part",
+            "choices": [9, 10, 11],
+            "hint": "Count the steps between the two numbers you see."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Take turns to make up number riddles for each other at bedtime."
+}

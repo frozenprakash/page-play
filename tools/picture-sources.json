@@ -30,7 +30,7 @@
 
     "star": "2b50", "sun": "2600", "moon": "1f319", "cloud": "2601", "rainbow": "1f308",
     "flower": "1f33c", "lotus": "1fab7", "rose": "1f339", "sunflower": "1f33b", "tree": "1f333",
-    "leaf": "1f343", "mushroom": "1f344", "stone": "1faa8", "shell": "1f41a", "nest": "1faba",
+    "leaf": "1f343", "mushroom": "1f344", "stone": "1faa8", "shell": "1f41a", "nest": "1faba", "empty-nest": "1fab9",
 
     "house": "1f3e0", "car": "1f697", "bus": "1f68c", "engine": "1f682", "bogie": "1f683",
     "boat": "26f5", "cycle": "1f6b2", "plane": "2708", "auto": "1f6fa", "rocket": "1f680",
@@ -45,6 +45,33 @@
     "melon": "1f348", "plain-ball": "1f3d0", "marble": "1f52e", "slide": "1f6dd", "dustbin": "1f5d1",
     "cupboard": "1f5c4", "flag": "1f6a9", "juice-box": "1f9c3", "ice-cube": "1f9ca", "thread": "1f9f5",
     "wool": "1f9f6", "disc": "1f4bf", "doughnut": "1f369", "party-popper": "1f389", "hand": "1f590",
-    "child": "1f9d2", "family": "1f46a"
+    "child": "1f9d2", "family": "1f46a",
+
+    "button": "1f518", "paw": "1f43e", "bead-string": "1f4ff", "stick": "1f962", "purple-circle": "1f7e3",
+    "brown-circle": "1f7e4", "purple-square": "1f7ea", "orange-square": "1f7e7", "tick": "2705", "cross": "274c",
+    "question": "2753", "clap": "1f44f", "foot": "1f9b6", "thumbs-up": "1f44d",
+
+    "cauliflower": "1f966", "peas": "1fadb", "garlic": "1f9c4", "capsicum": "1fad1", "leafy-greens": "1f96c",
+    "ginger": "1fada", "beans": "1fad8", "sweet-potato": "1f360", "sandwich": "1f96a", "jalebi": "1f968",
+    "lunch-box": "1f371", "glass": "1f964", "peanuts": "1f95c", "pear": "1f350", "peach": "1f351",
+
+    "mother": "1f469", "father": "1f468", "person": "1f9cd", "giraffe": "1f992", "snake": "1f40d", "worm": "1fab1",
+    "caterpillar": "1f41b", "pig": "1f416", "lion": "1f981", "deer": "1f98c", "camel": "1f42a",
+
+    "rope": "1faa2", "pen": "1f58a", "feather": "1fab6", "water-drop": "1f4a7", "tap": "1f6b0", "bathtub": "1f6c1",
+    "shower": "1f6bf", "toothbrush": "1faa5", "school": "1f3eb", "shop": "1f3ea", "hospital": "1f3e5",
+    "temple": "1f6d5", "building": "1f3e2", "hut": "1f6d6", "mirror": "1fa9e", "bouquet": "1f490",
+    "weighing-scale": "2696", "jug": "1fad7", "big-pot": "1f3fa", "bag": "1f45c", "purse": "1f45b", "price-tag": "1f3f7",
+    "bench": "1fa91", "television": "1f4fa", "phone": "1f4f1", "newspaper": "1f4f0", "notebook": "1f4d3",
+
+    "sunrise": "1f305", "sunset": "1f307", "night": "1f303", "sleeping": "1f6cc", "rain-cloud": "1f327",
+    "snowflake": "2744", "snowman": "26c4", "fire": "1f525", "coat": "1f9e5", "scarf": "1f9e3", "gloves": "1f9e4",
+    "boots": "1f97e", "shorts": "1fa73", "sunglasses": "1f576", "hand-fan": "1faad", "dress": "1f457",
+    "trousers": "1f456", "sandal": "1fa74", "thermometer": "1f321", "lightning": "26a1",
+
+    "fireworks": "1f386", "sparkler": "1f387", "lantern": "1f3ee", "giant-wheel": "1f3a1", "tent": "1f3aa",
+    "doll": "1fa86", "robot": "1f916", "tulip": "1f337", "blossom": "1f33c", "hibiscus": "1f33a", "bluebell": "1fabb",
+    "guitar": "1f3b8", "trumpet": "1f3ba", "medal": "1f3c5", "trophy": "1f3c6", "crown": "1f451", "gem": "1f48e",
+    "football": "26bd", "skates": "1f6fc", "train": "1f686", "ship": "1f6a2", "scooter": "1f6f5"
   }
 }

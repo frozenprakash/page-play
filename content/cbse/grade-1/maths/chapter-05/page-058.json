@@ -1,0 +1,13 @@
+{
+  "page": 58,
+  "kind": "listen",
+  "title": "Five little lamps",
+  "picture": "lamp",
+  "say": "Five little lamps glow at the door. The wind blows and one lamp goes out. Now only four lamps glow.",
+  "talk": [
+    "Hold up five fingers. Fold one down. How many are still up?",
+    "Four lamps glow. One more goes out. How many glow now?",
+    "What do you see when all the lamps go out?"
+  ],
+  "grownups": "Read the poem in the book aloud. Fold down one finger each time someone leaves."
+}

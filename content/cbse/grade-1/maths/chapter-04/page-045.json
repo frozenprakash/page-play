@@ -1,0 +1,102 @@
+{
+  "page": 45,
+  "kind": "activity",
+  "title": "Tens and towers",
+  "picture": "brick",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "Look for a group of ten in each one.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each group to its number.",
+            "pairs": [
+              { "left": { "beads": 13 }, "right": { "number": 13 } },
+              { "left": { "tenframe": 10 }, "right": { "number": 10 } },
+              { "left": { "bundles": 18 }, "right": { "number": 18 } }
+            ],
+            "hint": "Find ten first. Then count on the rest."
+          },
+          {
+            "pairs": [
+              { "left": { "picture": "star", "count": 20 }, "right": { "number": 20 } },
+              { "left": { "beads": 15 }, "right": { "number": 15 } },
+              { "left": { "tenframe": 12 }, "right": { "number": 12 } }
+            ],
+            "hint": "Find ten first. Then count on the rest."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at some towers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the tallest tower.",
+            "options": [
+              { "picture": "brick", "count": 6, "layout": "stack" },
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              { "picture": "brick", "count": 8, "layout": "stack" },
+              { "picture": "brick", "count": 5, "layout": "stack" }
+            ],
+            "answer": 2,
+            "hint": "The tallest tower has the most bricks."
+          },
+          {
+            "say": "Tap the tower with the least bricks.",
+            "options": [
+              { "picture": "brick", "count": 2, "layout": "stack" },
+              { "picture": "brick", "count": 7, "layout": "stack" },
+              { "picture": "brick", "count": 4, "layout": "stack" }
+            ],
+            "answer": 0,
+            "hint": "The shortest tower has the least bricks."
+          },
+          {
+            "say": "Tap the tower with the most bricks.",
+            "options": [
+              { "picture": "brick", "count": 5, "layout": "stack" },
+              { "picture": "brick", "count": 9, "layout": "stack" },
+              { "picture": "brick", "count": 7, "layout": "stack" }
+            ],
+            "answer": 1,
+            "hint": "The tallest tower has the most bricks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many bricks are in the tallest tower?",
+            "show": [
+              { "picture": "brick", "count": 4, "layout": "stack" },
+              { "picture": "brick", "count": 7, "layout": "stack" },
+              { "picture": "brick", "count": 5, "layout": "stack" }
+            ],
+            "answer": 7,
+            "choices": [4, 5, 7],
+            "hint": "Find the tallest tower. Count only its bricks."
+          },
+          {
+            "say": "How many bricks are in the shortest tower?",
+            "show": [
+              { "picture": "brick", "count": 6, "layout": "stack" },
+              { "picture": "brick", "count": 3, "layout": "stack" },
+              { "picture": "brick", "count": 8, "layout": "stack" }
+            ],
+            "answer": 3,
+            "choices": [3, 6, 8],
+            "hint": "Find the shortest tower. Count only its bricks."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Build towers with boxes or blocks. Ask which is tallest and count its blocks."
+}

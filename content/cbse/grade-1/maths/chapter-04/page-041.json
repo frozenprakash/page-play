@@ -1,0 +1,18 @@
+{
+  "page": 41,
+  "kind": "together",
+  "title": "Make ten card game",
+  "picture": "notebook",
+  "say": "Make number cards. Then play a game of making ten.",
+  "need": ["Thick paper or old cardboard", "A pen and scissors", "Two or more players"],
+  "do": [
+    "Cut eighteen small cards.",
+    "Write the numbers one to nine on them, two times over.",
+    "Mix the cards and lay them face down.",
+    "On your turn, turn over any two cards.",
+    "If the two numbers make ten together, keep both cards.",
+    "If they do not, turn them back and let the next player try.",
+    "Play until all the cards are gone. Count who has more."
+  ],
+  "grownups": "Later, lay ten cards in a row and add one more. Say, \"Ten and one is eleven.\""
+}

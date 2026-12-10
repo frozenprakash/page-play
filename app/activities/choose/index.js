@@ -3,6 +3,7 @@
 import { runRounds } from "../shared/rounds.js";
 import { renderItem, itemSpeech } from "../shared/items.js";
 import { useStyle } from "../shared/style.js";
+import { shrinkToFit } from "../shared/fit.js";
 
 useStyle(import.meta.url);
 
@@ -15,8 +16,10 @@ function drawRound(round, api) {
     api.stage.append(el("div", { class: "choose-show" }, round.show.map((item) => renderItem(item))));
   }
 
-  const columns = round.options.length === 3 ? 3 : 2;
-  const grid = el("div", { class: "tile-grid choose-options", style: `--columns:${columns}` });
+  // Wide drawings (equal groups, a measured thing) need a full row each to stay countable.
+  const wide = round.options.length <= 3 && round.options.some((option) => option.groups || option.measure);
+  const columns = wide ? 1 : round.options.length === 3 ? 3 : 2;
+  const grid = el("div", { class: wide ? "tile-grid choose-options is-wide" : "tile-grid choose-options", style: `--columns:${columns}` });
   round.options.forEach((option, position) => {
     const tile = el("button", { class: "tile", type: "button" }, renderItem(option));
     tile.addEventListener("click", () => {
@@ -36,6 +39,7 @@ function drawRound(round, api) {
     grid.append(tile);
   });
   api.stage.append(grid);
+  shrinkToFit(api.stage);
 }
 
 export default {

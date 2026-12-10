@@ -1,0 +1,90 @@
+{
+  "page": 82,
+  "kind": "activity",
+  "title": "Just enough water",
+  "picture": "water-drop",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Water is precious. Take only as much as you need.",
+      "data": {
+        "rounds": [
+          {
+            "say": "You are thirsty. How much water do you need?",
+            "options": [{ "picture": "bucket" }, { "picture": "glass" }],
+            "answer": 1,
+            "hint": "Too little will not do the job. Too much is wasted."
+          },
+          {
+            "say": "We wash the car. How much water do we need?",
+            "show": [{ "picture": "car" }],
+            "options": [{ "picture": "bucket" }, { "picture": "spoon" }],
+            "answer": 0,
+            "hint": "Too little will not do the job. Too much is wasted."
+          },
+          {
+            "say": "A little bird wants a drink. How much water?",
+            "show": [{ "picture": "bird" }],
+            "options": [{ "picture": "bathtub" }, { "picture": "tea-cup" }],
+            "answer": 1,
+            "hint": "Too little will not do the job. Too much is wasted."
+          },
+          {
+            "say": "An elephant wants a bath. How much water?",
+            "show": [{ "picture": "elephant" }],
+            "options": [{ "picture": "bathtub" }, { "picture": "glass" }],
+            "answer": 0,
+            "hint": "Too little will not do the job. Too much is wasted."
+          },
+          {
+            "say": "You wash one apple. How much water do you need?",
+            "show": [{ "picture": "apple" }],
+            "options": [{ "picture": "glass" }, { "picture": "bucket" }],
+            "answer": 0,
+            "hint": "Too little will not do the job. Too much is wasted."
+          },
+          {
+            "say": "We mop the floor. How much water do we need?",
+            "options": [{ "picture": "tea-cup" }, { "picture": "bucket" }],
+            "answer": 1,
+            "hint": "Too little will not do the job. Too much is wasted."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "A small thing needs a little water. A big thing needs a lot.",
+      "data": {
+        "rounds": [
+          {
+            "say": "We wash each thing. A little water or a lot?",
+            "bins": [{ "label": "A little", "picture": "tea-cup" }, { "label": "A lot", "picture": "bucket" }],
+            "items": [
+              { "item": { "picture": "spoon" }, "bin": 0 },
+              { "item": { "picture": "bus" }, "bin": 1 },
+              { "item": { "picture": "truck" }, "bin": 1 },
+              { "item": { "picture": "tomato" }, "bin": 0 },
+              { "item": { "picture": "cow" }, "bin": 1 },
+              { "item": { "picture": "toothbrush" }, "bin": 0 }
+            ],
+            "hint": "Small things need a little water. Big things need a lot."
+          },
+          {
+            "bins": [{ "label": "A little", "picture": "tea-cup" }, { "label": "A lot", "picture": "bucket" }],
+            "items": [
+              { "item": { "picture": "marble" }, "bin": 0 },
+              { "item": { "picture": "auto" }, "bin": 1 },
+              { "item": { "picture": "sock" }, "bin": 0 },
+              { "item": { "picture": "horse" }, "bin": 1 },
+              { "item": { "picture": "train" }, "bin": 1 },
+              { "item": { "picture": "lemon" }, "bin": 0 }
+            ],
+            "hint": "Small things need a little water. Big things need a lot."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Wash vegetables in a bowl, not under a running tap. Pour that water on the plants."
+}

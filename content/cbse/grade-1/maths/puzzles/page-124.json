@@ -1,0 +1,16 @@
+{
+  "page": 124,
+  "kind": "together",
+  "title": "One of each kind",
+  "picture": "button",
+  "say": "This is a puzzle to do on paper with a grown-up.",
+  "need": ["Paper and a pencil", "Three bottle caps, three peanuts and three leaves"],
+  "do": [
+    "Draw a big square. Make three rows of three boxes in it.",
+    "Put one thing in every box.",
+    "Each row needs one cap, one peanut and one leaf.",
+    "Each line going down needs one of each kind too.",
+    "Solved it? Try four rows of four boxes with four kinds of things."
+  ],
+  "grownups": "If your child is stuck, fill the top row first. Then check each line going down."
+}

@@ -1,0 +1,22 @@
+{
+  "page": 94,
+  "kind": "together",
+  "title": "Cards on a bead string",
+  "picture": "rope",
+  "say": "Make a long string of one hundred beads. Then play this game.",
+  "need": [
+    "A long string",
+    "100 beads in two colours",
+    "Paper slips numbered 1 to 99",
+    "Clothes pegs or clips"
+  ],
+  "do": [
+    "Thread ten beads of one colour. Then thread ten of the other colour.",
+    "Go on until the string has one hundred beads.",
+    "Tie the string between two chairs.",
+    "Pick a number slip without looking.",
+    "Count in tens to find that bead. Peg the slip there.",
+    "Take turns. Check each other by counting."
+  ],
+  "grownups": "No beads? Draw 100 chalk circles, changing colour after every ten. Ask which numbers lie between two slips."
+}

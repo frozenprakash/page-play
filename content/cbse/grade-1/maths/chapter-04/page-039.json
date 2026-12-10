@@ -1,0 +1,99 @@
+{
+  "page": 39,
+  "kind": "activity",
+  "title": "Pairs that make five",
+  "picture": "hand",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Two groups can join to make five.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group that makes five with the top group.",
+            "show": [{ "picture": "marble", "count": 1, "layout": "row" }],
+            "options": [
+              { "picture": "marble", "count": 3, "layout": "row" },
+              { "picture": "marble", "count": 4, "layout": "row" },
+              { "picture": "marble", "count": 5, "layout": "row" }
+            ],
+            "answer": 1,
+            "hint": "Count both groups together. One and four make five."
+          },
+          {
+            "show": [{ "picture": "marble", "count": 3, "layout": "row" }],
+            "options": [
+              { "picture": "marble", "count": 2, "layout": "row" },
+              { "picture": "marble", "count": 3, "layout": "row" },
+              { "picture": "marble", "count": 1, "layout": "row" }
+            ],
+            "answer": 0,
+            "hint": "Count both groups together. Three and two make five."
+          },
+          {
+            "show": [{ "picture": "marble", "count": 4, "layout": "row" }],
+            "options": [
+              { "picture": "marble", "count": 2, "layout": "row" },
+              { "picture": "marble", "count": 3, "layout": "row" },
+              { "picture": "marble", "count": 1, "layout": "row" }
+            ],
+            "answer": 2,
+            "hint": "Count both groups together. Four and one make five."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "data": {
+        "rounds": [
+          {
+            "say": "Some are here. Add more to make five altogether.",
+            "target": 5,
+            "start": 2,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "target": 5,
+            "start": 4,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "target": 5,
+            "start": 1,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Now use your fingers.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Join two hands that make five together.",
+            "pairs": [
+              { "left": { "fingers": 1 }, "right": { "fingers": 4 } },
+              { "left": { "fingers": 3 }, "right": { "fingers": 2 } },
+              { "left": { "fingers": 5 }, "right": { "fingers": 0 } }
+            ],
+            "hint": "Count the fingers on both hands. Together they must be five."
+          },
+          {
+            "pairs": [
+              { "left": { "fingers": 2 }, "right": { "fingers": 3 } },
+              { "left": { "fingers": 4 }, "right": { "fingers": 1 } },
+              { "left": { "fingers": 0 }, "right": { "fingers": 5 } }
+            ],
+            "hint": "Count the fingers on both hands. Together they must be five."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Show some fingers on one hand. Your child shows how many more make five."
+}

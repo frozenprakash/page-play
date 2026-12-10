@@ -1,0 +1,46 @@
+{
+  "say": "Look at the pattern.",
+  "data": {
+    "rounds": [
+      {
+        "say": "What comes next?",
+        "row": [{ "picture": "lamp" }, { "picture": "candle" }, { "picture": "lamp" }, { "picture": "candle" }, null],
+        "fill": [{ "picture": "lamp" }],
+        "tray": [{ "picture": "lamp" }, { "picture": "candle" }, { "picture": "star" }]
+      },
+      {
+        "say": "Which colours are missing?",
+        "row": [{ "colour": "red" }, { "colour": "blue" }, null, { "colour": "blue" }, { "colour": "red" }, null],
+        "fill": [{ "colour": "red" }, { "colour": "blue" }],
+        "tray": [{ "colour": "red" }, { "colour": "blue" }, { "colour": "yellow" }, { "colour": "green" }],
+        "hint": "Red, blue, red, blue. Which colour comes here?"
+      },
+      {
+        "say": "Count in tens. What comes next?",
+        "row": [{ "number": 10 }, { "number": 20 }, { "number": 30 }, { "number": 40 }, null, null],
+        "fill": [{ "number": 50 }, { "number": 60 }],
+        "tray": [{ "number": 45 }, { "number": 50 }, { "number": 60 }, { "number": 100 }]
+      },
+      {
+        "say": "What comes next?",
+        "row": [
+          { "picture": "sun" }, { "picture": "sun" }, { "picture": "moon" },
+          { "picture": "sun" }, { "picture": "sun" }, { "picture": "moon" },
+          { "picture": "sun" }, null, null, null
+        ],
+        "fill": [{ "picture": "sun" }, { "picture": "moon" }, { "picture": "sun" }],
+        "tray": [{ "picture": "moon" }, { "picture": "sun" }]
+      },
+      {
+        "say": "Which shape comes next?",
+        "row": [
+          { "shape": "star", "tint": "red" }, { "shape": "circle", "tint": "blue" },
+          { "shape": "star", "tint": "red" }, { "shape": "circle", "tint": "blue" },
+          { "shape": "star", "tint": "red" }, null
+        ],
+        "fill": [{ "shape": "circle", "tint": "blue" }],
+        "tray": [{ "shape": "star", "tint": "red" }, { "shape": "circle", "tint": "blue" }, { "shape": "triangle", "tint": "green" }]
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "page": 119,
+  "kind": "activity",
+  "title": "The same amount",
+  "picture": "jar",
+  "steps": [
+    {
+      "engine": "match",
+      "say": "Different coins can make the same amount.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match the groups that are worth the same.",
+            "pairs": [
+              { "left": { "note": 10 }, "right": { "coin": 5, "count": 2 } },
+              { "left": { "coin": 5 }, "right": { "coin": 1, "count": 5 } },
+              { "left": { "coin": 2, "count": 2 }, "right": { "coin": 1, "count": 4 } }
+            ],
+            "hint": "Add up one group. Then find another with the same total."
+          },
+          {
+            "pairs": [
+              { "left": { "note": 20 }, "right": { "note": 10, "count": 2 } },
+              { "left": { "coin": 10 }, "right": { "coin": 2, "count": 5 } },
+              { "left": { "coin": 2, "count": 3 }, "right": { "coin": 1, "count": 6 } },
+              { "left": { "coin": 2 }, "right": { "coin": 1, "count": 2 } }
+            ],
+            "hint": "Add up one group. Then find another with the same total."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now look at mixed coins.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the group worth the same as the top.",
+            "show": [{ "coin": 5 }, { "coin": 2 }, { "coin": 1 }],
+            "options": [
+              { "coin": 2, "count": 4 },
+              { "coin": 2, "count": 3 },
+              { "coin": 5, "count": 2 }
+            ],
+            "answer": 0,
+            "hint": "Add up the top money first. Then add each group."
+          },
+          {
+            "show": [{ "coin": 10 }, { "coin": 2 }],
+            "options": [
+              { "coin": 5, "count": 2 },
+              { "coin": 5, "count": 3 },
+              { "coin": 2, "count": 6 }
+            ],
+            "answer": 2,
+            "hint": "Add up the top money first. Then add each group."
+          },
+          {
+            "show": [{ "note": 10 }, { "coin": 5, "count": 2 }],
+            "options": [{ "coin": 5, "count": 3 }, { "note": 20 }, { "note": 10, "count": 3 }],
+            "answer": 1,
+            "hint": "Add up the top money first. Then add each group."
+          },
+          {
+            "show": [{ "coin": 2, "count": 2 }, { "coin": 1 }],
+            "options": [{ "coin": 1, "count": 3 }, { "coin": 10 }, { "coin": 5 }],
+            "answer": 2,
+            "hint": "Add up the top money first. Then add each group."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Two of these groups are twins.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the two groups worth the same.",
+            "options": [{ "coin": 5, "count": 2 }, { "coin": 2, "count": 4 }, { "note": 10 }],
+            "answer": [0, 2],
+            "hint": "Add up each group. Two totals are the same."
+          },
+          {
+            "options": [
+              { "coin": 2, "count": 5 },
+              { "coin": 5, "count": 4 },
+              { "coin": 5, "count": 3 },
+              { "coin": 10, "count": 2 }
+            ],
+            "answer": [1, 3],
+            "hint": "Add up each group. Two totals are the same."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Make a money box from an old tin. Count the savings together each week."
+}

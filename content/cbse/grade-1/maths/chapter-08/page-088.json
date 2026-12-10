@@ -1,0 +1,98 @@
+{
+  "page": 88,
+  "kind": "activity",
+  "title": "Bundles of ten",
+  "picture": "stick",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Ten sticks make one bundle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 43 }],
+            "answer": 43,
+            "choices": [34, 43, 44],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 46 }],
+            "answer": 46,
+            "choices": [45, 64, 46],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 50 }],
+            "answer": 50,
+            "choices": [50, 40, 15],
+            "hint": "Count the bundles in tens. There are no loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Build the number with bundles and sticks.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 42 sticks.",
+            "target": 42,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          },
+          {
+            "say": "Make 45 sticks.",
+            "target": 45,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          },
+          {
+            "say": "Make 47 sticks.",
+            "target": 47,
+            "pieces": [
+              { "item": { "bundles": 10 }, "value": 10 },
+              { "item": { "bundles": 1 }, "value": 1 }
+            ],
+            "hint": "Tap one bundle for each ten. Then tap the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "The beads change colour after every ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 26 }],
+            "answer": 26,
+            "choices": [26, 62, 25],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "show": [{ "beads": 39 }],
+            "answer": 39,
+            "choices": [93, 39, 40],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "show": [{ "beads": 48 }],
+            "answer": 48,
+            "choices": [84, 47, 48],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Tie matchsticks or broom sticks into bundles of ten with rubber bands. Count them together."
+}

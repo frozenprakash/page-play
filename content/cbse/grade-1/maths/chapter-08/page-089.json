@@ -1,0 +1,83 @@
+{
+  "page": 89,
+  "kind": "activity",
+  "title": "Tens and ones",
+  "picture": "crayon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count the tens first. Then count the ones.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many crayons in all?",
+            "show": [
+              { "picture": "crayon", "count": 10 },
+              { "picture": "crayon", "count": 10 },
+              { "picture": "crayon", "count": 6 }
+            ],
+            "answer": 26,
+            "choices": [25, 62, 26],
+            "hint": "A full group has ten. Count the tens, then the rest."
+          },
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 43 }],
+            "answer": 43,
+            "choices": [43, 34, 44],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 38 }],
+            "answer": 38,
+            "choices": [83, 38, 37],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "say": "How many counters?",
+            "show": [{ "tenframe": 45 }],
+            "answer": 45,
+            "choices": [45, 54, 44],
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 32 with full frames and counters.",
+            "target": 32,
+            "pieces": [
+              { "item": { "tenframe": 10 }, "value": 10 },
+              { "item": { "picture": "red-circle" }, "value": 1 }
+            ],
+            "hint": "Tap one full frame for each ten. Then tap the counters."
+          },
+          {
+            "say": "Make 24 with full frames and counters.",
+            "target": 24,
+            "pieces": [
+              { "item": { "tenframe": 10 }, "value": 10 },
+              { "item": { "picture": "red-circle" }, "value": 1 }
+            ],
+            "hint": "Tap one full frame for each ten. Then tap the counters."
+          },
+          {
+            "say": "Make 43 with full frames and counters.",
+            "target": 43,
+            "pieces": [
+              { "item": { "tenframe": 10 }, "value": 10 },
+              { "item": { "picture": "red-circle" }, "value": 1 }
+            ],
+            "hint": "Tap one full frame for each ten. Then tap the counters."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw ten-frames on paper. Say a number and let your child fill them with seeds."
+}

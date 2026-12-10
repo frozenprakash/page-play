@@ -1,0 +1,112 @@
+{
+  "page": 112,
+  "kind": "activity",
+  "title": "Plates of jalebi",
+  "picture": "jalebi",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Bigger groups now. Add them up.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Four wheels on each car. How many wheels altogether?",
+            "show": [{ "groups": { "of": "wheel", "each": 4, "times": 3, "holder": "car" } }],
+            "answer": 12,
+            "choices": [12, 14, 16],
+            "hint": "Four and four and four. Count them all."
+          },
+          {
+            "say": "Four jalebis on each plate. How many jalebis altogether?",
+            "show": [{ "groups": { "of": "jalebi", "each": 4, "times": 4, "holder": "plate" } }],
+            "answer": 16,
+            "choices": [12, 16, 18],
+            "hint": "Count in fours. Four, eight, twelve, sixteen."
+          },
+          {
+            "say": "Four sweets in each box. How many sweets altogether?",
+            "show": [{ "groups": { "of": "sweet", "each": 4, "times": 5, "holder": "box" } }],
+            "answer": 20,
+            "choices": [16, 18, 20],
+            "hint": "Count in fours. Four, eight, twelve, sixteen, twenty."
+          },
+          {
+            "say": "Five fingers on each hand. How many fingers altogether?",
+            "show": [{ "fingers": 5 }, { "fingers": 5 }, { "fingers": 5 }],
+            "answer": 15,
+            "choices": [10, 15, 20],
+            "hint": "Count in fives. Five, ten, fifteen."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Now say it a new way, with times.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Three times two is two and two and two. How many?",
+            "show": [{ "groups": { "of": "mango", "each": 2, "times": 3, "holder": "basket" } }],
+            "answer": 6,
+            "choices": [4, 5, 6],
+            "hint": "Two and two and two. Count them all."
+          },
+          {
+            "say": "Four times three is three and three and three and three. How many?",
+            "show": [{ "groups": { "of": "jalebi", "each": 3, "times": 4, "holder": "plate" } }],
+            "answer": 12,
+            "choices": [10, 12, 14],
+            "hint": "Three and three and three and three. Count them all."
+          },
+          {
+            "say": "Two times five is five and five. How many?",
+            "show": [{ "groups": { "of": "orange", "each": 5, "times": 2, "holder": "basket" } }],
+            "answer": 10,
+            "choices": [7, 9, 10],
+            "hint": "Five and five. Count them all."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Find the picture for the words.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the picture that shows three times four.",
+            "options": [
+              { "groups": { "of": "biscuit", "each": 4, "times": 2, "holder": "plate" } },
+              { "groups": { "of": "biscuit", "each": 3, "times": 3, "holder": "plate" } },
+              { "groups": { "of": "biscuit", "each": 4, "times": 3, "holder": "plate" } }
+            ],
+            "answer": 2,
+            "hint": "Look for three groups. Each group has four."
+          },
+          {
+            "say": "Tap the picture that shows five times two.",
+            "options": [
+              { "groups": { "of": "egg", "each": 2, "times": 5, "holder": "empty-nest" } },
+              { "groups": { "of": "egg", "each": 2, "times": 2, "holder": "empty-nest" } },
+              { "groups": { "of": "egg", "each": 3, "times": 5, "holder": "empty-nest" } }
+            ],
+            "answer": 0,
+            "hint": "Look for five groups. Each group has two."
+          },
+          {
+            "say": "Tap the picture that shows three times five.",
+            "options": [
+              { "groups": { "of": "marble", "each": 4, "times": 3, "holder": "jar" } },
+              { "groups": { "of": "marble", "each": 5, "times": 3, "holder": "jar" } },
+              { "groups": { "of": "marble", "each": 5, "times": 2, "holder": "jar" } }
+            ],
+            "answer": 1,
+            "hint": "Look for three groups. Each group has five."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put four biscuits on each of three plates. Say together: three times four is twelve."
+}

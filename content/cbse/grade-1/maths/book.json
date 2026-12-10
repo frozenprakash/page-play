@@ -5,10 +5,21 @@
   "picture": "mango",
   "follows": "Joyful Mathematics, Class 1 (NCERT)",
   "firstPage": 1,
-  "lastPage": 32,
+  "lastPage": 128,
   "chapters": [
     { "folder": "chapter-01", "title": "Where is it?", "picture": "cat", "colour": "#e85d04", "pages": [1, 9] },
     { "folder": "chapter-02", "title": "Long and round", "picture": "ball", "colour": "#2a9d8f", "pages": [10, 17] },
-    { "folder": "chapter-03", "title": "Numbers 1 to 9", "picture": "mango", "colour": "#8338ec", "pages": [18, 32] }
+    { "folder": "chapter-03", "title": "Numbers 1 to 9", "picture": "mango", "colour": "#8338ec", "pages": [18, 32] },
+    { "folder": "chapter-04", "title": "Making ten", "picture": "ladybird", "colour": "#d62828", "pages": [33, 47] },
+    { "folder": "chapter-05", "title": "Add and take away", "picture": "bus", "colour": "#0077b6", "pages": [48, 63] },
+    { "folder": "chapter-06", "title": "Sums up to 20", "picture": "carrot", "colour": "#588157", "pages": [64, 71] },
+    { "folder": "chapter-07", "title": "Measure it", "picture": "hand", "colour": "#bc6c25", "pages": [72, 83] },
+    { "folder": "chapter-08", "title": "Numbers up to 100", "picture": "stick", "colour": "#7209b7", "pages": [84, 97] },
+    { "folder": "chapter-09", "title": "Patterns", "picture": "lantern", "colour": "#f72585", "pages": [98, 104] },
+    { "folder": "chapter-10", "title": "My day", "picture": "sunrise", "colour": "#fb8500", "pages": [105, 110] },
+    { "folder": "chapter-11", "title": "Equal groups", "picture": "wheel", "colour": "#2a9d8f", "pages": [111, 114] },
+    { "folder": "chapter-12", "title": "Money", "picture": "coin", "colour": "#6a994e", "pages": [115, 119] },
+    { "folder": "chapter-13", "title": "Sort and count", "picture": "teddy", "colour": "#4361ee", "pages": [120, 121] },
+    { "folder": "puzzles", "title": "Puzzles", "picture": "puzzle", "colour": "#9d4edd", "pages": [122, 128] }
   ]
 }

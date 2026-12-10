@@ -1,0 +1,86 @@
+{
+  "page": 42,
+  "kind": "activity",
+  "title": "Ten and some more",
+  "picture": "lemon",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "One full frame is ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Ten and some more. How many altogether?",
+            "show": [{ "tenframe": 11 }],
+            "answer": 11,
+            "choices": [10, 11, 12],
+            "hint": "Ten and one more make eleven."
+          },
+          {
+            "show": [{ "tenframe": 12 }],
+            "answer": 12,
+            "choices": [12, 13, 14],
+            "hint": "Ten and two more make twelve."
+          },
+          {
+            "show": [{ "tenframe": 14 }],
+            "answer": 14,
+            "choices": [13, 14, 15],
+            "hint": "Ten and four more make fourteen."
+          },
+          {
+            "show": [{ "tenframe": 16 }],
+            "answer": 16,
+            "choices": [14, 15, 16],
+            "hint": "Ten and six more make sixteen."
+          },
+          {
+            "show": [{ "tenframe": 18 }],
+            "answer": 18,
+            "choices": [18, 19, 20],
+            "hint": "Ten and eight more make eighteen."
+          },
+          {
+            "show": [{ "tenframe": 20 }],
+            "answer": 20,
+            "choices": [10, 19, 20],
+            "hint": "Ten and ten more make twenty."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Look at the number. Tap the frames that show it.",
+            "show": [{ "number": 13 }],
+            "options": [{ "tenframe": 12 }, { "tenframe": 13 }, { "tenframe": 14 }],
+            "answer": 1,
+            "hint": "Thirteen is ten and three more."
+          },
+          {
+            "show": [{ "number": 15 }],
+            "options": [{ "tenframe": 15 }, { "tenframe": 14 }, { "tenframe": 16 }],
+            "answer": 0,
+            "hint": "Fifteen is ten and five more."
+          },
+          {
+            "show": [{ "number": 17 }],
+            "options": [{ "tenframe": 16 }, { "tenframe": 18 }, { "tenframe": 17 }],
+            "answer": 2,
+            "hint": "Seventeen is ten and seven more."
+          },
+          {
+            "show": [{ "number": 19 }],
+            "options": [{ "tenframe": 19 }, { "tenframe": 17 }, { "tenframe": 18 }],
+            "answer": 0,
+            "hint": "Nineteen is ten and nine more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put ten beans in a bowl and a few beside it. Say, \"Ten and three is thirteen.\""
+}

@@ -1,0 +1,85 @@
+{
+  "page": 90,
+  "kind": "activity",
+  "title": "Fill the number row",
+  "picture": "train",
+  "steps": [
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding. Put them back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [33, 34, null, 36],
+            "tray": [35, 37, 32],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [36, null, 38, null, 40],
+            "tray": [37, 39, 35, 41],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [null, 42, 43, null, 45],
+            "tray": [41, 44, 40, 46],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [44, null, null, 47, 48],
+            "tray": [45, 46, 43, 49],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [47, null, 49, null],
+            "tray": [48, 50, 46, 40],
+            "hint": "Count along the line. Which number comes here?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Now count backwards.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [40, 39, null, 37],
+            "tray": [38, 36, 41],
+            "hint": "Count backwards slowly. Each number is one less."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [45, null, 43, null, 41],
+            "tray": [44, 42, 46, 40],
+            "hint": "Count backwards slowly. Each number is one less."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "say": "These numbers are mixed up. Put them in order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers from smallest to biggest.",
+            "cards": [42, 39, 41, 40],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Find the smallest number first. Then the next one."
+          },
+          {
+            "cards": [36, 44, 33, 47, 40],
+            "direction": "up",
+            "layout": "row",
+            "hint": "Find the smallest number first. Then the next one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Fill a matchbox with seeds or beads. Count them together in heaps of ten."
+}

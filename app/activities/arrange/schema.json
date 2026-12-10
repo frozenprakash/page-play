@@ -1,0 +1,11 @@
+{
+  "title": "arrange round",
+  "type": "object",
+  "required": ["things"],
+  "properties": {
+    "say": { "type": "string" },
+    "hint": { "type": "string" },
+    "things": { "type": "array", "minItems": 3, "maxItems": 5, "items": { "$ref": "item" } }
+  },
+  "additionalProperties": false
+}

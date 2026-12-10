@@ -1,32 +1,20 @@
 // Turns an "item" from the page data into something to show.
-// The kinds of item are listed in docs/ACTIVITY-GUIDE.md.
+// The kinds of item are listed in docs/ACTIVITY-GUIDE.md. Each kind that needs
+// drawing has its own file beside this one; this file only picks the right one.
 
 import { el } from "../../core/dom.js";
 import { pictureEl } from "../../core/pictures.js";
+import { COLOURS } from "./colours.js";
+import { pictureItemEl } from "./picture.js";
 import { handsEl } from "./hands.js";
 import { dotsEl } from "./dots.js";
-
-const COLOURS = {
-  red: "#e63946", orange: "#f77f00", yellow: "#ffd23f", green: "#2a9d8f", blue: "#3a86ff",
-  purple: "#8338ec", pink: "#ff70a6", brown: "#8d5524", black: "#22223b", white: "#ffffff",
-};
-
-// A group of the same picture. The column count keeps it roughly square.
-function groupEl(name, count, layout = "grid") {
-  const columns = layout === "row" ? Math.min(count, 5) : Math.min(5, Math.ceil(Math.sqrt(count)));
-  const group = el("span", { class: `group layout-${layout}`, style: `--columns:${columns}` });
-  for (let i = 0; i < count; i += 1) {
-    const picture = pictureEl(name);
-    if (layout === "scatter") {
-      // A fixed wobble per position, so the group looks scattered but never jumps about.
-      const shift = ((i * 37) % 21) - 10;
-      const lift = ((i * 53) % 17) - 8;
-      picture.style.transform = `translate(${shift}%, ${lift}%) rotate(${shift}deg)`;
-    }
-    group.append(picture);
-  }
-  return group;
-}
+import { tenframeEl } from "./tenframe.js";
+import { beadsEl } from "./beads.js";
+import { bundlesEl } from "./bundles.js";
+import { coinEl, noteEl } from "./money.js";
+import { shapeEl } from "./shape.js";
+import { groupsEl } from "./groups.js";
+import { measureEl } from "./measure.js";
 
 // A thing shown in a position relative to a place: "cat on chair".
 function sceneEl({ thing, where = "on", place }) {
@@ -38,18 +26,32 @@ function sceneEl({ thing, where = "on", place }) {
   );
 }
 
+// The drawing for an item, or nothing if the item has no known kind.
+function drawItem(spec) {
+  if (spec.scene) return sceneEl(spec.scene);
+  if (spec.groups) return groupsEl(spec.groups);
+  if (spec.measure) return measureEl(spec.measure);
+  if (spec.picture) return pictureItemEl(spec);
+  if (spec.number != null) return el("span", { class: "item-number", text: String(spec.number) });
+  if (spec.text != null) return el("span", { class: "item-text", text: spec.text });
+  if (spec.fingers != null) return handsEl(spec.fingers);
+  if (spec.dots != null) return dotsEl(spec.dots);
+  if (spec.tenframe != null) return tenframeEl(spec.tenframe, spec.of);
+  if (spec.beads != null) return beadsEl(spec.beads, spec.of);
+  if (spec.bundles != null) return bundlesEl(spec.bundles);
+  if (spec.coin != null) return coinEl(spec.coin, spec.count);
+  if (spec.note != null) return noteEl(spec.note, spec.count);
+  if (spec.shape) return shapeEl(spec.shape, spec.tint);
+  if (spec.colour) {
+    return el("span", { class: "item-colour", style: `background:${COLOURS[spec.colour] || spec.colour}` });
+  }
+  return null;
+}
+
 export function renderItem(spec = {}) {
   const box = el("span", { class: "item" });
-  if (spec.scene) box.append(sceneEl(spec.scene));
-  else if (spec.picture && spec.count != null) box.append(groupEl(spec.picture, spec.count, spec.layout));
-  else if (spec.picture) box.append(pictureEl(spec.picture));
-  else if (spec.number != null) box.append(el("span", { class: "item-number", text: String(spec.number) }));
-  else if (spec.text != null) box.append(el("span", { class: "item-text", text: spec.text }));
-  else if (spec.fingers != null) box.append(handsEl(spec.fingers));
-  else if (spec.dots != null) box.append(dotsEl(spec.dots));
-  else if (spec.colour) {
-    box.append(el("span", { class: "item-colour", style: `background:${COLOURS[spec.colour] || spec.colour}` }));
-  }
+  const drawing = drawItem(spec);
+  if (drawing) box.append(drawing);
   if (spec.label) box.append(el("span", { class: "item-label", text: spec.label }));
   return box;
 }

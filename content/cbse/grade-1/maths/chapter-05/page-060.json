@@ -1,0 +1,91 @@
+{
+  "page": 60,
+  "kind": "activity",
+  "title": "Some go away",
+  "picture": "parrot",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "This sign is minus. It means take away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Eight parrots sat on a tree, and three flew away. How many are left?",
+            "a": 8,
+            "b": 3,
+            "op": "-",
+            "with": { "picture": "parrot" },
+            "choices": [4, 5, 6],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Five jalebis were on a plate, and four got eaten. How many are left?",
+            "a": 5,
+            "b": 4,
+            "op": "-",
+            "with": { "picture": "jalebi" },
+            "choices": [1, 2, 0],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Nine ants were on a leaf, and two walked off. How many are left?",
+            "a": 9,
+            "b": 2,
+            "op": "-",
+            "with": { "picture": "ant" },
+            "choices": [6, 8, 7],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "Six fish swam in a pond, and all six swam away. How many are left?",
+            "a": 6,
+            "b": 6,
+            "op": "-",
+            "with": { "picture": "fish" },
+            "choices": [1, 0, 6],
+            "hint": "All of them went away. So none are left."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now find how many went away.",
+      "data": {
+        "rounds": [
+          {
+            "say": "There were six kites, and now four are left. How many flew away?",
+            "a": 6,
+            "b": 2,
+            "op": "-",
+            "find": "part",
+            "with": { "picture": "kite" },
+            "choices": [1, 2, 3],
+            "hint": "Take away one at a time. Stop when the right number is left."
+          },
+          {
+            "say": "There were nine mangoes, and now four are left. How many were eaten?",
+            "a": 9,
+            "b": 5,
+            "op": "-",
+            "find": "part",
+            "with": { "picture": "mango" },
+            "choices": [5, 4, 6],
+            "hint": "Take away one at a time. Stop when the right number is left."
+          },
+          {
+            "say": "There were seven cups, and now six are left. How many broke?",
+            "a": 7,
+            "b": 1,
+            "op": "-",
+            "find": "part",
+            "with": { "picture": "cup" },
+            "choices": [2, 0, 1],
+            "hint": "Take away one at a time. Stop when the right number is left."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At snack time, eat a few pieces. Ask how many went and how many are left."
+}

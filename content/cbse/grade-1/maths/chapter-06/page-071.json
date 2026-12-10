@@ -1,0 +1,113 @@
+{
+  "page": 71,
+  "kind": "activity",
+  "title": "Little story sums",
+  "picture": "balloon",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "Listen to the story. Then work it out.",
+      "data": {
+        "rounds": [
+          {
+            "say": "A man has twelve balloons and sells four. How many are left?",
+            "a": 12,
+            "b": 4,
+            "op": "-",
+            "with": { "picture": "balloon" },
+            "choices": [7, 8, 9],
+            "hint": "Count the ones that are not crossed out."
+          },
+          {
+            "say": "He blows up five more balloons. How many balloons now?",
+            "a": 8,
+            "b": 5,
+            "op": "+",
+            "with": { "picture": "balloon" },
+            "choices": [13, 14, 15],
+            "hint": "Start at eight. Count on five more."
+          },
+          {
+            "say": "Eight birds are on a tree, and six more come. How many now?",
+            "a": 8,
+            "b": 6,
+            "op": "+",
+            "with": { "picture": "bird" },
+            "choices": [12, 13, 14],
+            "hint": "Start at eight. Count on six more."
+          },
+          {
+            "say": "Then five birds fly away. How many are left?",
+            "a": 14,
+            "b": 5,
+            "op": "-",
+            "with": { "picture": "bird" },
+            "choices": [8, 9, 10],
+            "hint": "Count the ones that are not crossed out."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Some are hidden in these stories. Find how many.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Sixteen marbles were in a bag, and seven are left. How many rolled out?",
+            "a": 16,
+            "b": 9,
+            "op": "-",
+            "find": "part",
+            "with": { "picture": "marble" },
+            "choices": [9, 10, 11],
+            "hint": "Start at sixteen. Count back until you reach seven."
+          },
+          {
+            "say": "Thirteen sweets were in a box, and five are left. How many were eaten?",
+            "a": 13,
+            "b": 8,
+            "op": "-",
+            "find": "part",
+            "with": { "picture": "sweet" },
+            "choices": [6, 7, 8],
+            "hint": "Start at thirteen. Count back until you reach five."
+          },
+          {
+            "say": "A tray of twelve has seven eggs. How many more eggs fit?",
+            "a": 7,
+            "b": 5,
+            "op": "+",
+            "find": "part",
+            "with": { "picture": "egg" },
+            "choices": [4, 5, 6],
+            "hint": "Start at seven. Count on until you reach twelve."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now add what is missing.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Nine flags are up. Add flags to make fifteen.",
+            "target": 15,
+            "start": 9,
+            "pieces": [{ "item": { "picture": "flag" }, "value": 1 }],
+            "hint": "Count on from nine as you add each flag."
+          },
+          {
+            "say": "Eleven chairs are out. Add chairs to make eighteen.",
+            "target": 18,
+            "start": 11,
+            "pieces": [{ "item": { "picture": "chair" }, "value": 1 }],
+            "hint": "Count on from eleven as you add each chair."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Tell small stories with spoons or seeds. Hide some and ask how many are hidden."
+}

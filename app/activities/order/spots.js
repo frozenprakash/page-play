@@ -2,7 +2,9 @@
 // Each number gets its own cell of a grid and is nudged a little inside it, so none overlap.
 // The places are worked out from the numbers themselves: the same round always looks the same.
 
-const TILE = 21; // room a number needs, as a percentage of the square's side
+// Room a number needs, as a percentage of the square's side.
+const TILE = 21;
+const SMALL_TILE = 15; // more than sixteen numbers are drawn smaller (see .is-crowded in style.css)
 
 // Repeatable "random" numbers from 0 to 1, started from a seed.
 function repeatable(seed) {
@@ -27,7 +29,7 @@ export function scatterSpots(numbers) {
   const random = repeatable(numbers.reduce((seed, n) => Math.imul(seed ^ n, 16777619), 0x811c9dc5));
   const side = Math.max(3, Math.ceil(Math.sqrt(numbers.length)));
   const cell = 100 / side;
-  const nudge = Math.max(0, (cell - TILE) / 2);
+  const nudge = Math.max(0, (cell - (numbers.length > 16 ? SMALL_TILE : TILE)) / 2);
 
   const cells = Array.from({ length: side * side }, (_, i) => i);
   for (let i = cells.length - 1; i > 0; i -= 1) {

@@ -1,0 +1,57 @@
+{
+  "say": "Tap a thing to add it. Tap the tick when you are done.",
+  "data": {
+    "rounds": [
+      {
+        "say": "Put five mangoes on the tray.",
+        "target": 5,
+        "pieces": [ { "item": { "picture": "mango" }, "value": 1 } ]
+      },
+      {
+        "say": "Six buttons are here. Add more to make ten.",
+        "target": 10,
+        "start": 6,
+        "tray": "tenframe",
+        "pieces": [ { "item": { "picture": "button" }, "value": 1 } ],
+        "hint": "Fill every empty box. Then tap the tick."
+      },
+      {
+        "say": "Make fourteen. Use red and blue counters.",
+        "target": 14,
+        "tray": "tenframe",
+        "pieces": [
+          { "item": { "picture": "red-circle" }, "value": 1 },
+          { "item": { "picture": "blue-circle" }, "value": 1 }
+        ]
+      },
+      {
+        "say": "Three stars are here. Make twelve with the number cards.",
+        "target": 12,
+        "start": 3,
+        "pieces": [
+          { "item": { "picture": "star" }, "value": 1 },
+          { "item": { "number": 5 }, "value": 5 },
+          { "item": { "number": 2 }, "value": 2 }
+        ]
+      },
+      {
+        "say": "Pay thirteen rupees.",
+        "target": 13,
+        "pieces": [
+          { "item": { "coin": 10 }, "value": 10 },
+          { "item": { "coin": 5 }, "value": 5 },
+          { "item": { "coin": 2 }, "value": 2 },
+          { "item": { "coin": 1 }, "value": 1 }
+        ]
+      },
+      {
+        "say": "Show thirty-four with bundles of ten and loose sticks.",
+        "target": 34,
+        "pieces": [
+          { "item": { "bundles": 10 }, "value": 10 },
+          { "item": { "bundles": 1 }, "value": 1 }
+        ]
+      }
+    ]
+  }
+}

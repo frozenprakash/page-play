@@ -1,0 +1,80 @@
+/* arrange: a line of numbered slots above a tray of mixed-up things. */
+
+.arrange-line,
+.arrange-tray {
+  display: grid;
+  justify-content: center;
+  width: 100%;
+}
+.arrange-line {
+  grid-template-columns: repeat(var(--count), minmax(0, 96px));
+  gap: 6px;
+  padding: 8px 6px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--paper) 70%, transparent);
+}
+.arrange-tray {
+  grid-template-columns: repeat(var(--columns), minmax(0, 112px));
+  gap: 10px;
+}
+/* On a wide screen the tray is one row. */
+@media (min-width: 700px) {
+  .arrange-tray { grid-template-columns: repeat(var(--count), minmax(0, 120px)); }
+}
+
+.arrange-slot {
+  position: relative;
+  display: grid;
+  aspect-ratio: 1;
+  border-radius: var(--radius);
+  outline: 3px dashed var(--line);
+  outline-offset: -3px;
+}
+/* Room for the word under the picture. */
+.has-labels .arrange-slot { aspect-ratio: 4 / 5; }
+.arrange-slot.is-next { outline-color: var(--accent); }
+.arrange-slot.is-full { outline: none; }
+
+/* The small 1, 2, 3 in the corner of each slot. It stays on top of the thing put there. */
+.arrange-number {
+  position: absolute;
+  z-index: 1;
+  top: -5px;
+  left: -3px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
+.is-next > .arrange-number { border-color: var(--accent); }
+.is-full > .arrange-number { border-color: var(--good); }
+
+.arrange-home { display: grid; }
+.arrange-home .arrange-thing { min-height: 76px; }
+.arrange-thing {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  padding: 6px;
+}
+.arrange-thing .item > * { max-width: 100%; }
+.arrange-thing .item > .pic { width: auto; max-width: 100%; max-height: clamp(56px, 13dvh, 96px); }
+.arrange-thing .item-number { font-size: clamp(18px, 50cqw, 56px); }
+.arrange-thing .item-text { font-size: clamp(11px, 24cqw, 26px); overflow-wrap: anywhere; }
+.arrange-thing .item-colour { width: 70%; height: auto; aspect-ratio: 1; border-radius: 22%; }
+.arrange-thing .item-label { font-size: clamp(11px, 14cqw, 15px); line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+
+/* A thing that has been put in its slot fills the slot. */
+.arrange-slot .arrange-thing {
+  min-height: 0;
+  padding: 3px;
+  cursor: default;
+}
+.arrange-slot .item { gap: 1px; }
+.arrange-slot .item-label { font-size: clamp(9px, 17cqw, 14px); }

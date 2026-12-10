@@ -1,0 +1,14 @@
+{
+  "page": 96,
+  "kind": "listen",
+  "title": "Look, count and guess",
+  "picture": "hut",
+  "say": "Look at the big picture in your book. It is made of lines, circles and triangles.",
+  "talk": [
+    "What are the people in the picture doing?",
+    "How many huts can you find?",
+    "Count the people. Are there more than twenty?",
+    "Guess how many lines one tree has. Then count them."
+  ],
+  "grownups": "Paintings like this are called Warli art, from Maharashtra. Look for more of them together."
+}

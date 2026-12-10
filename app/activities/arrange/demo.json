@@ -1,0 +1,41 @@
+{
+  "say": "Put them in order.",
+  "data": {
+    "rounds": [
+      {
+        "say": "What happens first? Tap them in order.",
+        "things": [
+          { "picture": "sunrise", "label": "morning" },
+          { "picture": "sun", "label": "afternoon" },
+          { "picture": "night", "label": "night" }
+        ]
+      },
+      {
+        "say": "Tap the groups from fewest to most.",
+        "things": [
+          { "picture": "apple", "count": 1 },
+          { "picture": "apple", "count": 2 },
+          { "picture": "apple", "count": 4 },
+          { "picture": "apple", "count": 6 }
+        ],
+        "hint": "Count the apples in each group. Which group has the fewest?"
+      },
+      {
+        "say": "Tap them from fewest dots to most dots.",
+        "things": [{ "dots": 1 }, { "dots": 3 }, { "dots": 5 }, { "dots": 7 }, { "dots": 9 }]
+      },
+      {
+        "say": "Tap the numbers from biggest to smallest.",
+        "things": [{ "number": 50 }, { "number": 40 }, { "number": 30 }, { "number": 20 }, { "number": 10 }]
+      },
+      {
+        "say": "How does it grow? Tap them in order.",
+        "things": [
+          { "picture": "egg", "label": "egg" },
+          { "picture": "chick", "label": "chick" },
+          { "picture": "hen", "label": "hen" }
+        ]
+      }
+    ]
+  }
+}

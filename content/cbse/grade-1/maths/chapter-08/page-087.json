@@ -1,0 +1,86 @@
+{
+  "page": 87,
+  "kind": "activity",
+  "title": "Strings of ten",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "The beads change colour after every ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many beads?",
+            "show": [{ "beads": 31 }],
+            "answer": 31,
+            "choices": [30, 13, 31],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "show": [{ "beads": 34 }],
+            "answer": 34,
+            "choices": [34, 43, 33],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "show": [{ "beads": 38 }],
+            "answer": 38,
+            "choices": [37, 38, 83],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          },
+          {
+            "show": [{ "beads": 40 }],
+            "answer": 40,
+            "choices": [40, 30, 14],
+            "hint": "Each colour is ten beads. Count in tens, then any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding. Put them back.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "sequence": [31, 32, null, 34],
+            "tray": [33, 35, 23],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [35, null, 37, null, 39],
+            "tray": [36, 38, 34, 40],
+            "hint": "Count along the line. Which number comes here?"
+          },
+          {
+            "sequence": [null, 38, 39, null],
+            "tray": [37, 40, 36, 30],
+            "hint": "Count along the line. Which number comes here?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the biggest number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the biggest number.",
+            "options": [{ "number": 33 }, { "number": 38 }, { "number": 35 }],
+            "answer": 1,
+            "hint": "The tens are the same. Now look at the ones."
+          },
+          {
+            "options": [{ "number": 36 }, { "number": 39 }, { "number": 40 }],
+            "answer": 2,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Thread flowers or beads in tens. Count the tens first, then the extra ones."
+}

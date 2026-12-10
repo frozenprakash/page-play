@@ -1,0 +1,17 @@
+{
+  "page": 77,
+  "kind": "together",
+  "title": "How many handspans?",
+  "picture": "hand",
+  "say": "Your hand can measure things. Let us try it at home.",
+  "need": ["Your hand", "A pillow, a chair, a mat and a door"],
+  "do": [
+    "Stretch your fingers wide. Thumb tip to little finger tip is one handspan.",
+    "Look at the pillow. Guess how many handspans long it is.",
+    "Now measure. Put one hand down, then the other next to it.",
+    "Count the handspans. Was your guess close?",
+    "Do the same with the chair, the mat and the door.",
+    "Find three things that are shorter than one handspan."
+  ],
+  "grownups": "Measure the pillow with your own handspan too. Talk about why you got a smaller number."
+}

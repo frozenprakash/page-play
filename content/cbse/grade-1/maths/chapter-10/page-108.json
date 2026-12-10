@@ -1,0 +1,94 @@
+{
+  "page": 108,
+  "kind": "activity",
+  "title": "Sky and time",
+  "picture": "sunset",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "The sky tells us the time of day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the morning sky.",
+            "options": [{ "picture": "night" }, { "picture": "sunrise" }, { "picture": "sun" }],
+            "answer": 1,
+            "hint": "In the morning the sun is just coming up."
+          },
+          {
+            "say": "Tap the afternoon sky.",
+            "options": [{ "picture": "sun" }, { "picture": "night" }, { "picture": "sunrise" }],
+            "answer": 0,
+            "hint": "In the afternoon the sun is high and bright."
+          },
+          {
+            "say": "Tap the evening sky.",
+            "options": [{ "picture": "night" }, { "picture": "sun" }, { "picture": "sunset" }],
+            "answer": 2,
+            "hint": "In the evening the sun goes down. The sky turns orange."
+          },
+          {
+            "say": "Tap the night sky.",
+            "options": [{ "picture": "sunset" }, { "picture": "night" }, { "picture": "sun" }],
+            "answer": 1,
+            "hint": "At night the sky is dark. Stars come out."
+          },
+          {
+            "say": "Look at the sky. What do we do at this time?",
+            "show": [{ "picture": "night" }],
+            "options": [
+              { "picture": "school", "label": "school" },
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "sleeping", "label": "sleep" }
+            ],
+            "answer": 2,
+            "hint": "The day ends at night. Then we go to bed."
+          },
+          {
+            "show": [{ "picture": "sun" }],
+            "options": [
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "sleeping", "label": "sleep" },
+              { "picture": "sunrise", "label": "wake up" }
+            ],
+            "answer": 0,
+            "hint": "The sun is high. It is afternoon, time for lunch."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Some things are quick. Some take a long time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Filling a glass or filling a bucket. Which takes longer?",
+            "options": [{ "picture": "glass" }, { "picture": "bucket" }],
+            "answer": 1,
+            "hint": "A bucket holds much more water. It fills slowly."
+          },
+          {
+            "say": "Brushing your teeth or sleeping at night. Which takes longer?",
+            "options": [{ "picture": "sleeping" }, { "picture": "toothbrush" }],
+            "answer": 0,
+            "hint": "We brush for a short while. We sleep all night long."
+          },
+          {
+            "say": "Drinking a glass of milk or a day at school. Which takes longer?",
+            "options": [{ "picture": "school" }, { "picture": "milk" }],
+            "answer": 0,
+            "hint": "Milk is gone in a few sips. School goes on till afternoon."
+          },
+          {
+            "say": "Walking to your door or a train ride to another town. Which takes longer?",
+            "options": [{ "picture": "door" }, { "picture": "train" }],
+            "answer": 1,
+            "hint": "The door is a few steps away. A train ride is very long."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "While you work, ask which takes longer: peeling a banana or washing the clothes?"
+}

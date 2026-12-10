@@ -1,0 +1,17 @@
+{
+  "page": 79,
+  "kind": "together",
+  "title": "Heel to toe",
+  "picture": "foot",
+  "say": "Your feet can measure too. Let us walk and count.",
+  "need": ["Your bare feet", "A room with a clear floor"],
+  "do": [
+    "Pick two spots, like the front door and the sofa.",
+    "Guess how many footsteps lie between them.",
+    "Walk heel to toe. Each foot must touch the one behind.",
+    "Count each footstep aloud. Was your guess close?",
+    "Now measure a mat from one end to the other.",
+    "Last, lift a shoe and a sock. Which one feels heavier?"
+  ],
+  "grownups": "Walk the same path heel to toe yourself. Ask why you needed fewer footsteps."
+}

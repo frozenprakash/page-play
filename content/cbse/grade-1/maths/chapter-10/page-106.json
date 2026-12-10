@@ -1,0 +1,93 @@
+{
+  "page": 106,
+  "kind": "activity",
+  "title": "Morning to night",
+  "picture": "moon",
+  "steps": [
+    {
+      "engine": "arrange",
+      "say": "A day goes from morning to night.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the parts of the day in order. Start with morning.",
+            "things": [
+              { "picture": "sunrise", "label": "Morning" },
+              { "picture": "sun", "label": "Afternoon" },
+              { "picture": "sunset", "label": "Evening" },
+              { "picture": "night", "label": "Night" }
+            ],
+            "hint": "The sun comes up, climbs high and goes down. Then it is night."
+          },
+          {
+            "say": "What happens first? Tap them in order.",
+            "things": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "school", "label": "school" },
+              { "picture": "football", "label": "play" },
+              { "picture": "plate", "label": "dinner" },
+              { "picture": "sleeping", "label": "sleep" }
+            ],
+            "hint": "Think of your whole day, from waking up to sleeping."
+          },
+          {
+            "things": [
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "football", "label": "play" },
+              { "picture": "plate", "label": "dinner" },
+              { "picture": "sleeping", "label": "sleep" }
+            ],
+            "hint": "Think of your whole day, from waking up to sleeping."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "We do different things at different times.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each sky to what we do then.",
+            "pairs": [
+              { "left": { "picture": "sunrise", "label": "Morning" }, "right": { "picture": "school", "label": "school" } },
+              { "left": { "picture": "sun", "label": "Afternoon" }, "right": { "picture": "lunch-box", "label": "lunch" } },
+              { "left": { "picture": "sunset", "label": "Evening" }, "right": { "picture": "football", "label": "play" } },
+              { "left": { "picture": "night", "label": "Night" }, "right": { "picture": "sleeping", "label": "sleep" } }
+            ],
+            "hint": "Think of your own day. When do you do this?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now think about the end of the day.",
+      "data": {
+        "rounds": [
+          {
+            "say": "School is over. What do we do in the evening?",
+            "options": [
+              { "picture": "sunrise", "label": "wake up" },
+              { "picture": "football", "label": "play" },
+              { "picture": "school", "label": "school" }
+            ],
+            "answer": 1,
+            "hint": "In the evening we are free. We go out to play."
+          },
+          {
+            "say": "What comes at the very end of the day?",
+            "options": [
+              { "picture": "sleeping", "label": "sleep" },
+              { "picture": "lunch-box", "label": "lunch" },
+              { "picture": "school", "label": "school" }
+            ],
+            "answer": 0,
+            "hint": "The day ends at night. Then we go to bed."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Talk about today. What did you do in the morning, afternoon and evening?"
+}

@@ -1,0 +1,81 @@
+{
+  "page": 85,
+  "kind": "activity",
+  "title": "Twenty and some more",
+  "picture": "button",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Each full frame holds ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many counters?",
+            "show": [{ "tenframe": 23 }],
+            "answer": 23,
+            "choices": [23, 32, 24],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 25 }],
+            "answer": 25,
+            "choices": [24, 52, 25],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 27 }],
+            "answer": 27,
+            "choices": [26, 27, 72],
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the frames that show this number.",
+            "show": [{ "number": 24 }],
+            "options": [{ "tenframe": 24 }, { "tenframe": 14 }, { "tenframe": 25 }],
+            "answer": 0,
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "number": 26 }],
+            "options": [{ "tenframe": 27 }, { "tenframe": 16 }, { "tenframe": 26 }],
+            "answer": 2,
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make 23 buttons.",
+            "target": 23,
+            "pieces": [
+              { "item": { "picture": "button", "count": 10 }, "value": 10 },
+              { "item": { "picture": "button" }, "value": 1 }
+            ],
+            "hint": "Tap a group of ten for each ten. Then tap single buttons."
+          },
+          {
+            "say": "Make 26 buttons.",
+            "target": 26,
+            "pieces": [
+              { "item": { "picture": "button", "count": 10 }, "value": 10 },
+              { "item": { "picture": "button" }, "value": 1 }
+            ],
+            "hint": "Tap a group of ten for each ten. Then tap single buttons."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Lay out two rows of ten buttons and a few more. Ask how many there are."
+}

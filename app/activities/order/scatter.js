@@ -21,7 +21,8 @@ function grow(line, points) {
 
 export function drawScatter({ wanted, tap, api }) {
   const { el } = api.tools;
-  const area = el("div", { class: "order-area" });
+  // More than sixteen numbers need smaller circles to fit the square.
+  const area = el("div", { class: wanted.length > 16 ? "order-area is-crowded" : "order-area" });
   area.innerHTML = '<svg class="order-path" viewBox="0 0 100 100" aria-hidden="true"><polyline points=""/></svg>';
   const line = area.querySelector("polyline");
   const spots = scatterSpots(wanted);

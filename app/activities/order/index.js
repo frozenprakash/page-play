@@ -35,7 +35,8 @@ function drawRound(round, api) {
     return true;
   }
 
-  const draw = round.layout === "scatter" ? drawScatter : drawRow;
+  // A row holds nine cards at most; more than that are always spread around.
+  const draw = round.layout === "scatter" || wanted.length > 9 ? drawScatter : drawRow;
   draw({ wanted, tap, api });
 }
 

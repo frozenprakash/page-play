@@ -1,0 +1,125 @@
+{
+  "page": 99,
+  "kind": "activity",
+  "title": "Spot the pattern",
+  "picture": "flag",
+  "steps": [
+    {
+      "engine": "tap-all",
+      "say": "In a pattern, things repeat in the same order.",
+      "data": {
+        "rounds": [
+          {
+            "say": "One thing breaks the pattern. Tap it.",
+            "items": [
+              { "picture": "lamp" },
+              { "picture": "flower" },
+              { "picture": "lamp" },
+              { "picture": "star" },
+              { "picture": "lamp" },
+              { "picture": "flower" }
+            ],
+            "answer": [3],
+            "layout": "row",
+            "hint": "Say the names aloud in order. Listen for the one that does not fit."
+          },
+          {
+            "items": [
+              { "picture": "kite" },
+              { "picture": "balloon" },
+              { "picture": "bell" },
+              { "picture": "balloon" },
+              { "picture": "kite" },
+              { "picture": "balloon" }
+            ],
+            "answer": [2],
+            "layout": "row",
+            "hint": "Say the names aloud in order. Listen for the one that does not fit."
+          },
+          {
+            "items": [
+              { "shape": "circle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "square", "tint": "blue" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "triangle", "tint": "yellow" },
+              { "shape": "circle", "tint": "red" },
+              { "shape": "square", "tint": "blue" }
+            ],
+            "answer": [5],
+            "layout": "row",
+            "hint": "Say the names aloud in order. Listen for the one that does not fit."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find what repeats.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Look at the row on top. Tap the things that repeat.",
+            "show": [
+              { "picture": "drum" },
+              { "picture": "bell" },
+              { "picture": "drum" },
+              { "picture": "bell" },
+              { "picture": "drum" },
+              { "picture": "bell" }
+            ],
+            "options": [{ "picture": "bell" }, { "picture": "kite" }, { "picture": "drum" }],
+            "answer": [0, 2],
+            "hint": "Look along the top row. Which things do you see again and again?"
+          },
+          {
+            "show": [
+              { "colour": "orange" },
+              { "colour": "green" },
+              { "colour": "orange" },
+              { "colour": "green" },
+              { "colour": "orange" },
+              { "colour": "green" }
+            ],
+            "options": [{ "colour": "green" }, { "colour": "orange" }, { "colour": "blue" }],
+            "answer": [0, 1],
+            "hint": "Look along the top row. Which things do you see again and again?"
+          },
+          {
+            "show": [
+              { "picture": "lantern" },
+              { "picture": "lantern" },
+              { "picture": "gift" },
+              { "picture": "lantern" },
+              { "picture": "lantern" },
+              { "picture": "gift" }
+            ],
+            "options": [{ "picture": "star" }, { "picture": "gift" }, { "picture": "lantern" }],
+            "answer": [1, 2],
+            "hint": "Look along the top row. Which things do you see again and again?"
+          },
+          {
+            "show": [
+              { "picture": "rose" },
+              { "picture": "leaf" },
+              { "picture": "shell" },
+              { "picture": "rose" },
+              { "picture": "leaf" },
+              { "picture": "shell" }
+            ],
+            "options": [
+              { "picture": "shell" },
+              { "picture": "rose" },
+              { "picture": "candle" },
+              { "picture": "leaf" }
+            ],
+            "answer": [0, 1, 3],
+            "hint": "Look along the top row. Which things do you see again and again?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Hunt for patterns at home: on a bedsheet, a sari border or the floor tiles."
+}

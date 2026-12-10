@@ -1,0 +1,16 @@
+{
+  "page": 101,
+  "kind": "together",
+  "title": "Fingerprint patterns",
+  "picture": "hand",
+  "say": "Make patterns with your fingertips and some colour.",
+  "need": ["Plain paper", "Two colours of paint or ink", "A cloth to wipe your fingers"],
+  "do": [
+    "Dip a fingertip in colour and press it on the paper.",
+    "Print one dot, then two, then three. Keep adding one more.",
+    "Next, print a row where two colours take turns.",
+    "Stop in the middle. Ask which colour comes next, and why.",
+    "Now make your own pattern and tell its rule."
+  ],
+  "grownups": "No paint? Use bindis, stickers or cut vegetable pieces dipped in colour."
+}

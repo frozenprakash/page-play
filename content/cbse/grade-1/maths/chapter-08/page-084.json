@@ -1,0 +1,91 @@
+{
+  "page": 84,
+  "kind": "activity",
+  "title": "Pack them in tens",
+  "picture": "box",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Count in tens. A full group has ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sweets in all?",
+            "show": [
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 1 }
+            ],
+            "answer": 21,
+            "choices": [12, 21, 20],
+            "hint": "A full group has ten. Count the tens, then the rest."
+          },
+          {
+            "show": [
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 2 }
+            ],
+            "answer": 22,
+            "choices": [22, 20, 23],
+            "hint": "A full group has ten. Count the tens, then the rest."
+          },
+          {
+            "show": [
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 10 },
+              { "picture": "sweet", "count": 4 }
+            ],
+            "answer": 24,
+            "choices": [42, 14, 24],
+            "hint": "A full group has ten. Count the tens, then the rest."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Each full frame holds ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many counters?",
+            "show": [{ "tenframe": 20 }],
+            "answer": 20,
+            "choices": [20, 10, 12],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 21 }],
+            "answer": 21,
+            "choices": [12, 20, 21],
+            "hint": "Count the full frames in tens. Then count any left over."
+          },
+          {
+            "show": [{ "tenframe": 22 }],
+            "answer": 22,
+            "choices": [20, 22, 12],
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each picture to its number.",
+            "pairs": [
+              { "left": { "tenframe": 21 }, "right": { "number": 21 } },
+              { "left": { "tenframe": 12 }, "right": { "number": 12 } },
+              { "left": { "tenframe": 22 }, "right": { "number": 22 } }
+            ],
+            "hint": "Count the full frames in tens. Then count any left over."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Put peanuts or seeds into heaps of ten. Count the heaps in tens, then the few left."
+}

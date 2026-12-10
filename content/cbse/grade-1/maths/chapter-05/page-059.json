@@ -1,0 +1,105 @@
+{
+  "page": 59,
+  "kind": "activity",
+  "title": "Till none are left",
+  "picture": "family",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "The lamps go out one by one.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Five lamps glow, and one goes out. How many still glow?",
+            "a": 5,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "lamp" },
+            "signs": false,
+            "choices": [3, 4, 5],
+            "hint": "Count the lamps that are not crossed out."
+          },
+          {
+            "say": "Four lamps glow, and one goes out. How many still glow?",
+            "a": 4,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "lamp" },
+            "signs": false,
+            "choices": [3, 2, 4],
+            "hint": "Count the lamps that are not crossed out."
+          },
+          {
+            "say": "Three lamps glow, and one goes out. How many still glow?",
+            "a": 3,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "lamp" },
+            "signs": false,
+            "choices": [1, 3, 2],
+            "hint": "Count the lamps that are not crossed out."
+          },
+          {
+            "say": "Two lamps glow, and one goes out. How many still glow?",
+            "a": 2,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "lamp" },
+            "signs": false,
+            "choices": [0, 1, 2],
+            "hint": "Count the lamps that are not crossed out."
+          },
+          {
+            "say": "One lamp glows, and it goes out. How many still glow?",
+            "a": 1,
+            "b": 1,
+            "op": "-",
+            "with": { "picture": "lamp" },
+            "signs": false,
+            "choices": [1, 2, 0],
+            "hint": "All the lamps are out. None are left, so tap zero."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now think about the people at home.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Five people are at home, and two go to school. How many stay home?",
+            "a": 5,
+            "b": 2,
+            "op": "-",
+            "with": { "picture": "person" },
+            "signs": false,
+            "choices": [3, 4, 2],
+            "hint": "Count the people who are not crossed out."
+          },
+          {
+            "say": "Six people are at home, and four go to work. How many stay home?",
+            "a": 6,
+            "b": 4,
+            "op": "-",
+            "with": { "picture": "person" },
+            "signs": false,
+            "choices": [1, 2, 3],
+            "hint": "Count the people who are not crossed out."
+          },
+          {
+            "say": "Four people are at home, and nobody goes out. How many stay home?",
+            "a": 4,
+            "b": 0,
+            "op": "-",
+            "with": { "picture": "person" },
+            "signs": false,
+            "choices": [0, 3, 4],
+            "hint": "Nobody went out. So all four are still home."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count the people in your home. Who goes out each morning, and how many stay?"
+}

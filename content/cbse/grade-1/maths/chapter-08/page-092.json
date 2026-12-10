@@ -1,0 +1,84 @@
+{
+  "page": 92,
+  "kind": "activity",
+  "title": "Sixty to eighty",
+  "picture": "broom",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Ten sticks make one bundle.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many sticks?",
+            "show": [{ "bundles": 64 }],
+            "answer": 64,
+            "choices": [64, 46, 63],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 69 }],
+            "answer": 69,
+            "choices": [68, 69, 96],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 73 }],
+            "answer": 73,
+            "choices": [72, 37, 73],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          },
+          {
+            "show": [{ "bundles": 78 }],
+            "answer": 78,
+            "choices": [78, 87, 79],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each picture to its number.",
+            "pairs": [
+              { "left": { "bundles": 67 }, "right": { "number": 67 } },
+              { "left": { "bundles": 76 }, "right": { "number": 76 } },
+              { "left": { "bundles": 66 }, "right": { "number": 66 } },
+              { "left": { "bundles": 77 }, "right": { "number": 77 } }
+            ],
+            "hint": "Count the bundles in tens. Then count the loose sticks."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now find the biggest number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the biggest number.",
+            "options": [{ "number": 62 }, { "number": 68 }, { "number": 75 }],
+            "answer": 2,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "options": [{ "number": 80 }, { "number": 61 }, { "number": 79 }],
+            "answer": 0,
+            "hint": "Look at the tens first. More tens means a bigger number."
+          },
+          {
+            "say": "Tap the smallest number.",
+            "options": [{ "number": 74 }, { "number": 71 }, { "number": 77 }],
+            "answer": 1,
+            "hint": "The tens are the same. Now look at the ones."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Write 67 and 76 on paper. Build both with bundles of ten and loose sticks."
+}

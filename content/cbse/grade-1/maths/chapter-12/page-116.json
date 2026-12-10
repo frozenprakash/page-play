@@ -1,0 +1,108 @@
+{
+  "page": 116,
+  "kind": "activity",
+  "title": "At the toy stall",
+  "picture": "shop",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "Let us buy toys. Pay with just one kind of money.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The kite costs 15 rupees. Pay with five rupee coins.",
+            "target": 15,
+            "pieces": [{ "item": { "coin": 5 }, "value": 5 }],
+            "hint": "Count in fives as you add each coin."
+          },
+          {
+            "say": "The yo-yo costs 12 rupees. Pay with two rupee coins.",
+            "target": 12,
+            "pieces": [{ "item": { "coin": 2 }, "value": 2 }],
+            "hint": "Count in twos as you add each coin."
+          },
+          {
+            "say": "The drum costs 30 rupees. Pay with ten rupee notes.",
+            "target": 30,
+            "pieces": [{ "item": { "note": 10 }, "value": 10 }],
+            "hint": "Count in tens as you add each note."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Now see what your money can buy.",
+      "data": {
+        "rounds": [
+          {
+            "say": "You have 10 rupees. Can you buy the ball for 8 or the doll for 14?",
+            "show": [{ "note": 10 }],
+            "options": [
+              { "picture": "ball", "label": "8" },
+              { "picture": "doll", "label": "14" }
+            ],
+            "answer": 0,
+            "hint": "The price must not be more than your money."
+          },
+          {
+            "say": "You have 20 rupees. Can you buy the robot for 25 or the car for 18?",
+            "show": [{ "note": 20 }],
+            "options": [
+              { "picture": "robot", "label": "25" },
+              { "picture": "car", "label": "18" }
+            ],
+            "answer": 1,
+            "hint": "The price must not be more than your money."
+          },
+          {
+            "say": "You have 30 rupees. Can you buy the rocket for 28 or the train for 35?",
+            "show": [{ "note": 20 }, { "note": 10 }],
+            "options": [
+              { "picture": "rocket", "label": "28" },
+              { "picture": "train", "label": "35" }
+            ],
+            "answer": 0,
+            "hint": "The price must not be more than your money."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Sometimes you need a little more money.",
+      "data": {
+        "rounds": [
+          {
+            "say": "The teddy costs 13 rupees and you have 10. How many more rupees do you need?",
+            "a": 10,
+            "b": 3,
+            "op": "+",
+            "find": "part",
+            "choices": [2, 3, 4],
+            "hint": "Count on from your money up to the price."
+          },
+          {
+            "say": "The boat costs 17 rupees and you have 10. How many more rupees do you need?",
+            "a": 10,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "choices": [5, 7, 8],
+            "hint": "Count on from your money up to the price."
+          },
+          {
+            "say": "The plane costs 20 rupees and you have 15. How many more rupees do you need?",
+            "a": 15,
+            "b": 5,
+            "op": "+",
+            "find": "part",
+            "choices": [4, 5, 10],
+            "hint": "Count on from your money up to the price."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "At a shop, read a price tag together. Ask which coins could pay for it."
+}

@@ -1,0 +1,72 @@
+{
+  "page": 103,
+  "kind": "activity",
+  "title": "Number jumps",
+  "picture": "rabbit",
+  "steps": [
+    {
+      "engine": "missing",
+      "say": "These numbers jump by the same step each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [2, 4, 6, null, 10, null],
+            "tray": [11, 8, 12, 7],
+            "hint": "These numbers jump by two. Count on two each time."
+          },
+          {
+            "sequence": [35, 34, null, 32, null, 30],
+            "tray": [31, 36, 33, 29],
+            "hint": "These numbers go back by one. Count backwards."
+          },
+          {
+            "sequence": [20, 30, null, 50, null, 70],
+            "tray": [60, 45, 40, 80],
+            "hint": "These numbers jump by ten. Count in tens."
+          },
+          {
+            "sequence": [10, 15, null, 25, null, 35],
+            "tray": [30, 20, 40, 24],
+            "hint": "These numbers jump by five. Count in fives."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "say": "Now find the number that fits the pattern.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which number is missing?",
+            "row": [{ "number": 3 }, { "number": 6 }, { "number": 9 }, { "number": 12 }, null],
+            "fill": [{ "number": 15 }],
+            "tray": [{ "number": 14 }, { "number": 15 }, { "number": 13 }],
+            "hint": "These numbers jump by three. Count on three each time."
+          },
+          {
+            "row": [{ "number": 5 }, { "number": 7 }, { "number": 9 }, null, { "number": 13 }],
+            "fill": [{ "number": 11 }],
+            "tray": [{ "number": 11 }, { "number": 10 }, { "number": 12 }],
+            "hint": "These numbers jump by two. Count on two each time."
+          },
+          {
+            "row": [{ "number": 52 }, { "number": 51 }, { "number": 50 }, null, { "number": 48 }],
+            "fill": [{ "number": 49 }],
+            "tray": [{ "number": 47 }, { "number": 59 }, { "number": 49 }],
+            "hint": "These numbers go back by one. Count backwards."
+          },
+          {
+            "say": "Which numbers are missing?",
+            "row": [{ "number": 22 }, { "number": 33 }, { "number": 44 }, null, null, { "number": 77 }],
+            "fill": [{ "number": 55 }, { "number": 66 }],
+            "tray": [{ "number": 56 }, { "number": 66 }, { "number": 55 }, { "number": 65 }],
+            "hint": "These numbers jump by eleven. Both digits are the same."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Climb stairs two at a time and count aloud: two, four, six, eight."
+}

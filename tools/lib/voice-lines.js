@@ -27,7 +27,11 @@ function tappedWords(value, add) {
   if (typeof value.label === "string") add(value.label);
   if (typeof value.text === "string" || typeof value.text === "number") add(String(value.text));
   if (typeof value.number === "number") add(String(value.number));
-  for (const key of ["options", "show", "items", "item", "pairs", "left", "right", "bins", "cards", "sequence", "tray"]) {
+  const holders = [
+    "options", "show", "items", "item", "pairs", "left", "right", "bins", "cards", "sequence", "tray",
+    "pieces", "row", "fill", "things", "choices",
+  ];
+  for (const key of holders) {
     if (key in value) tappedWords(value[key], add);
   }
 }

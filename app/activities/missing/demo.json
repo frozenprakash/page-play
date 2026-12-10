@@ -7,7 +7,10 @@
       { "sequence": [4, null, 6, null, 8, null], "hint": "Count on from four: four, five, six. Which number comes here?" },
       { "say": "Count backwards. Which numbers are missing?", "sequence": [10, 9, null, 7, null, 5], "tray": [8, 6, 4, 3] },
       { "say": "Which number comes next?", "sequence": [16, 17, 18, 19, null] },
-      { "say": "Count in twos. Which numbers are missing?", "sequence": [2, 4, null, 8, null], "tray": [5, 6, 9, 10] }
+      { "say": "Count in twos. Which numbers are missing?", "sequence": [2, 4, null, 8, null], "tray": [5, 6, 9, 10] },
+      { "say": "Count in tens. Which numbers are missing?", "sequence": [10, 20, null, 40, null], "tray": [30, 50, 35, 60] },
+      { "say": "Count in tens up to one hundred. Which numbers are missing?", "sequence": [10, 20, 30, null, 50, 60, null, 80, 90, null] },
+      { "say": "Count in fives. Which numbers come next?", "sequence": [75, 80, 85, 90, null, null], "hint": "Count on in fives: eighty-five, ninety. What comes here?" }
     ]
   }
 }

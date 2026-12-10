@@ -1,0 +1,80 @@
+/* hop: a strip of numbered cells, a hopper that sits on one, and arcs for its hops. */
+
+/* Ten cells in a row. A strip up to 20 is two rows of ten, so it still fits a phone. */
+.hop-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 6px 3px;
+  width: 100%;
+  max-width: 660px;
+  --perch: 58px;
+  --number: 68px;
+  --hopper: 50px;
+}
+.hop-strip[data-up-to="20"] { --perch: 50px; --number: 58px; --hopper: 44px; }
+
+/* The arcs are drawn over the whole strip and let taps through. */
+.hop-arcs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.hop-arcs path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+}
+
+/* The whole column is the button, so a narrow cell is still easy to tap. */
+.hop-cell {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  touch-action: manipulation;
+}
+.hop-perch { position: relative; display: block; height: var(--perch); }
+.hop-number {
+  display: grid;
+  place-items: center;
+  height: var(--number);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  font-size: clamp(16px, 4.6vw, 30px);
+  font-weight: 800;
+  line-height: 1;
+  transition: border-color 0.15s, background 0.15s;
+}
+.hop-cell:active .hop-number { transform: scale(0.95); }
+
+/* The start cell is filled in, and stays filled in after the hopper has left. */
+.hop-cell.is-start .hop-number {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.hop-cell.is-picked .hop-number { border-color: var(--good); }
+.hop-cell.is-right .hop-number { border-color: var(--good); background: var(--good-bg); color: var(--ink); }
+.hop-cell.is-wrong .hop-number { border-color: var(--bad); background: var(--bad-bg); color: var(--ink); }
+.hop-cell.is-wrong { animation: shake 0.35s; }
+
+/* The hopper stands on the perch of its cell. It may be wider than the cell. */
+.hop-hopper {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 0;
+  width: var(--hopper);
+  margin-left: calc(var(--hopper) / -2);
+  pointer-events: none;
+}
+.hop-hopper .pic { width: 100%; height: auto; aspect-ratio: 1; }

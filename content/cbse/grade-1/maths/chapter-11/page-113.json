@@ -1,0 +1,94 @@
+{
+  "page": 113,
+  "kind": "activity",
+  "title": "Twos and fives",
+  "picture": "shoe",
+  "steps": [
+    {
+      "engine": "count",
+      "say": "Lots of twos and lots of fives.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two shoes in each pair. How many shoes altogether?",
+            "show": [{ "groups": { "of": "shoe", "each": 2, "times": 6 } }],
+            "answer": 12,
+            "choices": [10, 12, 14],
+            "hint": "Count in twos. Two, four, six, eight, ten, twelve."
+          },
+          {
+            "say": "Two children on each bench. How many children altogether?",
+            "show": [{ "groups": { "of": "child", "each": 2, "times": 8, "holder": "bench" } }],
+            "answer": 16,
+            "choices": [14, 16, 18],
+            "hint": "Count in twos. Say two, four, six, and go on."
+          },
+          {
+            "say": "Five mangoes in each basket. How many mangoes altogether?",
+            "show": [{ "groups": { "of": "mango", "each": 5, "times": 3, "holder": "basket" } }],
+            "answer": 15,
+            "choices": [15, 18, 20],
+            "hint": "Count in fives. Five, ten, fifteen."
+          },
+          {
+            "say": "Five marbles in each jar. How many marbles altogether?",
+            "show": [{ "groups": { "of": "marble", "each": 5, "times": 4, "holder": "jar" } }],
+            "answer": 20,
+            "choices": [15, 19, 20],
+            "hint": "Count in fives. Five, ten, fifteen, twenty."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "pattern",
+      "say": "Add the same number each time.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Add two each time. What comes next?",
+            "row": [{ "number": 2 }, { "number": 4 }, { "number": 6 }, { "number": 8 }, null],
+            "fill": [{ "number": 10 }],
+            "tray": [{ "number": 9 }, { "number": 10 }, { "number": 12 }],
+            "hint": "Eight and two more make ten."
+          },
+          {
+            "say": "Add five each time. What comes next?",
+            "row": [{ "number": 5 }, { "number": 10 }, { "number": 15 }, null],
+            "fill": [{ "number": 20 }],
+            "tray": [{ "number": 20 }, { "number": 16 }, { "number": 18 }],
+            "hint": "Fifteen and five more make twenty."
+          },
+          {
+            "say": "Add two each time. Fill both gaps.",
+            "row": [{ "number": 10 }, { "number": 12 }, null, { "number": 16 }, null],
+            "fill": [{ "number": 14 }, { "number": 18 }],
+            "tray": [{ "number": 13 }, { "number": 18 }, { "number": 14 }, { "number": 20 }],
+            "hint": "Twelve and two make fourteen. Sixteen and two make eighteen."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "make",
+      "say": "Now build with equal groups.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Make five times two. Add two socks each time.",
+            "target": 10,
+            "pieces": [{ "item": { "picture": "sock", "count": 2 }, "value": 2 }],
+            "hint": "Five times two means five groups of two."
+          },
+          {
+            "say": "Make four times five. Add five stars each time.",
+            "target": 20,
+            "pieces": [{ "item": { "picture": "star", "count": 5 }, "value": 5 }],
+            "hint": "Four times five means four groups of five."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Count the shoes at your door in twos. Count fingers on hands in fives."
+}

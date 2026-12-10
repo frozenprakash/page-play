@@ -3,6 +3,7 @@
 import { runRounds } from "../shared/rounds.js";
 import { renderItem } from "../shared/items.js";
 import { useStyle } from "../shared/style.js";
+import { shrinkToFit } from "../shared/fit.js";
 
 useStyle(import.meta.url);
 
@@ -29,6 +30,7 @@ function drawRound(round, api) {
     row.append(tile);
   }
   api.stage.append(row);
+  shrinkToFit(api.stage);
 }
 
 export default {

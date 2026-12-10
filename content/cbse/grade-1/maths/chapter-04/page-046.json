@@ -1,0 +1,78 @@
+{
+  "page": 46,
+  "kind": "activity",
+  "title": "Smallest and biggest",
+  "picture": "elephant",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at all three numbers first.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the smallest number.",
+            "options": [{ "number": 9 }, { "number": 13 }, { "number": 7 }],
+            "answer": 2,
+            "hint": "Count from one. The number you say first is the smallest."
+          },
+          {
+            "options": [{ "number": 15 }, { "number": 12 }, { "number": 18 }],
+            "answer": 1,
+            "hint": "Count from one. The number you say first is the smallest."
+          },
+          {
+            "say": "Tap the biggest number.",
+            "options": [{ "number": 18 }, { "number": 14 }, { "number": 10 }],
+            "answer": 0,
+            "hint": "Count from one. The number you say last is the biggest."
+          },
+          {
+            "options": [{ "number": 8 }, { "number": 16 }, { "number": 12 }],
+            "answer": 1,
+            "hint": "Count from one. The number you say last is the biggest."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "missing",
+      "say": "Some numbers are hiding.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which numbers are missing?",
+            "sequence": [null, 13, 14, null, 16],
+            "tray": [11, 12, 15, 17]
+          },
+          {
+            "sequence": [16, null, null, 19, 20],
+            "tray": [14, 15, 17, 18]
+          },
+          {
+            "sequence": [11, null, 13, null, null],
+            "tray": [12, 14, 15, 16]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "order",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the numbers from biggest to smallest.",
+            "cards": [12, 5, 18, 9],
+            "direction": "down",
+            "layout": "row"
+          },
+          {
+            "cards": [14, 2, 19, 10, 17, 6],
+            "direction": "down",
+            "layout": "row"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Say three numbers up to 20. Ask which is the biggest and which is the smallest."
+}

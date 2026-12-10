@@ -74,11 +74,15 @@ a { color: var(--accent); }
 .top-bar h1 {
   flex: 1;
   margin: 0;
-  font-size: 22px;
-  line-height: 1.15;
+  min-width: 0;
+  font-size: clamp(18px, 5.4vw, 22px);
+  line-height: 1.12;
+  /* A long title goes onto a second line instead of being cut off. */
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .round-button {

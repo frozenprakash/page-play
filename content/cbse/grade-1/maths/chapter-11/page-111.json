@@ -1,0 +1,123 @@
+{
+  "page": 111,
+  "kind": "activity",
+  "title": "Same in every group",
+  "picture": "nest",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Look at the groups. Every group has the same number.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap the picture with three in every group.",
+            "options": [
+              { "groups": { "of": "egg", "each": 2, "times": 3, "holder": "empty-nest" } },
+              { "groups": { "of": "egg", "each": 3, "times": 2, "holder": "empty-nest" } },
+              { "groups": { "of": "egg", "each": 4, "times": 2, "holder": "empty-nest" } }
+            ],
+            "answer": 1,
+            "hint": "Count one group. Does it have three?"
+          },
+          {
+            "say": "Tap the picture with four groups.",
+            "options": [
+              { "groups": { "of": "banana", "each": 2, "times": 4, "holder": "plate" } },
+              { "groups": { "of": "banana", "each": 4, "times": 2, "holder": "plate" } },
+              { "groups": { "of": "banana", "each": 2, "times": 3, "holder": "plate" } }
+            ],
+            "answer": 0,
+            "hint": "Count the plates. Find four plates."
+          },
+          {
+            "say": "Tap the picture with two in every group.",
+            "options": [
+              { "groups": { "of": "sock", "each": 3, "times": 2 } },
+              { "groups": { "of": "sock", "each": 5, "times": 2 } },
+              { "groups": { "of": "sock", "each": 2, "times": 5 } }
+            ],
+            "answer": 2,
+            "hint": "Count one group. Does it have two?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "Add the same number again and again.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Two eggs in each nest. How many eggs altogether?",
+            "show": [{ "groups": { "of": "egg", "each": 2, "times": 3, "holder": "empty-nest" } }],
+            "answer": 6,
+            "choices": [6, 7, 8],
+            "hint": "Two and two and two. Count them all."
+          },
+          {
+            "say": "Two socks in each pair. How many socks altogether?",
+            "show": [{ "groups": { "of": "sock", "each": 2, "times": 5 } }],
+            "answer": 10,
+            "choices": [8, 10, 12],
+            "hint": "Count in twos. Two, four, six, eight, ten."
+          },
+          {
+            "say": "Three bananas on each plate. How many bananas altogether?",
+            "show": [{ "groups": { "of": "banana", "each": 3, "times": 4, "holder": "plate" } }],
+            "answer": 12,
+            "choices": [9, 11, 12],
+            "hint": "Three and three and three and three. Count them all."
+          },
+          {
+            "say": "Five crayons in each box. How many crayons altogether?",
+            "show": [{ "groups": { "of": "crayon", "each": 5, "times": 2, "holder": "box" } }],
+            "answer": 10,
+            "choices": [7, 10, 15],
+            "hint": "Five and five. Count them all."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Every picture has its own sum.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each picture to its sum.",
+            "pairs": [
+              {
+                "left": { "groups": { "of": "egg", "each": 2, "times": 3, "holder": "empty-nest" } },
+                "right": { "text": "2 + 2 + 2" }
+              },
+              {
+                "left": { "groups": { "of": "banana", "each": 3, "times": 2, "holder": "plate" } },
+                "right": { "text": "3 + 3" }
+              },
+              {
+                "left": { "groups": { "of": "crayon", "each": 5, "times": 2, "holder": "box" } },
+                "right": { "text": "5 + 5" }
+              },
+              {
+                "left": { "groups": { "of": "wheel", "each": 4, "times": 3, "holder": "car" } },
+                "right": { "text": "4 + 4 + 4" }
+              }
+            ],
+            "hint": "Count one group. Then count how many groups."
+          },
+          {
+            "say": "Match each sum to its number.",
+            "pairs": [
+              { "left": { "text": "2 + 2 + 2" }, "right": { "number": 6 } },
+              { "left": { "text": "5 + 5" }, "right": { "number": 10 } },
+              { "left": { "text": "4 + 4 + 4" }, "right": { "number": 12 } },
+              { "left": { "text": "3 + 3 + 3" }, "right": { "number": 9 } }
+            ],
+            "hint": "Add the same number again and again."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Find equal groups at home: pairs of chappals, legs on chairs, bananas in bunches."
+}

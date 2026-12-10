@@ -1,0 +1,120 @@
+{
+  "page": 73,
+  "kind": "activity",
+  "title": "Shortest to tallest",
+  "picture": "person",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "Four stand together. Look at each one carefully.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Who is the tallest?",
+            "options": [
+              { "picture": "person", "scale": 1.2 },
+              { "picture": "person", "scale": 2.2 },
+              { "picture": "person", "scale": 0.7 },
+              { "picture": "person", "scale": 1.7 }
+            ],
+            "answer": 1,
+            "hint": "Look at the tops. Which one reaches the highest?"
+          },
+          {
+            "say": "Who is the shortest?",
+            "options": [
+              { "picture": "person", "scale": 1.7 },
+              { "picture": "person", "scale": 1.2 },
+              { "picture": "person", "scale": 2.2 },
+              { "picture": "person", "scale": 0.7 }
+            ],
+            "answer": 3,
+            "hint": "Look at the tops. Which one is the lowest?"
+          },
+          {
+            "say": "Which tree is the shortest?",
+            "options": [
+              { "picture": "tree", "scale": 1.7 },
+              { "picture": "tree", "scale": 0.7 },
+              { "picture": "tree", "scale": 2.2 },
+              { "picture": "tree", "scale": 1.2 }
+            ],
+            "answer": 1,
+            "hint": "Look at the tops. Which one is the lowest?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "choose",
+      "say": "Three stand together. One of them is in between.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which one is not the tallest and not the shortest?",
+            "options": [
+              { "picture": "candle", "scale": 0.9 },
+              { "picture": "candle", "scale": 2.4 },
+              { "picture": "candle", "scale": 1.6 }
+            ],
+            "answer": 2,
+            "hint": "It is taller than one and shorter than the other."
+          },
+          {
+            "options": [
+              { "picture": "giraffe", "scale": 1.6 },
+              { "picture": "giraffe", "scale": 0.9 },
+              { "picture": "giraffe", "scale": 2.4 }
+            ],
+            "answer": 0,
+            "hint": "It is taller than one and shorter than the other."
+          },
+          {
+            "options": [
+              { "picture": "ladder", "scale": 2.4 },
+              { "picture": "ladder", "scale": 1.6 },
+              { "picture": "ladder", "scale": 0.9 }
+            ],
+            "answer": 1,
+            "hint": "It is taller than one and shorter than the other."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "arrange",
+      "say": "Now put them in order of height.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Tap them from shortest to tallest.",
+            "things": [
+              { "picture": "tree", "scale": 0.9 },
+              { "picture": "tree", "scale": 1.6 },
+              { "picture": "tree", "scale": 2.4 }
+            ],
+            "hint": "Start with the smallest one. Then find the next bigger one."
+          },
+          {
+            "things": [
+              { "picture": "person", "scale": 0.9 },
+              { "picture": "person", "scale": 1.6 },
+              { "picture": "person", "scale": 2.4 }
+            ],
+            "hint": "Start with the smallest one. Then find the next bigger one."
+          },
+          {
+            "say": "Tap them from tallest to shortest.",
+            "things": [
+              { "picture": "building", "scale": 2.4 },
+              { "picture": "building", "scale": 1.6 },
+              { "picture": "building", "scale": 0.9 }
+            ],
+            "hint": "Start with the biggest one. Then find the next smaller one."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Line up the family by height. Ask your child who stands between two others."
+}

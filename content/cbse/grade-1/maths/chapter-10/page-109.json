@@ -1,0 +1,104 @@
+{
+  "page": 109,
+  "kind": "activity",
+  "title": "Four seasons",
+  "picture": "rain-cloud",
+  "steps": [
+    {
+      "engine": "choose",
+      "say": "The weather changes through the year.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Summer is very hot. Tap the picture for summer.",
+            "options": [
+              { "picture": "rain-cloud" },
+              { "picture": "snowman" },
+              { "picture": "sun" },
+              { "picture": "blossom" }
+            ],
+            "answer": 2,
+            "hint": "In summer the sun shines bright and hot."
+          },
+          {
+            "say": "In the monsoon it rains a lot. Tap the picture for monsoon.",
+            "options": [
+              { "picture": "rain-cloud" },
+              { "picture": "sun" },
+              { "picture": "blossom" },
+              { "picture": "snowman" }
+            ],
+            "answer": 0,
+            "hint": "The monsoon brings dark clouds and lots of rain."
+          },
+          {
+            "say": "Winter is very cold. Tap the picture for winter.",
+            "options": [
+              { "picture": "sun" },
+              { "picture": "blossom" },
+              { "picture": "rain-cloud" },
+              { "picture": "snowman" }
+            ],
+            "answer": 3,
+            "hint": "Winter is cold. In some places snow falls."
+          },
+          {
+            "say": "In spring new flowers open. Tap the picture for spring.",
+            "options": [
+              { "picture": "snowman" },
+              { "picture": "blossom" },
+              { "picture": "sun" },
+              { "picture": "rain-cloud" }
+            ],
+            "answer": 1,
+            "hint": "Spring is not too hot or cold. Flowers open everywhere."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sort",
+      "say": "Each season has its own things.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Which season does it go with?",
+            "bins": [
+              { "label": "Summer", "picture": "sun" },
+              { "label": "Monsoon", "picture": "rain-cloud" },
+              { "label": "Winter", "picture": "snowflake" }
+            ],
+            "items": [
+              { "item": { "picture": "mango" }, "bin": 0 },
+              { "item": { "picture": "frog" }, "bin": 1 },
+              { "item": { "picture": "snowman" }, "bin": 2 },
+              { "item": { "picture": "hand-fan" }, "bin": 0 },
+              { "item": { "picture": "lightning" }, "bin": 1 },
+              { "item": { "picture": "wool", "label": "wool" }, "bin": 2 }
+            ],
+            "hint": "Is it for hot days, rainy days or cold days?"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Now match all four seasons.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match each season to what goes with it.",
+            "pairs": [
+              { "left": { "picture": "sun", "label": "Summer" }, "right": { "picture": "watermelon" } },
+              { "left": { "picture": "rain-cloud", "label": "Monsoon" }, "right": { "picture": "umbrella" } },
+              { "left": { "picture": "snowflake", "label": "Winter" }, "right": { "picture": "gloves" } },
+              { "left": { "picture": "blossom", "label": "Spring" }, "right": { "picture": "butterfly" } }
+            ],
+            "hint": "Think of the weather in each season. What goes with it?"
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Talk about the season now. What do we eat, wear and see outside?"
+}

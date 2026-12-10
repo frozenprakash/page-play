@@ -1,0 +1,117 @@
+{
+  "page": 62,
+  "kind": "activity",
+  "title": "How many are hiding?",
+  "picture": "button",
+  "steps": [
+    {
+      "engine": "sum",
+      "say": "A card has ten dots. Some of them hide.",
+      "data": {
+        "rounds": [
+          {
+            "say": "There are ten dots in all. How many are hiding?",
+            "a": 6,
+            "b": 4,
+            "op": "+",
+            "find": "part",
+            "with": "tenframe",
+            "choices": [3, 4, 5],
+            "hint": "Count on from the dots you see, up to ten."
+          },
+          {
+            "a": 8,
+            "b": 2,
+            "op": "+",
+            "find": "part",
+            "with": "tenframe",
+            "choices": [2, 1, 3],
+            "hint": "Count on from the dots you see, up to ten."
+          },
+          {
+            "a": 3,
+            "b": 7,
+            "op": "+",
+            "find": "part",
+            "with": "tenframe",
+            "choices": [6, 8, 7],
+            "hint": "Count on from the dots you see, up to ten."
+          },
+          {
+            "a": 10,
+            "b": 0,
+            "op": "+",
+            "find": "part",
+            "with": "tenframe",
+            "choices": [1, 0, 10],
+            "hint": "You can see all ten. So no dots are hiding."
+          },
+          {
+            "a": 5,
+            "b": 5,
+            "op": "+",
+            "find": "part",
+            "with": "tenframe",
+            "choices": [5, 4, 6],
+            "hint": "Count on from the dots you see, up to ten."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "sum",
+      "say": "Now a string has eight beads. Some of them hide.",
+      "data": {
+        "rounds": [
+          {
+            "say": "There are eight beads in all. How many are hiding?",
+            "a": 5,
+            "b": 3,
+            "op": "+",
+            "find": "part",
+            "with": "beads",
+            "choices": [2, 3, 4],
+            "hint": "Count on from the beads you see, up to eight."
+          },
+          {
+            "a": 2,
+            "b": 6,
+            "op": "+",
+            "find": "part",
+            "with": "beads",
+            "choices": [6, 5, 7],
+            "hint": "Count on from the beads you see, up to eight."
+          },
+          {
+            "a": 7,
+            "b": 1,
+            "op": "+",
+            "find": "part",
+            "with": "beads",
+            "choices": [2, 0, 1],
+            "hint": "Count on from the beads you see, up to eight."
+          }
+        ]
+      }
+    },
+    {
+      "engine": "match",
+      "say": "Some numbers are partners. Together they make ten.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Match two numbers that make ten.",
+            "pairs": [
+              { "left": { "number": 1 }, "right": { "number": 9 } },
+              { "left": { "number": 4 }, "right": { "number": 6 } },
+              { "left": { "number": 2 }, "right": { "number": 8 } },
+              { "left": { "number": 3 }, "right": { "number": 7 } }
+            ],
+            "hint": "Pick a number. Count on to ten to find its partner."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw ten dots on a card. Cover some with your hand and ask how many hide."
+}

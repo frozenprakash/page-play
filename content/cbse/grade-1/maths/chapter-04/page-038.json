@@ -1,0 +1,75 @@
+{
+  "page": 38,
+  "kind": "activity",
+  "title": "Fill up to ten",
+  "picture": "bead-string",
+  "steps": [
+    {
+      "engine": "make",
+      "say": "This frame has ten boxes.",
+      "data": {
+        "rounds": [
+          {
+            "say": "Fill the empty boxes to make ten.",
+            "target": 10,
+            "start": 8,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "target": 10,
+            "start": 5,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "target": 10,
+            "start": 7,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          },
+          {
+            "target": 10,
+            "start": 4,
+            "tray": "tenframe",
+            "pieces": [{ "item": { "picture": "red-circle" }, "value": 1 }]
+          }
+        ]
+      }
+    },
+    {
+      "engine": "count",
+      "say": "This string can hold ten beads.",
+      "data": {
+        "rounds": [
+          {
+            "say": "How many more beads make ten?",
+            "show": [{ "beads": 9, "of": 10 }],
+            "answer": 1,
+            "choices": [1, 2, 3],
+            "hint": "Count the empty rings. That is how many more."
+          },
+          {
+            "show": [{ "beads": 5, "of": 10 }],
+            "answer": 5,
+            "choices": [4, 5, 6],
+            "hint": "Count the empty rings. That is how many more."
+          },
+          {
+            "show": [{ "beads": 3, "of": 10 }],
+            "answer": 7,
+            "choices": [5, 6, 7],
+            "hint": "Count the empty rings. That is how many more."
+          },
+          {
+            "show": [{ "beads": 1, "of": 10 }],
+            "answer": 9,
+            "choices": [9, 8, 10],
+            "hint": "Count the empty rings. That is how many more."
+          }
+        ]
+      }
+    }
+  ],
+  "grownups": "Draw ten boxes on paper. Put seeds in some and ask how many more make ten."
+}

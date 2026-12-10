@@ -1,0 +1,28 @@
+{
+  "say": "Help it hop along the numbers.",
+  "data": {
+    "rounds": [
+      {
+        "say": "The frog is on 6. It hops 3 steps forward. Where does it land?",
+        "from": 6, "hops": 3, "direction": "forward", "upTo": 10
+      },
+      {
+        "say": "The frog is on 8. It hops 2 steps back. Where does it land?",
+        "from": 8, "hops": 2, "direction": "back"
+      },
+      {
+        "say": "The rabbit is on 9. It hops 4 steps forward. Where does it land?",
+        "from": 9, "hops": 4, "upTo": 20, "hopper": "rabbit"
+      },
+      {
+        "say": "The squirrel is on 15. It hops 6 steps back. Where does it land?",
+        "from": 15, "hops": 6, "direction": "back", "upTo": 20, "hopper": "squirrel",
+        "hint": "Start at fifteen. Count six hops back: fourteen, thirteen, and on."
+      },
+      {
+        "say": "The frog is on 1. It hops 5 steps forward. Where does it land?",
+        "from": 1, "hops": 5, "upTo": 10
+      }
+    ]
+  }
+}
