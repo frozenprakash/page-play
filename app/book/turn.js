@@ -18,7 +18,7 @@ export const SINGLE_END = 0.62;
 const easeInOut = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
 const easeOut = (k) => 1 - Math.pow(1 - k, 3);
 
-export function createTurner({ state, getPagePx, requestRender, onSettle, onTurn }) {
+export function createTurner({ state, getPagePx, requestRender, onSettle, onTurn, onSlide, onDrop }) {
   const view = { a: 0, b: 1, t: 0, grabV: -0.3 };
   let anim = null;
   let drag = null;
@@ -147,7 +147,9 @@ export function createTurner({ state, getPagePx, requestRender, onSettle, onTurn
 
     dragMove(dx) {
       if (!drag) return;
+      const before = drag.slide;
       drag.slide = clamp(drag.from - (dx - drag.dx) / drag.span, 0, 1);
+      if (drag.slide !== before) onSlide(Math.abs(drag.slide - before));
       view.t = slideToTurn(drag.slide);
       requestRender();
     },
@@ -156,11 +158,14 @@ export function createTurner({ state, getPagePx, requestRender, onSettle, onTurn
     dragEnd(velocityX) {
       if (!drag) return;
       const over = velocityX < -FLING || (velocityX <= FLING && drag.slide > 0.5);
+      const rest = Math.abs((over ? 1 : 0) - drag.slide); // how far it still has to go
       drag = null;
-      if ((over ? view.b : view.a) !== state.pos) onTurn(); // the page is going over, not back
       const to = over ? end() : 0;
-      if (view.t === to) commit(over);
-      else animate(to, Math.max(160, TURN_MS * 0.8 * Math.abs(to - view.t)), easeOut);
+      const duration = view.t === to ? 0 : Math.max(160, TURN_MS * 0.8 * Math.abs(to - view.t));
+      const turned = (over ? view.b : view.a) !== state.pos; // going over, not falling back
+      onDrop({ rest, seconds: duration / 1000, turned });
+      if (duration) animate(to, duration, easeOut);
+      else commit(over);
     },
   };
 }

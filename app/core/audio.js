@@ -2,7 +2,8 @@
 // The voice plays a ready-made sound file when one exists for the line,
 // and falls back to the device's own speech when it does not.
 
-import { playPageTurn } from "./paper-sound.js";
+import { playPageTurn, playPageDrop } from "./paper-sound.js";
+import { startRustle } from "./paper-rustle.js";
 
 const VOICE_ROOT = new URL("../../assets/shared/voice/", import.meta.url);
 let voiceIndex = null; // line of text -> file name
@@ -76,21 +77,49 @@ const TUNES = {
 };
 let audioContext = null;
 
+// The sound output, made on first use. Phones keep it asleep until a touch.
+function output() {
+  const Context = window.AudioContext || window.webkitAudioContext;
+  if (!Context) return null;
+  audioContext ||= new Context();
+  if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+  return audioContext;
+}
+// Wake it on the first touch or key, so it is ready before a page is dragged.
+for (const wake of ["pointerup", "keydown"]) window.addEventListener(wake, output, { once: true });
+
+// A finger is sliding a page: `step` is how much of a whole turn it just moved.
+let rustle = null;
+export function pageSlide(step) {
+  const context = output();
+  if (!context) return;
+  rustle ||= startRustle(context);
+  rustle.move(step);
+}
+
+// The finger let go of the page. See playPageDrop for `landing`.
+export function pageDrop(landing) {
+  const context = output();
+  if (!context) return;
+  rustle?.stop();
+  rustle = null;
+  playPageDrop(context, landing);
+}
+
 export function sfx(name) {
   const tune = TUNES[name];
-  const Context = window.AudioContext || window.webkitAudioContext;
-  if (!Context || (!tune && name !== "turn")) return;
-  audioContext ||= new Context();
-  if (name === "turn") return playPageTurn(audioContext);
-  let time = audioContext.currentTime;
+  const context = tune || name === "turn" ? output() : null;
+  if (!context) return;
+  if (name === "turn") return playPageTurn(context);
+  let time = context.currentTime;
   for (const [frequency, length] of tune) {
-    const tone = audioContext.createOscillator();
-    const volume = audioContext.createGain();
+    const tone = context.createOscillator();
+    const volume = context.createGain();
     tone.type = "triangle";
     tone.frequency.value = frequency;
     volume.gain.setValueAtTime(0.18, time);
     volume.gain.exponentialRampToValueAtTime(0.001, time + length);
-    tone.connect(volume).connect(audioContext.destination);
+    tone.connect(volume).connect(context.destination);
     tone.start(time);
     tone.stop(time + length);
     time += length;

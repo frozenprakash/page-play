@@ -3,7 +3,7 @@
 import { el } from "../core/dom.js";
 import { loadBook } from "../core/loader.js";
 import { go, noteRoute, routeHref } from "../core/router.js";
-import { sfx } from "../core/audio.js";
+import { sfx, pageSlide, pageDrop } from "../core/audio.js";
 import { createBook } from "../book/book.js";
 import { makeFaces } from "./faces.js";
 import { makePageStrip } from "./page-strip.js";
@@ -50,6 +50,8 @@ export async function showBook(root, bookId, startPage) {
       go({ view: "play", bookId, page });
     },
     onTurn: () => sfx("turn"),
+    onSlide: pageSlide,
+    onDrop: pageDrop,
     onChange(visible) {
       const pages = visiblePages(visible);
       strip.setCurrent(pages);
