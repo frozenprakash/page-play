@@ -5,8 +5,9 @@ desktop.ini
 _site/
 
 # Plans, guides and notes stay on the PC for now, not in git.
-# The two exceptions are licence notices that must travel with the files.
+# The exceptions are the repo's front page and two licence notices that must travel with the files.
 *.md
 PLAN.html
+!/README.md
 !LICENSE-CONTENT.md
 !assets/shared/pictures/CREDITS.md
